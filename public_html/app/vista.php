@@ -24,14 +24,21 @@ function pagina_inicio(string $titulo, string $actual = ''): void
 </script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#1e3a8a">
+<meta name="application-name" content="Biblioteca San Juan">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Biblioteca San Juan">
 <title><?= e($titulo) ?> · <?= e($app) ?></title>
 <link rel="icon" href="assets/img/insignia-san-juan.png?v=institucion-1">
+<link rel="apple-touch-icon" href="assets/img/pwa/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
 <link rel="preload" href="assets/fonts/stitch-font-7.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/fuentes.css?v=stitch-8">
 <link rel="stylesheet" href="assets/css/estilos.css?v=stitch-8">
 <link rel="stylesheet" href="assets/css/movimiento.css?v=stitch-8">
 <link rel="stylesheet" href="assets/css/catalogo-fotografico.css?v=3">
 <link rel="stylesheet" href="assets/css/bienvenida.css?v=stitch-9">
+<link rel="stylesheet" href="assets/css/pwa.css?v=1">
 <link rel="preload" href="assets/img/insignia-san-juan.png?v=institucion-1" as="image">
 </head><body class="<?= $u ? ($lector ? 'sesion lector' : 'sesion personal') : 'sin-sesion' ?>" data-pagina="<?= e(g('p', 'inicio')) ?>">
 <?php readfile(__DIR__ . '/../assets/img/iconos.svg'); ?>
@@ -97,8 +104,9 @@ function pagina_fin(): void
 <footer class="pie-app"><span>Biblioteca Escolar · I.E. San Juan</span><span><?= date('Y') ?> · San Juan Bautista, Ayacucho</span></footer>
 <?php else: ui_pie_auth(); endif; ?>
 <?php ui_visor_imagen(); ?>
+<button type="button" class="pwa-instalar" hidden data-pwa-instalar aria-label="Instalar Biblioteca San Juan en este dispositivo"><?= icono('download') ?><span>Instalar aplicación</span></button>
 <script src="assets/js/movimiento.js?v=stitch-8" defer></script>
-<script src="assets/js/app.js?v=stitch-12" defer></script>
+<script src="assets/js/app.js?v=stitch-13" defer></script>
 <script src="assets/js/interfaz.js?v=stitch-8" defer></script>
 <script src="assets/js/bienvenida.js?v=stitch-8" defer></script>
 </body></html><?php

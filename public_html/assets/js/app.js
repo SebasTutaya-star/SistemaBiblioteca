@@ -3,6 +3,36 @@
 (function () {
   'use strict';
 
+  // ---- Aplicación instalable (PWA) ----
+  // No se cachean páginas privadas: el service worker solo conserva el shell
+  // visual para que la instalación sea rápida y segura en cada dispositivo.
+  if ('serviceWorker' in navigator && window.isSecureContext) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('service-worker.js').catch(function () {
+        // La aplicación sigue funcionando normalmente si el hosting no permite SW.
+      });
+    });
+  }
+  var avisoInstalacion = document.querySelector('[data-pwa-instalar]');
+  var instalacionDiferida = null;
+  window.addEventListener('beforeinstallprompt', function (evento) {
+    evento.preventDefault();
+    instalacionDiferida = evento;
+    if (avisoInstalacion) avisoInstalacion.hidden = false;
+  });
+  if (avisoInstalacion) {
+    avisoInstalacion.addEventListener('click', function () {
+      if (!instalacionDiferida) return;
+      avisoInstalacion.hidden = true;
+      instalacionDiferida.prompt();
+      instalacionDiferida.userChoice.finally(function () { instalacionDiferida = null; });
+    });
+  }
+  window.addEventListener('appinstalled', function () {
+    instalacionDiferida = null;
+    if (avisoInstalacion) avisoInstalacion.hidden = true;
+  });
+
   // Confirmación antes de acciones sensibles
   document.addEventListener('click', function (ev) {
     var b = ev.target.closest('[data-confirmar]');
