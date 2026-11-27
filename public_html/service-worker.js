@@ -1,5 +1,5 @@
 /* Biblioteca Escolar I.E. San Juan: shell offline sin almacenar contenido privado. */
-const CACHE = 'biblioteca-san-juan-shell-v1';
+const CACHE = 'biblioteca-san-juan-shell-v2';
 const SHELL = [
   './',
   './index.php?p=login',

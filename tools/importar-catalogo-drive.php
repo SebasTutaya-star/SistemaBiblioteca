@@ -21,7 +21,12 @@ $count = 0;
 $pdo->beginTransaction();
 try {
     foreach ($catalogo as $code => $r) {
-        if ($code !== $r['codigo'] || !preg_match('/^INV-2026-\d{3}$/D', $code) || !$r['imagenes'] || $r['cantidad'] < 1) throw new RuntimeException('Registro inválido: ' . $code);
+        $cantidad = $r['cantidad'];
+        $cantidadPendiente = ($r['cantidad_pendiente'] ?? false) === true;
+        if ($code !== $r['codigo'] || !preg_match('/^INV-2026-\d{3}$/D', $code) || !$r['imagenes']
+            || !is_int($cantidad) || $cantidad < 0 || ($cantidad === 0 && !$cantidadPendiente)) {
+            throw new RuntimeException('Registro inválido: ' . $code);
+        }
         foreach ($r['imagenes'] as $foto) {
             if (!is_file($root . '/public_html/' . $foto['src'])) throw new RuntimeException('Falta fotografía: ' . $code);
         }

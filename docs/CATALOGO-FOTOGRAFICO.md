@@ -4,12 +4,12 @@ Las imágenes se sirven desde `public_html/assets/catalogo/INV-2026-NNN/` y se v
 
 ## Datos y revisión
 
-- Se excluye la carpeta **No clasificados** y todo su contenido.
-- Se revisan las imágenes de las carpetas con archivos: algunas estaban en carpetas de otro título. Se asocian localmente al registro que muestra la fotografía, no al nombre incorrecto de la carpeta de origen.
-- `base_de_datos/importaciones/revision-imagenes.json` documenta las asociaciones adicionales y los archivos pendientes de identificación. Los pendientes no aparecen como portadas de libros equivocados.
-- Las cantidades proceden del inventario; varias fotografías no significan varios ejemplares. Los códigos conservan el número de registro. Los registros repetidos del inventario se mantienen separados; no se suman existencias automáticamente.
+- La actualización usa las carpetas individuales de libros con fotografías. Excluye **Estante E**, los demás estantes sin clasificar, **No clasificados** y **Duplicados para eliminar**.
+- Cada carpeta se coteja con el registro del inventario completado. Los títulos con más de un registro conservan los códigos de sus carpetas. El código `INV-2026-107` conserva su fotografía local, ya que su carpeta en Drive está vacía.
+- `base_de_datos/importaciones/revision-imagenes.json` conserva la revisión histórica de la primera carga.
+- Las cantidades proceden del inventario. Los registros 388 a 391 muestran sus fichas con cero ejemplares disponibles hasta que se confirme el conteo físico. Los códigos conservan el número de registro y los títulos repetidos se mantienen separados sin sumar sus existencias.
 - Nombre y autor proceden del inventario, con correcciones evidentes contrastadas con las cubiertas. Las descripciones identifican el registro y su procedencia; no son sinopsis inventadas. Año y editorial quedan vacíos cuando no se verificaron.
-- Las imágenes se convierten técnicamente a WebP de hasta 1600 píxeles y se corrige su orientación. No hay generación de imágenes. Los originales permanecen en Drive y en la caché local ignorada por Git.
+- Las imágenes se publican en WebP de hasta 1600 píxeles, con la orientación de los originales de Drive. Cuando el recorte de origen tiene transparencia, la imagen publicada la conserva.
 
 ## Prueba local
 

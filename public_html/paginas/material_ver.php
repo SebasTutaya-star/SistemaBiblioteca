@@ -35,7 +35,7 @@ encabezado($m['titulo'], $m['autor'] ?: '', $acciones);
       <div><dt>Área</dt><dd><?= e($m['area'] ?: '—') ?></dd></div>
       <div><dt>Nivel / grado</dt><dd><?= e($m['nivel'] ?: '—') ?></dd></div>
       <div><dt>Tema</dt><dd><?= e($m['tema'] ?: '—') ?></dd></div>
-      <div><dt>Tipo de material</dt><dd><?= e($m['tipo_nombre'] ?: '—') ?></dd></div>
+      <div><dt>Tipo de material</dt><dd><?= e($m['tipo_nombre'] ?: ($fotos ? 'Libro' : '—')) ?></dd></div>
       <div><dt>Disponibilidad</dt><dd><?= disponibilidad_html($m) ?></dd></div>
     </dl>
     <?php if ($m['descripcion']): ?><h3>Descripción</h3><p><?= nl2br(e($m['descripcion'])) ?></p><?php endif; ?>
