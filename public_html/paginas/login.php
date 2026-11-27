@@ -15,14 +15,13 @@ pagina_inicio('Iniciar sesión');
 <div class="login">
   <form method="post" class="login-form" action="<?= e(url('login')) ?>">
     <?= csrf_campo() ?>
-    <div class="login-identidad"><img src="assets/img/insignia-san-juan.png?v=institucion-1" alt="Escudo oficial I.E. San Juan"><div><span class="sobrelinea">Portal institucional seguro</span><h1>Acceso a la Biblioteca</h1><p class="sub">Sistema de préstamos y consulta bibliográfica</p></div></div>
-    <div class="tabs" aria-label="Tipo de acceso"><button type="button" class="activo" data-rol-acceso="estudiante" aria-pressed="true"><?= icono('school') ?> Estudiante</button><button type="button" data-rol-acceso="personal" aria-pressed="false"><?= icono('person') ?> Docente / Personal</button></div>
+    <div class="login-identidad"><img src="assets/img/insignia-san-juan.png?v=institucion-1" alt="Escudo oficial I.E. San Juan"><div><span class="sobrelinea">Portal institucional seguro</span><h1>Iniciar sesión</h1><p class="sub">Sistema de préstamos y consulta bibliográfica</p></div></div>
     <?php if ($error): ?><div class="aviso aviso-error" role="alert"><?= e($error) ?></div><?php endif; ?>
-    <label>Correo institucional<div class="campo-icono"><?= icono('mail') ?><input type="email" name="correo" value="<?= e($correo) ?>" required autofocus autocomplete="username" placeholder="estudiante@iesanjuan.edu.pe"></div></label>
+    <label>Correo institucional<div class="campo-icono"><?= icono('mail') ?><input type="email" name="correo" value="<?= e($correo) ?>" required autofocus autocomplete="username" placeholder="nombre@iesanjuan.edu.pe"></div></label>
     <div class="label-fila"><label for="clave-login">Contraseña institucional</label><a href="<?= e(url('recuperar')) ?>">¿Olvidaste tu contraseña?</a></div>
     <div class="campo-icono"><?= icono('key') ?><input type="password" name="clave" id="clave-login" required autocomplete="current-password" placeholder="Ingresa tu clave de acceso"></div>
     <label class="check recordar-correo"><input type="checkbox" id="recordar-correo"> Recordar mi correo en este equipo</label>
-    <div class="login-nota"><?= icono('info') ?><div><strong>Primer ingreso escolar</strong><p id="nota-acceso">Su contraseña inicial es su número de DNI. Ingrese con el correo registrado en la biblioteca y actualice su clave al acceder por primera vez.</p></div></div>
+    <div class="login-nota"><?= icono('info') ?><div><strong>Primer ingreso</strong><p>Usa el correo registrado en la biblioteca. Si tu cuenta se creó desde el padrón escolar, usa tu DNI como contraseña inicial y cámbiala al entrar.</p></div></div>
     <button class="btn btn-primario btn-bloque">Ingresar al Sistema <?= icono('arrow') ?></button>
     <p class="login-ayuda"><a href="#ayuda-acceso">¿Problemas con tu cuenta? Consulta la orientación al lector</a></p>
   </form>

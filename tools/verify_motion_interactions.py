@@ -18,7 +18,7 @@ with sync_playwright() as p:
   page=context.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
   go(page,'login');button=page.get_by_role('button',name='Ingresar al Sistema');before=button.bounding_box()
   for _ in range(3):
-   page.get_by_role('button',name='Docente / Personal').click();page.get_by_role('button',name='Estudiante',exact=True).click()
+   page.get_by_role('button',name='Mostrar contraseña').click();page.get_by_role('button',name='Ocultar contraseña').click()
   page.wait_for_timeout(300);after=button.bounding_box();assert before==after,(before,after)
   page.get_by_role('button',name='Mostrar contraseña').click();assert page.locator('[name=clave]').get_attribute('type')=='text'
   page.get_by_role('button',name='Ocultar contraseña').click()

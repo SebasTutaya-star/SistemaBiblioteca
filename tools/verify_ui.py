@@ -62,8 +62,8 @@ with sync_playwright() as p:
     public.get_by_role('button',name='Mostrar contraseña').click()
     assert public.locator('[name="clave"]').get_attribute('type') == 'text'
     public.get_by_role('button',name='Ocultar contraseña').click()
-    public.get_by_role('button',name='Docente / Personal').click()
-    assert 'reconocerá automáticamente' in public.locator('#nota-acceso').inner_text()
+    assert public.get_by_role('heading',name='Iniciar sesión',exact=True).count() == 1
+    assert public.locator('[data-rol-acceso]').count() == 0
     public.close()
 
     roles = [
