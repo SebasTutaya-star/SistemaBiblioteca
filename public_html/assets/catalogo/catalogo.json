@@ -24,7 +24,7 @@
     "carpetas_drive": [
       "Literatura Universal - Martín Quintana"
     ],
-    "descripcion": "Literatura Universal. Autor o responsable consignado: Martín Quintana. Registro 3 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Introducción a la literatura universal. Permite situar obras, autores y tradiciones de distintas épocas en un panorama común."
   },
   "INV-2026-009": {
     "numero": 9,
@@ -51,7 +51,7 @@
     "carpetas_drive": [
       "Literatura Quechua Clásica - Francisco Carrillo"
     ],
-    "descripcion": "Literatura Quechua Clásica. Autor o responsable consignado: Francisco Carrillo. Registro 9 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Estudio de la literatura quechua clásica y sus formas de expresión. Acerca al lector a la tradición literaria andina y al lugar de la oralidad en su transmisión."
   },
   "INV-2026-018": {
     "numero": 18,
@@ -85,7 +85,7 @@
     "carpetas_drive": [
       "Diccionario Quechua Runasimi - Víctor Tenorio García"
     ],
-    "descripcion": "Diccionario Quechua Runasimi. Autor o responsable consignado: Víctor Tenorio García. Registro 18 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Diccionario de quechua runasimi para consultar vocabulario. Permite aclarar el significado de palabras y apoyar la lectura de textos en quechua."
   },
   "INV-2026-019": {
     "numero": 19,
@@ -147,7 +147,7 @@
     "carpetas_drive": [
       "Matemática para Ingeniería y Ciencias - A. C. Bajpai"
     ],
-    "descripcion": "Matemática para Ingeniería y Ciencias. Autor o responsable consignado: A. C. Bajpai. Registro 19 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Texto de matemáticas orientado a estudiantes de ingeniería y ciencias. Ofrece herramientas para formular y resolver problemas cuantitativos en esas disciplinas."
   },
   "INV-2026-021": {
     "numero": 21,
@@ -174,7 +174,7 @@
     "carpetas_drive": [
       "Matemática 3 - Abraham Zapana"
     ],
-    "descripcion": "Matemática 3. Autor o responsable consignado: Abraham Zapana. Registro 21 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Texto de Matemática de Abraham Zapana para el tercer nivel. Sirve como material de estudio y repaso de la asignatura."
   },
   "INV-2026-022": {
     "numero": 22,
@@ -201,7 +201,7 @@
     "carpetas_drive": [
       "Matemática 3 y 4 - Máximo Mitacc"
     ],
-    "descripcion": "Matemática 3 y 4. Autor o responsable consignado: Máximo Mitacc. Registro 22 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Obra de Máximo Mitacc que reúne Matemática 3 y 4. Permite consultar el material de ambos niveles en la misma referencia."
   },
   "INV-2026-023": {
     "numero": 23,
@@ -228,7 +228,7 @@
     "carpetas_drive": [
       "Matemática Colección Skanners - Alfonso Rojas P."
     ],
-    "descripcion": "Matemática Colección Skanners. Autor o responsable consignado: Alfonso Rojas P.. Registro 23 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Material de estudio de matemática de la colección Skanners. Está orientado al repaso de conceptos y a la práctica de la resolución de problemas."
   },
   "INV-2026-025": {
     "numero": 25,
@@ -290,7 +290,7 @@
     "carpetas_drive": [
       "Matemática Fácil con Baldor - Aurelio Baldor"
     ],
-    "descripcion": "Matemática Fácil con Baldor. Autor o responsable consignado: Aurelio Baldor. Registro 25 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Material de apoyo para estudiar matemática con el enfoque de Baldor. Sirve para repasar procedimientos y practicarlos paso a paso."
   },
   "INV-2026-026": {
     "numero": 26,
@@ -317,7 +317,7 @@
     "carpetas_drive": [
       "Las Matemáticas en la Vida Cotidiana - Joseph Malkevitch"
     ],
-    "descripcion": "Las Matemáticas en la Vida Cotidiana. Autor o responsable consignado: Joseph Malkevitch. Registro 26 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Explora la relación entre el razonamiento matemático y las situaciones cotidianas. Invita a reconocer problemas de medición, comparación y organización que surgen fuera del aula."
   },
   "INV-2026-029": {
     "numero": 29,
@@ -344,7 +344,7 @@
     "carpetas_drive": [
       "Álgebra Teoría y Práctica - Luis Gahona Quinto"
     ],
-    "descripcion": "Álgebra Teoría y Práctica. Autor o responsable consignado: Luis Gahona Quinto. Registro 29 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Manual de álgebra que combina fundamentos teóricos con práctica. Ayuda a familiarizarse con el lenguaje algebraico y a aplicar sus procedimientos al resolver ejercicios."
   },
   "INV-2026-030": {
     "numero": 30,
@@ -371,7 +371,7 @@
     "carpetas_drive": [
       "Aritmética Análisis del Número - Instituto de Ciencias"
     ],
-    "descripcion": "Aritmética Análisis del Número. Autor o responsable consignado: Instituto de Ciencias. Registro 30 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Texto de aritmética centrado en el estudio del número. Apoya el trabajo con números, sus propiedades y las operaciones que se realizan con ellos."
   },
   "INV-2026-033": {
     "numero": 33,
@@ -398,7 +398,7 @@
     "carpetas_drive": [
       "La Sagrada Biblia - Católica Familiar"
     ],
-    "descripcion": "La Sagrada Biblia. Autor o responsable consignado: Católica Familiar. Registro 33 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Edición de la Biblia para lectura y consulta familiar. Reúne los libros del Antiguo y del Nuevo Testamento."
   },
   "INV-2026-034": {
     "numero": 34,
@@ -425,7 +425,7 @@
     "carpetas_drive": [
       "Religión 1 y 2 - Ondec"
     ],
-    "descripcion": "Religión 1 y 2. Autor o responsable consignado: Ondec. Registro 34 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Material de educación religiosa de ONDEC para los niveles 1 y 2. Reúne el contenido de esos dos niveles para acompañar el trabajo escolar en la asignatura."
   },
   "INV-2026-044": {
     "numero": 44,
@@ -452,7 +452,7 @@
     "carpetas_drive": [
       "Descubrimiento de la Tecnología - Pierre Kohler"
     ],
-    "descripcion": "Descubrimiento de la Tecnología. Autor o responsable consignado: Pierre Kohler. Registro 44 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Obra de divulgación sobre la tecnología. Introduce al lector en el mundo de las invenciones y las soluciones técnicas que las personas desarrollan para atender distintas necesidades."
   },
   "INV-2026-048": {
     "numero": 48,
@@ -479,7 +479,7 @@
     "carpetas_drive": [
       "Entorno: Ciencias Naturales 1 - N. Boixaderas"
     ],
-    "descripcion": "Entorno: Ciencias Naturales 1. Autor o responsable consignado: N. Boixaderas. Registro 48 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Primer volumen de Ciencias Naturales de la serie Entorno. Propone estudiar los fenómenos naturales a partir del medio en que vivimos."
   },
   "INV-2026-050": {
     "numero": 50,
@@ -506,7 +506,7 @@
     "carpetas_drive": [
       "Historia Universal el Alba de la Civilización - Larousse"
     ],
-    "descripcion": "Historia Universal el Alba de la Civilización. Autor o responsable consignado: Larousse. Registro 50 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Panorama de los orígenes de la civilización. Presenta el surgimiento de las primeras sociedades urbanas y los cambios que acompañaron la formación de los Estados antiguos."
   },
   "INV-2026-051": {
     "numero": 51,
@@ -533,7 +533,7 @@
     "carpetas_drive": [
       "Historia Universal el Apogeo del Mundo Clásico - Larousse"
     ],
-    "descripcion": "Historia Universal el Apogeo del Mundo Clásico. Autor o responsable consignado: Larousse. Registro 51 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Recorrido por el mundo clásico, con atención al desarrollo de las sociedades mediterráneas de la Antigüedad. Aporta contexto para estudiar el legado cultural de ese periodo."
   },
   "INV-2026-052": {
     "numero": 52,
@@ -560,7 +560,7 @@
     "carpetas_drive": [
       "Historia Universal el Ascenso de Roma - Larousse"
     ],
-    "descripcion": "Historia Universal el Ascenso de Roma. Autor o responsable consignado: Larousse. Registro 52 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Estudio del ascenso de Roma en el Mediterráneo antiguo. Ayuda a comprender cómo la expansión romana transformó la organización política de la región."
   },
   "INV-2026-053": {
     "numero": 53,
@@ -587,7 +587,7 @@
     "carpetas_drive": [
       "Historia Universal el Imperio de los Reinos Bárbaros - Larousse"
     ],
-    "descripcion": "Historia Universal el Imperio de los Reinos Bárbaros. Autor o responsable consignado: Larousse. Registro 53 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Volumen dedicado a los reinos que surgieron en Europa durante la desintegración del Imperio romano de Occidente. Presenta una etapa de transición entre la Antigüedad y la Edad Media."
   },
   "INV-2026-054": {
     "numero": 54,
@@ -614,7 +614,7 @@
     "carpetas_drive": [
       "Historia Universal los Orígenes de la Edad Media - Larousse"
     ],
-    "descripcion": "Historia Universal los Orígenes de la Edad Media. Autor o responsable consignado: Larousse. Registro 54 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Panorama de los primeros siglos medievales. Examina cómo se reorganizó la vida política y social europea en el periodo que siguió a la Antigüedad."
   },
   "INV-2026-055": {
     "numero": 55,
@@ -641,7 +641,7 @@
     "carpetas_drive": [
       "Historia Universal la Época Feudal - Larousse"
     ],
-    "descripcion": "Historia Universal la Época Feudal. Autor o responsable consignado: Larousse. Registro 55 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Presenta la Europa feudal y las relaciones que vinculaban a señores, vasallos y campesinos. Ofrece contexto para estudiar el papel de la tierra en la sociedad medieval."
   },
   "INV-2026-056": {
     "numero": 56,
@@ -668,7 +668,7 @@
     "carpetas_drive": [
       "Historia Universal los Fundamentos del Mundo - Larousse"
     ],
-    "descripcion": "Historia Universal los Fundamentos del Mundo. Autor o responsable consignado: Larousse. Registro 56 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Volumen de la Gran Historia Universal de Larousse dedicado a los fundamentos del mundo moderno. Sitúa este tema dentro del recorrido entre la época feudal y la expansión de los viajes de descubrimiento."
   },
   "INV-2026-057": {
     "numero": 57,
@@ -695,7 +695,7 @@
     "carpetas_drive": [
       "Historia Universal la Era de los Descubrimientos - Larousse"
     ],
-    "descripcion": "Historia Universal la Era de los Descubrimientos. Autor o responsable consignado: Larousse. Registro 57 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Lectura sobre los viajes de exploración y la expansión marítima europea. Sirve para estudiar el establecimiento de nuevas rutas y los contactos entre continentes."
   },
   "INV-2026-058": {
     "numero": 58,
@@ -722,7 +722,7 @@
     "carpetas_drive": [
       "Historia Universal la Hegemonía Española - Larousse"
     ],
-    "descripcion": "Historia Universal la Hegemonía Española. Autor o responsable consignado: Larousse. Registro 58 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Volumen sobre la etapa de predominio de la monarquía española. Aporta contexto sobre sus dominios y su lugar en las relaciones políticas de la época."
   },
   "INV-2026-059": {
     "numero": 59,
@@ -749,7 +749,7 @@
     "carpetas_drive": [
       "Historia Universal los Tiempos del Absolutismo - Larousse"
     ],
-    "descripcion": "Historia Universal los Tiempos del Absolutismo. Autor o responsable consignado: Larousse. Registro 59 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Presenta el periodo del absolutismo y la concentración de poder en las monarquías europeas. Ayuda a situar el funcionamiento de los Estados de la Edad Moderna."
   },
   "INV-2026-060": {
     "numero": 60,
@@ -776,7 +776,7 @@
     "carpetas_drive": [
       "Historia Universal Despotismo Ilustrado - Larousse"
     ],
-    "descripcion": "Historia Universal Despotismo Ilustrado. Autor o responsable consignado: Larousse. Registro 60 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Volumen dedicado al despotismo ilustrado. Su tema central es la relación entre el poder de los monarcas y los proyectos de reforma inspirados en ideas de la Ilustración."
   },
   "INV-2026-061": {
     "numero": 61,
@@ -803,7 +803,7 @@
     "carpetas_drive": [
       "Historia Universal las Revoluciones - Larousse"
     ],
-    "descripcion": "Historia Universal las Revoluciones. Autor o responsable consignado: Larousse. Registro 61 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Recorrido histórico por el periodo de las revoluciones. Permite situar los cambios políticos y sociales que acompañaron el cuestionamiento del orden establecido."
   },
   "INV-2026-062": {
     "numero": 62,
@@ -830,7 +830,7 @@
     "carpetas_drive": [
       "Historia Universal el Colonialismo Europeo - Larousse"
     ],
-    "descripcion": "Historia Universal el Colonialismo Europeo. Autor o responsable consignado: Larousse. Registro 62 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Estudio de la expansión colonial europea. Presenta el establecimiento de dominios fuera de Europa y los cambios en las relaciones entre las potencias y los territorios colonizados."
   },
   "INV-2026-063": {
     "numero": 63,
@@ -857,7 +857,7 @@
     "carpetas_drive": [
       "Historia Universal el Mundo en Crisis - Larousse"
     ],
-    "descripcion": "Historia Universal el Mundo en Crisis. Autor o responsable consignado: Larousse. Registro 63 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Este tomo de la Gran Historia Universal de Larousse aborda un periodo de crisis internacional. Es la entrega de la colección situada entre el colonialismo europeo y el volumen dedicado a la Primera Guerra Mundial."
   },
   "INV-2026-064": {
     "numero": 64,
@@ -884,7 +884,7 @@
     "carpetas_drive": [
       "Historia Universal la Primera Guerra Mundial - Larousse"
     ],
-    "descripcion": "Historia Universal la Primera Guerra Mundial. Autor o responsable consignado: Larousse. Registro 64 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Panorama de la Primera Guerra Mundial. Ayuda a situar el conflicto de 1914 a 1918 y sus consecuencias para el orden internacional."
   },
   "INV-2026-065": {
     "numero": 65,
@@ -911,7 +911,7 @@
     "carpetas_drive": [
       "Historia Universal la Segunda Guerra Mundial - Larousse"
     ],
-    "descripcion": "Historia Universal la Segunda Guerra Mundial. Autor o responsable consignado: Larousse. Registro 65 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Panorama de la Segunda Guerra Mundial. Presenta el conflicto que se extendió de 1939 a 1945 como parte de un recorrido por la historia contemporánea."
   },
   "INV-2026-066": {
     "numero": 66,
@@ -938,7 +938,7 @@
     "carpetas_drive": [
       "Historia Universal la Guerra Fría - Larousse"
     ],
-    "descripcion": "Historia Universal la Guerra Fría. Autor o responsable consignado: Larousse. Registro 66 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Volumen dedicado a la Guerra Fría. Su tema es la rivalidad entre Estados Unidos y la Unión Soviética y la formación de bloques tras la Segunda Guerra Mundial."
   },
   "INV-2026-068": {
     "numero": 68,
@@ -965,7 +965,7 @@
     "carpetas_drive": [
       "Atlas Departamental del Perú: Libertad Lambayeque - Germán Coronado"
     ],
-    "descripcion": "Atlas Departamental del Perú: Libertad Lambayeque. Autor o responsable consignado: Germán Coronado. Registro 68 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Atlas departamental dedicado a La Libertad y Lambayeque. Permite localizar ambas regiones y comparar su posición en la costa norte del Perú."
   },
   "INV-2026-069": {
     "numero": 69,
@@ -992,7 +992,7 @@
     "carpetas_drive": [
       "Atlas Departamental del Perú: Madre de Dios Ucayali - Germán Coronado"
     ],
-    "descripcion": "Atlas Departamental del Perú: Madre de Dios Ucayali. Autor o responsable consignado: Germán Coronado. Registro 69 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Atlas de Madre de Dios y Ucayali. Es una referencia cartográfica para ubicar estos departamentos amazónicos y los espacios que abarcan en el oriente peruano."
   },
   "INV-2026-070": {
     "numero": 70,
@@ -1019,7 +1019,7 @@
     "carpetas_drive": [
       "Atlas Departamental del Perú: Ayacucho Ica - Germán Coronado"
     ],
-    "descripcion": "Atlas Departamental del Perú: Ayacucho Ica. Autor o responsable consignado: Germán Coronado. Registro 70 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Atlas departamental de Ayacucho e Ica. Se puede usar para comparar la ubicación de un departamento andino y otro costero en el sur del Perú."
   },
   "INV-2026-072": {
     "numero": 72,
@@ -1046,7 +1046,7 @@
     "carpetas_drive": [
       "Atlas Departamental del Perú: Junín Huancavelica - Germán Coronado"
     ],
-    "descripcion": "Atlas Departamental del Perú: Junín Huancavelica. Autor o responsable consignado: Germán Coronado. Registro 72 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Atlas dedicado a Junín y Huancavelica. Aporta referencias para ubicar estos departamentos y estudiar su posición en el centro del país."
   },
   "INV-2026-073": {
     "numero": 73,
@@ -1073,7 +1073,7 @@
     "carpetas_drive": [
       "Atlas Departamental del Perú: Amazonas Cajamarca - Germán Coronado"
     ],
-    "descripcion": "Atlas Departamental del Perú: Amazonas Cajamarca. Autor o responsable consignado: Germán Coronado. Registro 73 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Atlas departamental de Amazonas y Cajamarca. Permite consultar la ubicación de ambos departamentos en el norte del Perú."
   },
   "INV-2026-076": {
     "numero": 76,
@@ -1100,7 +1100,7 @@
     "carpetas_drive": [
       "Atlas Departamental del Perú: Cuzco Apurímac - Germán Coronado"
     ],
-    "descripcion": "Atlas Departamental del Perú: Cuzco Apurímac. Autor o responsable consignado: Germán Coronado. Registro 76 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Atlas de Cusco y Apurímac. Sirve para situar estos departamentos en el sur andino y comparar sus territorios."
   },
   "INV-2026-077": {
     "numero": 77,
@@ -1127,7 +1127,7 @@
     "carpetas_drive": [
       "Atlas Departamental del Perú: Arequipa Moquegua - Germán Coronado"
     ],
-    "descripcion": "Atlas Departamental del Perú: Arequipa Moquegua. Autor o responsable consignado: Germán Coronado. Registro 77 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Atlas dedicado a Arequipa y Moquegua. Permite consultar la ubicación y extensión de ambos departamentos en el sur del Perú."
   },
   "INV-2026-078": {
     "numero": 78,
@@ -1154,7 +1154,7 @@
     "carpetas_drive": [
       "Atlas Departamental del Perú: Puno Tacna - Germán Coronado"
     ],
-    "descripcion": "Atlas Departamental del Perú: Puno Tacna. Autor o responsable consignado: Germán Coronado. Registro 78 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Atlas de Puno y Tacna. Es una referencia para ubicar la región del altiplano y el extremo sur del Perú."
   },
   "INV-2026-079": {
     "numero": 79,
@@ -1181,7 +1181,7 @@
     "carpetas_drive": [
       "Enciclopedia Ilustrada el Universo y la Tierra - Memo Larousse"
     ],
-    "descripcion": "Enciclopedia Ilustrada el Universo y la Tierra. Autor o responsable consignado: Memo Larousse. Registro 79 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Volumen ilustrado de la enciclopedia Memo Larousse dedicado al universo y a la Tierra. Sirve como introducción visual para estudiar nuestro planeta en su contexto astronómico."
   },
   "INV-2026-085": {
     "numero": 85,
@@ -1208,7 +1208,7 @@
     "carpetas_drive": [
       "Enciclopedia Ilustrada Países del Mundo I - Memo Larousse"
     ],
-    "descripcion": "Enciclopedia Ilustrada Países del Mundo I. Autor o responsable consignado: Memo Larousse. Registro 85 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Primer volumen ilustrado de Memo Larousse dedicado a los países del mundo. Facilita la consulta escolar sobre los países reunidos en esa entrega."
   },
   "INV-2026-087": {
     "numero": 87,
@@ -1235,7 +1235,7 @@
     "carpetas_drive": [
       "Enciclopedia Ilustrada Historia Universal - Memo Larousse"
     ],
-    "descripcion": "Enciclopedia Ilustrada Historia Universal. Autor o responsable consignado: Memo Larousse. Registro 87 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Enciclopedia ilustrada de historia universal. Puede consultarse para ubicar procesos y épocas históricas en un recorrido de alcance mundial."
   },
   "INV-2026-090": {
     "numero": 90,
@@ -1262,7 +1262,7 @@
     "carpetas_drive": [
       "Enciclopedia Ilustrada Estilos Modas - Memo Larousse"
     ],
-    "descripcion": "Enciclopedia Ilustrada Estilos Modas. Autor o responsable consignado: Memo Larousse. Registro 90 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Volumen ilustrado dedicado a estilos y modas. Permite explorar los cambios en las formas de vestir y en las preferencias estéticas."
   },
   "INV-2026-091": {
     "numero": 91,
@@ -1289,7 +1289,7 @@
     "carpetas_drive": [
       "Compendio Perú Histórico 1 - Teodoro Hampe Martínez"
     ],
-    "descripcion": "Compendio Perú Histórico 1. Autor o responsable consignado: Teodoro Hampe Martínez. Registro 91 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Primer tomo de Perú Histórico de Milla Batres. Expone la caída del Imperio inca y la instauración del orden colonial tras la conquista."
   },
   "INV-2026-092": {
     "numero": 92,
@@ -1316,7 +1316,7 @@
     "carpetas_drive": [
       "Compendio Perú Histórico 2 - Rubén Vargas"
     ],
-    "descripcion": "Compendio Perú Histórico 2. Autor o responsable consignado: Rubén Vargas. Registro 92 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Segundo tomo de Perú Histórico, sobre la administración del virreinato. Su subtítulo presenta el oro y los corsarios como parte del contexto de ese periodo."
   },
   "INV-2026-093": {
     "numero": 93,
@@ -1343,7 +1343,7 @@
     "carpetas_drive": [
       "Compendio Perú Histórico 3 - Rubén Vargas"
     ],
-    "descripcion": "Compendio Perú Histórico 3. Autor o responsable consignado: Rubén Vargas. Registro 93 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Tercer tomo de Perú Histórico, dedicado al gobierno de los virreyes y a la gran rebelión indígena. Sitúa ese levantamiento dentro de la historia del régimen colonial."
   },
   "INV-2026-094": {
     "numero": 94,
@@ -1370,7 +1370,7 @@
     "carpetas_drive": [
       "Compendio Perú Histórico 4 - Luis Miguel Glave"
     ],
-    "descripcion": "Compendio Perú Histórico 4. Autor o responsable consignado: Luis Miguel Glave. Registro 94 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Cuarto tomo de Perú Histórico. Examina la economía y la organización social del virreinato peruano."
   },
   "INV-2026-095": {
     "numero": 95,
@@ -1397,7 +1397,7 @@
     "carpetas_drive": [
       "Compendio Perú Histórico 5 - Jorge Cornejo Polar"
     ],
-    "descripcion": "Compendio Perú Histórico 5. Autor o responsable consignado: Jorge Cornejo Polar. Registro 95 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Quinto tomo de Perú Histórico, centrado en el arte y la literatura de la época virreinal. Pone el foco en la producción cultural del Perú colonial."
   },
   "INV-2026-096": {
     "numero": 96,
@@ -1424,7 +1424,7 @@
     "carpetas_drive": [
       "Compendio Perú Histórico 6 - Luis Duran Flores"
     ],
-    "descripcion": "Compendio Perú Histórico 6. Autor o responsable consignado: Luis Duran Flores. Registro 96 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Sexto tomo de Perú Histórico. Trata las guerras de independencia, el nacimiento de la República y el proyecto de la Confederación Perú-Boliviana."
   },
   "INV-2026-097": {
     "numero": 97,
@@ -1451,7 +1451,7 @@
     "carpetas_drive": [
       "Compendio Perú Histórico 7 - Luis Duran Flores"
     ],
-    "descripcion": "Compendio Perú Histórico 7. Autor o responsable consignado: Luis Duran Flores. Registro 97 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Séptimo tomo de Perú Histórico. Aborda la era del guano y la guerra del Pacífico como dos momentos centrales del siglo XIX peruano."
   },
   "INV-2026-098": {
     "numero": 98,
@@ -1478,7 +1478,7 @@
     "carpetas_drive": [
       "Compendio Perú Histórico 8 - Luis Duran Flores"
     ],
-    "descripcion": "Compendio Perú Histórico 8. Autor o responsable consignado: Luis Duran Flores. Registro 98 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Octavo tomo de Perú Histórico. Se adentra en el siglo XX y en los nuevos desafíos que esa etapa planteó a la República peruana."
   },
   "INV-2026-099": {
     "numero": 99,
@@ -1505,7 +1505,7 @@
     "carpetas_drive": [
       "Geología - Enric Bando Tarradellas"
     ],
-    "descripcion": "Geología. Autor o responsable consignado: Enric Bando Tarradellas. Registro 99 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Introducción a la geología. Sirve para estudiar la composición de la Tierra y los procesos naturales que dan forma a su superficie."
   },
   "INV-2026-100": {
     "numero": 100,
@@ -1532,7 +1532,7 @@
     "carpetas_drive": [
       "La Revolución de Túpac Amaru - José Bonilla Amado"
     ],
-    "descripcion": "La Revolución de Túpac Amaru. Autor o responsable consignado: José Bonilla Amado. Registro 100 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Obra centrada en la rebelión encabezada por Túpac Amaru II. Ofrece una referencia para estudiar el levantamiento de fines del siglo XVIII en el contexto colonial peruano."
   },
   "INV-2026-101": {
     "numero": 101,
@@ -1559,7 +1559,7 @@
     "carpetas_drive": [
       "Valores y Actitudes Desarrollo Humano - Rolando Maggi Yáñez"
     ],
-    "descripcion": "Valores y Actitudes Desarrollo Humano. Autor o responsable consignado: Rolando Maggi Yáñez. Registro 101 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Material sobre el vínculo entre los valores, las actitudes y el desarrollo humano. Propone un marco para reflexionar sobre las decisiones personales y la convivencia."
   },
   "INV-2026-102": {
     "numero": 102,
@@ -1586,7 +1586,7 @@
     "carpetas_drive": [
       "Tiempo Ciencias Sociales: Geografía - J. Pons Granja"
     ],
-    "descripcion": "Tiempo Ciencias Sociales: Geografía. Autor o responsable consignado: J. Pons Granja. Registro 102 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Volumen de la serie Tiempo dedicado a la geografía dentro de las ciencias sociales. Apoya el estudio del espacio geográfico y su relación con las actividades humanas."
   },
   "INV-2026-103": {
     "numero": 103,
@@ -1620,7 +1620,7 @@
     "carpetas_drive": [
       "Geografía e Historia Ciencias Sociales 1, 2 y 3 - Rocío Chirinos Montalbetti"
     ],
-    "descripcion": "Geografía e Historia Ciencias Sociales 1, 2 y 3. Autor o responsable consignado: Rocío Chirinos Montalbetti. Registro 103 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Material escolar que reúne Geografía e Historia de Ciencias Sociales 1, 2 y 3. Sirve para consultar los contenidos correspondientes a esos tres niveles."
   },
   "INV-2026-104": {
     "numero": 104,
@@ -1647,7 +1647,7 @@
     "carpetas_drive": [
       "Historia de América - M. Hernández Sánchez"
     ],
-    "descripcion": "Historia de América. Autor o responsable consignado: M. Hernández Sánchez. Registro 104 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Estudio histórico dedicado a América. Es una obra de consulta para situar procesos del continente dentro de una perspectiva histórica común."
   },
   "INV-2026-105": {
     "numero": 105,
@@ -1674,7 +1674,7 @@
     "carpetas_drive": [
       "Historia y Geografía - Juan Augusto Benavides"
     ],
-    "descripcion": "Historia y Geografía. Autor o responsable consignado: Juan Augusto Benavides. Registro 105 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Texto de historia y geografía de Juan Augusto Benavides. Reúne ambas disciplinas en una referencia escolar para relacionar hechos históricos y espacios geográficos."
   },
   "INV-2026-107": {
     "numero": 107,
@@ -1701,7 +1701,7 @@
     "carpetas_drive": [
       "Historia de la Literatura Hispanoamericana 1,2,3,4 - José Miguel Oviedo"
     ],
-    "descripcion": "Historia y Geografía: Economía. Autor o responsable consignado: Fabrizio Tualdo. Registro 107 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Material de historia y geografía con enfoque en economía. Permite estudiar las actividades económicas en relación con el espacio donde se desarrollan."
   },
   "INV-2026-108": {
     "numero": 108,
@@ -1728,7 +1728,7 @@
     "carpetas_drive": [
       "Historia y Geografía - Julio Villanueva Sotomayor"
     ],
-    "descripcion": "Historia y Geografía. Autor o responsable consignado: Julio Villanueva Sotomayor. Registro 108 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Texto de Julio Villanueva Sotomayor dedicado a historia y geografía. Puede consultarse en el estudio de los procesos históricos y de sus escenarios geográficos."
   },
   "INV-2026-109": {
     "numero": 109,
@@ -1755,7 +1755,7 @@
     "carpetas_drive": [
       "Atlas Universal y del Perú - Máximo Sagredo"
     ],
-    "descripcion": "Atlas Universal y del Perú. Autor o responsable consignado: Máximo Sagredo. Registro 109 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Atlas de alcance mundial con una sección dedicada al Perú. Permite consultar referencias cartográficas del país y situarlo en relación con el resto del mundo."
   },
   "INV-2026-110": {
     "numero": 110,
@@ -1789,7 +1789,7 @@
     "carpetas_drive": [
       "Gran Atlas Universal y del Perú - Luis Navarrete Lechuga"
     ],
-    "descripcion": "Gran Atlas Universal y del Perú. Autor o responsable consignado: Luis Navarrete Lechuga. Registro 110 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Atlas de consulta de Luis Navarrete Lechuga dedicado al Perú y al mundo. Reúne en una misma obra material cartográfico de alcance nacional y universal."
   },
   "INV-2026-111": {
     "numero": 111,
@@ -1823,7 +1823,7 @@
     "carpetas_drive": [
       "Historia del Perú 1 - Ada Muñoz de Flores"
     ],
-    "descripcion": "Historia del Perú 1. Autor o responsable consignado: Ada Muñoz de Flores. Registro 111 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Primer volumen de la serie Historia del Perú de Santillana. Forma parte de un recorrido histórico en tomos con apoyo visual."
   },
   "INV-2026-112": {
     "numero": 112,
@@ -1850,7 +1850,7 @@
     "carpetas_drive": [
       "Historia del Perú 2 - Ada Muñoz de Flores"
     ],
-    "descripcion": "Historia del Perú 2. Autor o responsable consignado: Ada Muñoz de Flores. Registro 112 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Segundo volumen de la serie Historia del Perú de Santillana. Continúa la colección y ofrece material de consulta sobre el pasado del país."
   },
   "INV-2026-113": {
     "numero": 113,
@@ -1877,7 +1877,7 @@
     "carpetas_drive": [
       "Historia del Perú en el Proceso Americano - Elías Toledo Espinoza"
     ],
-    "descripcion": "Historia del Perú en el Proceso Americano. Autor o responsable consignado: Elías Toledo Espinoza. Registro 113 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Presenta la historia peruana en relación con el desarrollo histórico del continente americano. Su enfoque permite comparar los procesos del Perú con los de su entorno regional."
   },
   "INV-2026-114": {
     "numero": 114,
@@ -1911,7 +1911,7 @@
     "carpetas_drive": [
       "Compendio de Historia del Perú - Gustavo Pons Muzzo"
     ],
-    "descripcion": "Compendio de Historia del Perú. Autor o responsable consignado: Gustavo Pons Muzzo. Registro 114 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Compendio de Gustavo Pons Muzzo dedicado a la historia peruana. Funciona como referencia de conjunto para el estudio del pasado del país."
   },
   "INV-2026-115": {
     "numero": 115,
@@ -1938,7 +1938,7 @@
     "carpetas_drive": [
       "Ciencias Sociales: Persona y Sociedad - Juan Castillo"
     ],
-    "descripcion": "Ciencias Sociales: Persona y Sociedad. Autor o responsable consignado: Juan Castillo. Registro 115 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Texto de ciencias sociales centrado en la persona y la sociedad. Propone estudiar las relaciones entre la vida individual y la organización social."
   },
   "INV-2026-116": {
     "numero": 116,
@@ -1972,7 +1972,7 @@
     "carpetas_drive": [
       "Historia del Perú: Lexus - Lexus"
     ],
-    "descripcion": "Historia del Perú: Lexus. Autor o responsable consignado: Lexus. Registro 116 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Obra de consulta sobre la historia del Perú publicada por Lexus. Reúne en un solo título un panorama del pasado del país."
   },
   "INV-2026-117": {
     "numero": 117,
@@ -1999,7 +1999,7 @@
     "carpetas_drive": [
       "Perú Incaico - José Antonio del Busto"
     ],
-    "descripcion": "Perú Incaico. Autor o responsable consignado: José Antonio del Busto. Registro 117 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Estudio de José Antonio del Busto sobre el Perú incaico. Su tema central es el mundo de los incas antes de la conquista española."
   },
   "INV-2026-118": {
     "numero": 118,
@@ -2026,7 +2026,7 @@
     "carpetas_drive": [
       "Los Héroes de la Breña - Germán Parra Herrera"
     ],
-    "descripcion": "Los Héroes de la Breña. Autor o responsable consignado: Germán Parra Herrera. Registro 118 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Libro centrado en los protagonistas de la campaña de la Breña. Sirve para estudiar la resistencia peruana en los Andes durante la guerra del Pacífico."
   },
   "INV-2026-119": {
     "numero": 119,
@@ -2053,7 +2053,7 @@
     "carpetas_drive": [
       "Historia General del Perú: Culturas Preincas - Germán Coronado"
     ],
-    "descripcion": "Historia General del Perú: Culturas Preincas. Autor o responsable consignado: Germán Coronado. Registro 119 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Volumen de historia general dedicado a las culturas preincas del Perú. Presenta el mundo andino que precedió al surgimiento del Estado inca."
   },
   "INV-2026-120": {
     "numero": 120,
@@ -2080,7 +2080,7 @@
     "carpetas_drive": [
       "Historia General del Peru los Incas - German Coronado"
     ],
-    "descripcion": "Historia General del Peru los Incas. Autor o responsable consignado: German Coronado. Registro 120 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Volumen de historia general dedicado a los incas. Ofrece una referencia para estudiar el desarrollo del Tawantinsuyo y su lugar en la historia peruana."
   },
   "INV-2026-121": {
     "numero": 121,
@@ -2107,7 +2107,7 @@
     "carpetas_drive": [
       "Historia General la Conquista - German Coronado"
     ],
-    "descripcion": "Historia General la Conquista. Autor o responsable consignado: German Coronado. Registro 121 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Volumen que aborda la conquista española del Perú. Su tema es el proceso que puso fin al dominio inca e inició la instauración del poder colonial."
   },
   "INV-2026-122": {
     "numero": 122,
@@ -2134,7 +2134,7 @@
     "carpetas_drive": [
       "Historia General Virreynato - German Coronado"
     ],
-    "descripcion": "Historia General Virreynato. Autor o responsable consignado: German Coronado. Registro 122 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Volumen dedicado al virreinato del Perú. Permite estudiar el periodo en que el territorio se organizó bajo la administración colonial española."
   },
   "INV-2026-123": {
     "numero": 123,
@@ -2175,7 +2175,7 @@
     "carpetas_drive": [
       "Historia General Republicana - German Coronado"
     ],
-    "descripcion": "Historia General Republicana. Autor o responsable consignado: German Coronado. Registro 123 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Volumen de historia general centrado en el Perú republicano. Presenta el periodo abierto por la independencia y la formación del nuevo Estado."
   },
   "INV-2026-124": {
     "numero": 124,
@@ -2202,7 +2202,7 @@
     "carpetas_drive": [
       "Peru Preincaico - German Coronado"
     ],
-    "descripcion": "Peru Preincaico. Autor o responsable consignado: German Coronado. Registro 124 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Texto dedicado al Perú anterior a los incas. Aporta un marco para estudiar el desarrollo de las sociedades prehispánicas antes del Tawantinsuyo."
   },
   "INV-2026-125": {
     "numero": 125,
@@ -2236,7 +2236,7 @@
     "carpetas_drive": [
       "Historia del Peru 3 - Jose Antonio del Busto"
     ],
-    "descripcion": "Historia del Peru 3. Autor o responsable consignado: Jose Antonio del Busto. Registro 125 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Tercer volumen de Historia del Perú de Santillana. Forma parte de la serie escolar dedicada al pasado peruano."
   },
   "INV-2026-127": {
     "numero": 127,
@@ -2277,7 +2277,7 @@
     "carpetas_drive": [
       "La Guerra de America entre Chile, Peru y Bolivia - JUAN Benavides Estrada"
     ],
-    "descripcion": "La Guerra de America entre Chile, Peru y Bolivia. Autor o responsable consignado: JUAN Benavides Estrada. Registro 127 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Estudio sobre la guerra del Pacífico, en la que participaron Chile, Perú y Bolivia. Sirve para ubicar el conflicto que comenzó en 1879 y a los países involucrados."
   },
   "INV-2026-128": {
     "numero": 128,
@@ -2304,7 +2304,7 @@
     "carpetas_drive": [
       "Nueva Historia General del Peru - Tomas Chevarro"
     ],
-    "descripcion": "Nueva Historia General del Peru. Autor o responsable consignado: Tomas Chevarro. Registro 128 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Obra de conjunto sobre la historia peruana, publicada bajo el título Nueva Historia General del Perú. Ofrece una referencia para situar los distintos periodos del pasado nacional."
   },
   "INV-2026-129": {
     "numero": 129,
@@ -2331,7 +2331,7 @@
     "carpetas_drive": [
       "Historia Universal Epoca Moderna - L.G.Lumbreras"
     ],
-    "descripcion": "Historia Universal Epoca Moderna. Autor o responsable consignado: L.G.Lumbreras. Registro 129 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Volumen dedicado a la Edad Moderna dentro de la historia universal. Sirve de referencia para situar ese periodo entre el mundo medieval y la época contemporánea."
   },
   "INV-2026-130": {
     "numero": 130,
@@ -2358,7 +2358,7 @@
     "carpetas_drive": [
       "Los Movimientos Precursores Emancipacion - Oscar Secco Ellauri"
     ],
-    "descripcion": "Los Movimientos Precursores Emancipacion. Autor o responsable consignado: Oscar Secco Ellauri. Registro 130 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Texto sobre los movimientos precursores de la emancipación. Su enfoque se centra en las iniciativas y corrientes que precedieron a la independencia."
   },
   "INV-2026-131": {
     "numero": 131,
@@ -2385,7 +2385,7 @@
     "carpetas_drive": [
       "Historia del Peru y del Mundo - Joseph Perez"
     ],
-    "descripcion": "Historia del Peru y del Mundo. Autor o responsable consignado: Joseph Perez. Registro 131 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Obra de historia que reúne referencias sobre el Perú y el resto del mundo. Permite estudiar el pasado nacional junto con procesos de alcance internacional."
   },
   "INV-2026-132": {
     "numero": 132,
@@ -2412,7 +2412,7 @@
     "carpetas_drive": [
       "Bolognesi - Juan Castillo Morales"
     ],
-    "descripcion": "Bolognesi. Autor o responsable consignado: Juan Castillo Morales. Registro 132 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Publicación centrada en Francisco Bolognesi, militar peruano vinculado a la defensa de Arica durante la guerra del Pacífico. La portada lo presenta en uniforme."
   },
   "INV-2026-133": {
     "numero": 133,
@@ -2439,7 +2439,7 @@
     "carpetas_drive": [
       "La Droga Escondida - Mauricio Navea"
     ],
-    "descripcion": "La Droga Escondida. Autor o responsable consignado: Mauricio Navea. Registro 133 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Libro centrado en el problema de la droga y en lo difícil que puede ser reconocerlo cuando se oculta. La cubierta plantea el tema desde una perspectiva de detección y prevención."
   },
   "INV-2026-134": {
     "numero": 134,
@@ -2473,7 +2473,7 @@
     "carpetas_drive": [
       "La Educacion de los Excluidos - Shoper"
     ],
-    "descripcion": "La Educacion de los Excluidos. Autor o responsable consignado: Shoper. Registro 134 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Texto sobre la educación de personas y grupos en situación de exclusión. Su tema es el acceso a la educación y su relación con las desigualdades sociales."
   },
   "INV-2026-136": {
     "numero": 136,
@@ -2500,7 +2500,7 @@
     "carpetas_drive": [
       "Biologia - Hugo Ferre"
     ],
-    "descripcion": "Biologia. Autor o responsable consignado: Hugo Ferre. Registro 136 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Texto general de biología para consulta escolar. Su área de estudio son los seres vivos y los procesos que permiten entender su funcionamiento."
   },
   "INV-2026-139": {
     "numero": 139,
@@ -2527,7 +2527,7 @@
     "carpetas_drive": [
       "Territorio del Condor - A.F.Investigadores"
     ],
-    "descripcion": "Territorio del Condor. Autor o responsable consignado: A.F.Investigadores. Registro 139 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Kuntursuyo, El territorio del cóndor, es una obra de Bárbara D’Achille sobre la naturaleza andina. El cóndor y su territorio sirven como punto de partida para explorar ese entorno."
   },
   "INV-2026-140": {
     "numero": 140,
@@ -2554,7 +2554,7 @@
     "carpetas_drive": [
       "Atlas Basico de Anatomia - Barbara Achille"
     ],
-    "descripcion": "Atlas Basico de Anatomia. Autor o responsable consignado: Barbara Achille. Registro 140 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Atlas ilustrado de anatomía humana. Permite localizar órganos y estructuras del cuerpo y consultar cómo se distribuyen en sus distintas regiones."
   },
   "INV-2026-141": {
     "numero": 141,
@@ -2581,7 +2581,7 @@
     "carpetas_drive": [
       "Territorio de Jaguar - Bárbara Achille"
     ],
-    "descripcion": "Territorio de Jaguar. Autor o responsable consignado: Bárbara Achille. Registro 141 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Obra de divulgación de Bárbara D’Achille centrada en el jaguar y su territorio. Acerca al lector a la fauna y los ambientes naturales que ocupa este felino."
   },
   "INV-2026-142": {
     "numero": 142,
@@ -2608,7 +2608,7 @@
     "carpetas_drive": [
       "Ciencia, Ambiente, Tecnología - César Ruiz Somocur"
     ],
-    "descripcion": "Ciencia, Ambiente, Tecnología. Autor o responsable consignado: César Ruiz Somocur. Registro 142 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Material escolar que relaciona la ciencia, el ambiente y la tecnología. Apoya el estudio de fenómenos naturales en conexión con su entorno y sus aplicaciones."
   },
   "INV-2026-143": {
     "numero": 143,
@@ -2642,7 +2642,7 @@
     "carpetas_drive": [
       "Ciencias Naturales 2 - N. Boixaderas"
     ],
-    "descripcion": "Ciencias Naturales 2. Autor o responsable consignado: N. Boixaderas. Registro 143 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Segundo volumen de Ciencias Naturales de N. Boixaderas. Forma parte de una serie de estudio escolar de los seres vivos y su medio."
   },
   "INV-2026-145": {
     "numero": 145,
@@ -2676,7 +2676,7 @@
     "carpetas_drive": [
       "Ciencias Naturales Gaia - Miguel Fernández"
     ],
-    "descripcion": "Ciencias Naturales Gaia. Autor o responsable consignado: Miguel Fernández. Registro 145 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Texto de ciencias naturales de la serie Gaia. Sirve de apoyo al estudio escolar de los fenómenos naturales y del ambiente."
   },
   "INV-2026-147": {
     "numero": 147,
@@ -2710,7 +2710,7 @@
     "carpetas_drive": [
       "Ecorregiones y Ecosistemas del Perú - Antonio Brack Egg"
     ],
-    "descripcion": "Ecorregiones y Ecosistemas del Perú. Autor o responsable consignado: Antonio Brack Egg. Registro 147 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Obra de referencia sobre las ecorregiones y los ecosistemas del Perú. Ayuda a reconocer la diversidad de ambientes en el territorio y a relacionarla con las distintas formas de vida."
   },
   "INV-2026-166": {
     "numero": 166,
@@ -2737,7 +2737,7 @@
     "carpetas_drive": [
       "Un mundo para Julius - Alfredo Bryce Echenique"
     ],
-    "descripcion": "Un mundo para Julius. Autor o responsable consignado: Alfredo Bryce Echenique. Registro 166 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Julius crece en una familia acomodada de Lima y observa con curiosidad el mundo de los adultos. A través de su mirada, la novela retrata la distancia entre su familia y las personas que trabajan para ella."
   },
   "INV-2026-167": {
     "numero": 167,
@@ -2764,7 +2764,7 @@
     "carpetas_drive": [
       "El perfume - Erick Süskind"
     ],
-    "descripcion": "El perfume. Autor o responsable consignado: Patrick Süskind. Registro 167 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Jean-Baptiste Grenouille posee un olfato extraordinario y se obsesiona con crear una fragancia perfecta. La novela sigue su aprendizaje y sus crímenes en la Francia del siglo XVIII."
   },
   "INV-2026-168": {
     "numero": 168,
@@ -2791,7 +2791,7 @@
     "carpetas_drive": [
       "Los Inocentes - Oswaldo Reynoso"
     ],
-    "descripcion": "Los Inocentes. Autor o responsable consignado: Oswaldo Reynoso. Registro 168 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Cinco relatos siguen a jóvenes de una pandilla en Lima. Su manera de hablar, sus recorridos por la ciudad y sus amistades dejan ver la búsqueda de identidad y pertenencia en la adolescencia."
   },
   "INV-2026-169": {
     "numero": 169,
@@ -2818,7 +2818,7 @@
     "carpetas_drive": [
       "Un mundo mejor - Irene Silva"
     ],
-    "descripcion": "Un mundo mejor. Autor o responsable consignado: Irene Silva. Registro 169 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Hacia un mundo mejor, de Irene Silva de Santolalla, es un texto de educación familiar. La cubierta identifica la formación en el ámbito familiar como su tema central."
   },
   "INV-2026-170": {
     "numero": 170,
@@ -2845,7 +2845,7 @@
     "carpetas_drive": [
       "Una última oportunidad - Brent Harlinger"
     ],
-    "descripcion": "Una última oportunidad. Autor o responsable consignado: Brent Harlinger. Registro 170 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Un adolescente que vive en un hogar de acogida empieza a estudiar en otro colegio. Allí afronta el rechazo de compañeros que prejuzgan a quienes vienen del orfanato, y busca hacerse un lugar en su nuevo entorno."
   },
   "INV-2026-171": {
     "numero": 171,
@@ -2872,7 +2872,7 @@
     "carpetas_drive": [
       "El sueño del Celta - Mario Vargas Llosa"
     ],
-    "descripcion": "El sueño del Celta. Autor o responsable consignado: Mario Vargas Llosa. Registro 171 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Novela sobre Roger Casement, diplomático irlandés que denunció abusos en el Congo y la Amazonía. Su trayectoria enlaza la violencia del colonialismo con su participación en la causa independentista irlandesa."
   },
   "INV-2026-172": {
     "numero": 172,
@@ -2906,7 +2906,7 @@
     "carpetas_drive": [
       "Matalaché - Enrique López A."
     ],
-    "descripcion": "Matalaché. Autor o responsable consignado: Enrique López A.. Registro 172 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "En la Piura colonial, María Luz se enamora de José Manuel, un hombre esclavizado en la hacienda de su padre. La novela sitúa esa relación en una sociedad marcada por la esclavitud y la jerarquía racial."
   },
   "INV-2026-173": {
     "numero": 173,
@@ -2933,7 +2933,7 @@
     "carpetas_drive": [
       "Biblioteca Hombre del Perú - César Vallejo"
     ],
-    "descripcion": "Biblioteca Hombre del Perú. Autor o responsable consignado: César Vallejo. Registro 173 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Volumen de la serie Biblioteca Hombres del Perú que reúne perfiles de Ricardo Palma y César Vallejo. Permite acercarse a dos figuras centrales de la literatura peruana."
   },
   "INV-2026-174": {
     "numero": 174,
@@ -2960,7 +2960,7 @@
     "carpetas_drive": [
       "Cuentos del Perú profundo - Danilo Sánchez"
     ],
-    "descripcion": "Cuentos del Perú profundo. Autor o responsable consignado: Danilo Sánchez. Registro 174 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Antología de cuentos peruanos reunida bajo el título Cuentos del Perú profundo. Presenta distintas voces de la narrativa breve del país."
   },
   "INV-2026-175": {
     "numero": 175,
@@ -2994,7 +2994,7 @@
     "carpetas_drive": [
       "La Anaconda del Samiria - Roger Rumrrill"
     ],
-    "descripcion": "La Anaconda del Samiria. Autor o responsable consignado: Roger Rumrrill. Registro 175 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Róger Rumrrill reúne nueve relatos sobre la Amazonía peruana y los seres extraordinarios que la habitan. Las historias acercan al lector a la diversidad de la selva y plantean la importancia de cuidarla."
   },
   "INV-2026-177": {
     "numero": 177,
@@ -3021,7 +3021,7 @@
     "carpetas_drive": [
       "La Tía Julia - Mario Vargas Llosa"
     ],
-    "descripcion": "La Tía Julia. Autor o responsable consignado: Mario Vargas Llosa. Registro 177 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Un joven que aspira a escribir se enamora de su tía política Julia y conoce a un célebre autor de radionovelas. La novela intercala su historia amorosa con episodios de ficción radiofónica."
   },
   "INV-2026-178": {
     "numero": 178,
@@ -3055,7 +3055,7 @@
     "carpetas_drive": [
       "De Abajo - Mariano Azuela"
     ],
-    "descripcion": "De Abajo. Autor o responsable consignado: Mariano Azuela. Registro 178 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Demetrio Macías se une a la lucha armada durante la Revolución mexicana. Al seguir a su grupo, la novela muestra la violencia y las contradicciones que experimentan quienes participan en el conflicto."
   },
   "INV-2026-179": {
     "numero": 179,
@@ -3082,7 +3082,7 @@
     "carpetas_drive": [
       "Relatos Al Atardecer - Urbano Muñoz"
     ],
-    "descripcion": "Relatos Al Atardecer. Autor o responsable consignado: Urbano Muñoz. Registro 179 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Colección de relatos del escritor ayacuchano Urbano Muñoz Ruiz. Reúne su narrativa breve en un volumen titulado Relatos al atardecer."
   },
   "INV-2026-180": {
     "numero": 180,
@@ -3109,7 +3109,7 @@
     "carpetas_drive": [
       "Al pie de Andinia - Urbano Muñoz"
     ],
-    "descripcion": "Al pie de Andinia. Autor o responsable consignado: Urbano Muñoz. Registro 180 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Obra del escritor ayacuchano Urbano Muñoz Ruiz publicada por Ediciones Altazor. El ejemplar lleva por título Al pie de Andinía."
   },
   "INV-2026-181": {
     "numero": 181,
@@ -3136,7 +3136,7 @@
     "carpetas_drive": [
       "Las siete semillas - David Fischman"
     ],
-    "descripcion": "Las siete semillas. Autor o responsable consignado: David Fischman. Registro 181 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Un empresario busca orientación para cambiar su manera de vivir y trabajar. A través de su relación con un maestro, el libro presenta enseñanzas sobre el autoconocimiento y el liderazgo personal."
   },
   "INV-2026-182": {
     "numero": 182,
@@ -3170,7 +3170,7 @@
     "carpetas_drive": [
       "La Palabra del Mudo - Julio Ramón Ribeyro"
     ],
-    "descripcion": "La Palabra del Mudo. Autor o responsable consignado: Julio Ramón Ribeyro. Registro 182 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Selección de cuentos de Julio Ramón Ribeyro. Sus relatos se acercan a personajes corrientes y muestran, con ironía y sensibilidad, la soledad, las ilusiones y los desencantos de la vida cotidiana."
   },
   "INV-2026-183": {
     "numero": 183,
@@ -3197,7 +3197,7 @@
     "carpetas_drive": [
       "Amauta y su influencia - Alberto Tauro"
     ],
-    "descripcion": "Amauta y su influencia. Autor o responsable consignado: Alberto Tauro. Registro 183 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Estudio de Alberto Tauro sobre la revista Amauta y su influencia. Presenta la revista como un espacio de intercambio intelectual de la cultura peruana del siglo XX."
   },
   "INV-2026-184": {
     "numero": 184,
@@ -3224,7 +3224,7 @@
     "carpetas_drive": [
       "El artista y la epoca - José Carlos Mariategui"
     ],
-    "descripcion": "El artista y la epoca. Autor o responsable consignado: José Carlos Mariategui. Registro 184 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Conjunto de ensayos de José Carlos Mariátegui sobre el arte y su relación con la sociedad. Examina cómo el trabajo artístico se vincula con las ideas y los conflictos de su época."
   },
   "INV-2026-185": {
     "numero": 185,
@@ -3251,7 +3251,7 @@
     "carpetas_drive": [
       "Fuente Ovejuna - Lope de Vega"
     ],
-    "descripcion": "Fuente Ovejuna. Autor o responsable consignado: Lope de Vega. Registro 185 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Los habitantes de Fuente Ovejuna se rebelan frente a los abusos de su comendador. En esta obra teatral de Lope de Vega, la comunidad se protege al asumir en conjunto la responsabilidad de lo sucedido."
   },
   "INV-2026-186": {
     "numero": 186,
@@ -3278,7 +3278,7 @@
     "carpetas_drive": [
       "Los 7 ensayos de la Interpretación de la realidad Peruana - Honore de Balzac"
     ],
-    "descripcion": "Los 7 ensayos de la Interpretación de la realidad Peruana. Autor o responsable consignado: José Carlos Mariátegui. Registro 186 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Ensayos que examinan la economía peruana, el problema de la tierra y la condición de los pueblos indígenas. Mariátegui incorpora también la educación, la religión, el centralismo y la literatura a su análisis del país."
   },
   "INV-2026-188": {
     "numero": 188,
@@ -3326,7 +3326,7 @@
     "carpetas_drive": [
       "Romeo y Julieta - Mario Vargas Lloza"
     ],
-    "descripcion": "Romeo y Julieta. Autor o responsable consignado: William Shakespeare. Registro 188 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Romeo y Julieta se enamoran en Verona pese a la enemistad entre sus familias. La tragedia sigue sus intentos de sostener la relación y las consecuencias del conflicto familiar."
   },
   "INV-2026-190": {
     "numero": 190,
@@ -3360,7 +3360,7 @@
     "carpetas_drive": [
       "La casa verde - Miguel Carmena Laredo"
     ],
-    "descripcion": "La casa verde. Autor o responsable consignado: Mario Vargas Llosa. Registro 190 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Novela que cruza historias de Piura y de la Amazonía peruana. Sus personajes conectan lugares y épocas distintas, desde la casa que da título al libro hasta las misiones y poblados de la selva."
   },
   "INV-2026-191": {
     "numero": 191,
@@ -3387,7 +3387,7 @@
     "carpetas_drive": [
       "Elise para Pancho - José María Arguedas"
     ],
-    "descripcion": "Ética para Pancho. Autor o responsable consignado: Miguel Carmena Laredo. Registro 191 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Lectura sobre ética para estudiantes. El tema central es la reflexión sobre la conducta y las decisiones personales."
   },
   "INV-2026-193": {
     "numero": 193,
@@ -3414,7 +3414,7 @@
     "carpetas_drive": [
       "Los Cien mejores poemas - J. Castañon"
     ],
-    "descripcion": "Los Cien mejores poemas. Autor o responsable consignado: Salvador Díaz Mirón. Registro 193 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Antología de poemas de Salvador Díaz Mirón. Reúne una selección de su obra en verso y permite acercarse al estilo del poeta mexicano."
   },
   "INV-2026-194": {
     "numero": 194,
@@ -3441,7 +3441,7 @@
     "carpetas_drive": [
       "Pasion por Vallejo - David Fischman"
     ],
-    "descripcion": "Pasión por Vallejo. Autor o responsable consignado: Jorge Castañón. Registro 194 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Ensayo de José Manuel Castañón dedicado a César Vallejo. Presenta una lectura personal de la figura del poeta y de la importancia que tuvo su obra para el autor."
   },
   "INV-2026-195": {
     "numero": 195,
@@ -3468,7 +3468,7 @@
     "carpetas_drive": [
       "El espejo del lider - Fernando de Rojas"
     ],
-    "descripcion": "El espejo del líder. Autor o responsable consignado: David Fischman. Registro 195 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Libro sobre el liderazgo y la reflexión personal. Propone examinar las propias conductas y la manera en que influyen en el trabajo con otras personas."
   },
   "INV-2026-196": {
     "numero": 196,
@@ -3495,7 +3495,7 @@
     "carpetas_drive": [
       "La Celestina - Robert T. Kiyosaki"
     ],
-    "descripcion": "La Celestina. Autor o responsable consignado: Fernando de Rojas. Registro 196 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Calisto recurre a Celestina para acercarse a Melibea. La obra muestra cómo el deseo, el interés y la manipulación desencadenan consecuencias trágicas para quienes intervienen."
   },
   "INV-2026-197": {
     "numero": 197,
@@ -3522,7 +3522,7 @@
     "carpetas_drive": [
       "Niño Rico niño listo - Harriet Beecher"
     ],
-    "descripcion": "Niño rico, niño listo. Autor o responsable consignado: Robert T. Kiyosaki. Registro 197 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Libro de educación financiera para familias. Robert T. Kiyosaki propone que los jóvenes aprendan a pensar en el dinero, el ahorro y las decisiones económicas."
   },
   "INV-2026-198": {
     "numero": 198,
@@ -3556,7 +3556,7 @@
     "carpetas_drive": [
       "La casa del Teacher - José María Arguedas"
     ],
-    "descripcion": "La cabaña del tío Tom. Autor o responsable consignado: Harriet Beecher Stowe. Registro 198 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Novela que sigue a Tom y a otras personas esclavizadas en Estados Unidos. A través de sus historias, Harriet Beecher Stowe denuncia la separación de familias y la violencia de la esclavitud."
   },
   "INV-2026-199": {
     "numero": 199,
@@ -3583,7 +3583,7 @@
     "carpetas_drive": [
       "Relatos completos - Miguel Asturias"
     ],
-    "descripcion": "Relatos completos. Autor o responsable consignado: José María Arguedas. Registro 199 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Reúne la narrativa breve de José María Arguedas. Sus relatos acercan al lector a la vida andina, a las relaciones entre comunidades y haciendas y a la convivencia del quechua y el castellano."
   },
   "INV-2026-200": {
     "numero": 200,
@@ -3610,7 +3610,7 @@
     "carpetas_drive": [
       "Hombres de Maíz - Inka Garcilaso de la V."
     ],
-    "descripcion": "Hombres de Maíz. Autor o responsable consignado: Miguel Ángel Asturias. Registro 200 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Novela que enfrenta la relación sagrada de los pueblos indígenas con el maíz y su explotación comercial. Asturias combina el relato de ese conflicto con mitos y formas de expresión de raíz maya."
   },
   "INV-2026-201": {
     "numero": 201,
@@ -3665,7 +3665,7 @@
     "carpetas_drive": [
       "Comentarios Reales - Inka Garcilaso de la V."
     ],
-    "descripcion": "Comentarios Reales. Autor o responsable consignado: Inca Garcilaso de la Vega. Registro 201 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Obra en la que el Inca Garcilaso de la Vega relata la historia y las costumbres del mundo inca. Su perspectiva combina recuerdos y tradiciones andinas con la escritura histórica de su época."
   },
   "INV-2026-202": {
     "numero": 202,
@@ -3713,7 +3713,7 @@
     "carpetas_drive": [
       "El mundo es ancho y ajeno - Ciro Alegria"
     ],
-    "descripcion": "El mundo es ancho y ajeno. Autor o responsable consignado: Ciro Alegria. Registro 202 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "La comunidad andina de Rumi lucha por sus tierras frente a la presión de un hacendado. La novela sigue a Rosendo Maqui y a otros comuneros y muestra lo que significa el despojo para su vida colectiva."
   },
   "INV-2026-203": {
     "numero": 203,
@@ -3754,7 +3754,7 @@
     "carpetas_drive": [
       "La Serpiente de Oro - Ciro Alegria"
     ],
-    "descripcion": "La Serpiente de Oro. Autor o responsable consignado: Ciro Alegria. Registro 203 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Novela sobre habitantes de las riberas del Marañón y su relación con el río. Los balseros, sus relatos y las crecidas muestran cómo el paisaje condiciona el trabajo y la vida de la comunidad."
   },
   "INV-2026-204": {
     "numero": 204,
@@ -3781,7 +3781,7 @@
     "carpetas_drive": [
       "El Zorro de arriba el zorro de abajo - José María Arguedas"
     ],
-    "descripcion": "El Zorro de arriba el zorro de abajo. Autor o responsable consignado: José María Arguedas. Registro 204 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Novela situada en Chimbote durante el auge de la pesca industrial. Las voces de sus personajes se entrelazan con los diarios del autor y muestran una ciudad transformada por la migración y el trabajo."
   },
   "INV-2026-205": {
     "numero": 205,
@@ -3808,7 +3808,7 @@
     "carpetas_drive": [
       "Diamantes y Pedernales - José María Arguedas"
     ],
-    "descripcion": "Diamantes y Pedernales. Autor o responsable consignado: José María Arguedas. Registro 205 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Relato de José María Arguedas que sigue al arpista Mariano y a un hacendado de los Andes. La música, los afectos y las desigualdades de la sociedad andina dan forma a la historia."
   },
   "INV-2026-206": {
     "numero": 206,
@@ -3842,7 +3842,7 @@
     "carpetas_drive": [
       "Siempre Hay caminos - Ciro Alegria"
     ],
-    "descripcion": "Siempre Hay caminos. Autor o responsable consignado: Ciro Alegria. Registro 206 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Libro póstumo de narrativa breve de Ciro Alegría. La edición fotografiada pertenece a la serie Perulibros."
   },
   "INV-2026-208": {
     "numero": 208,
@@ -3869,7 +3869,7 @@
     "carpetas_drive": [
       "Análisis y Diseño de Sistemas - Kendall"
     ],
-    "descripcion": "Análisis y Diseño de Sistemas. Autor o responsable consignado: Kendall. Registro 208 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Manual de análisis y diseño de sistemas de Kenneth y Julie Kendall. Explica cómo estudiar las necesidades de una organización y convertirlas en requisitos y diseños para un sistema de información."
   },
   "INV-2026-209": {
     "numero": 209,
@@ -3896,7 +3896,7 @@
     "carpetas_drive": [
       "Atlas National Geograph: Europa I - El Comercio"
     ],
-    "descripcion": "Atlas National Geograph: Europa I. Autor o responsable consignado: El Comercio. Registro 209 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Primera entrega dedicada a Europa en la colección Atlas National Geographic. Sus mapas sirven para iniciar la consulta geográfica del continente."
   },
   "INV-2026-210": {
     "numero": 210,
@@ -3923,7 +3923,7 @@
     "carpetas_drive": [
       "Atlas National Geograph: Europa II - El Comercio"
     ],
-    "descripcion": "Atlas National Geograph: Europa II. Autor o responsable consignado: El Comercio. Registro 210 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Segundo volumen dedicado a Europa en el Atlas National Geographic. Continúa la consulta cartográfica de la región dentro de la colección."
   },
   "INV-2026-211": {
     "numero": 211,
@@ -3950,7 +3950,7 @@
     "carpetas_drive": [
       "Atlas National Geograph: Europa III - El Comercio"
     ],
-    "descripcion": "Atlas National Geograph: Europa III. Autor o responsable consignado: El Comercio. Registro 211 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Tercer volumen sobre Europa en el Atlas National Geographic. Complementa los otros dos tomos europeos para la consulta territorial del continente."
   },
   "INV-2026-212": {
     "numero": 212,
@@ -3977,7 +3977,7 @@
     "carpetas_drive": [
       "Atlas National Geograph: Asia I - El Comercio"
     ],
-    "descripcion": "Atlas National Geograph: Asia I. Autor o responsable consignado: El Comercio. Registro 212 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Primera entrega del Atlas National Geographic dedicada a Asia. Se puede consultar para ubicar los espacios asiáticos incluidos en este tomo."
   },
   "INV-2026-213": {
     "numero": 213,
@@ -4004,7 +4004,7 @@
     "carpetas_drive": [
       "Atlas National Geograph: Asia II - El Comercio"
     ],
-    "descripcion": "Atlas National Geograph: Asia II. Autor o responsable consignado: El Comercio. Registro 213 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Segundo volumen sobre Asia del Atlas National Geographic. Complementa la primera entrega en la consulta cartográfica del continente."
   },
   "INV-2026-214": {
     "numero": 214,
@@ -4031,7 +4031,7 @@
     "carpetas_drive": [
       "Atlas National Geograph: África I - El Comercio"
     ],
-    "descripcion": "Atlas National Geograph: África I. Autor o responsable consignado: El Comercio. Registro 214 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Primer tomo dedicado a África en el Atlas National Geographic. Sirve de referencia para situar los territorios africanos incluidos en esa entrega."
   },
   "INV-2026-215": {
     "numero": 215,
@@ -4058,7 +4058,7 @@
     "carpetas_drive": [
       "Atlas África II - El Comercio"
     ],
-    "descripcion": "Atlas África II. Autor o responsable consignado: El Comercio. Registro 215 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Segundo volumen africano del Atlas National Geographic. Continúa la cobertura cartográfica de África dentro de la colección."
   },
   "INV-2026-216": {
     "numero": 216,
@@ -4085,7 +4085,7 @@
     "carpetas_drive": [
       "Atlas National Geograph: América del Norte - El Comercio"
     ],
-    "descripcion": "Atlas National Geograph: América del Norte. Autor o responsable consignado: El Comercio. Registro 216 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Volumen del Atlas National Geographic dedicado a América del Norte. Permite ubicar los países y territorios norteamericanos en el conjunto del continente."
   },
   "INV-2026-217": {
     "numero": 217,
@@ -4112,7 +4112,7 @@
     "carpetas_drive": [
       "Atlas National Geograph: América del Sur - El Comercio"
     ],
-    "descripcion": "Atlas National Geograph: América del Sur. Autor o responsable consignado: El Comercio. Registro 217 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Atlas regional dedicado a América del Sur. Aporta referencias cartográficas para estudiar la ubicación de los países y sus relaciones de vecindad."
   },
   "INV-2026-218": {
     "numero": 218,
@@ -4139,7 +4139,7 @@
     "carpetas_drive": [
       "Atlas National Geograph: Oceanía Polos - El Comercio"
     ],
-    "descripcion": "Atlas National Geograph: Oceanía Polos. Autor o responsable consignado: El Comercio. Registro 218 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Volumen del Atlas National Geographic dedicado a Oceanía y a las regiones polares. Contiene referencias cartográficas para consultar esos espacios en un mismo tomo."
   },
   "INV-2026-219": {
     "numero": 219,
@@ -4166,7 +4166,7 @@
     "carpetas_drive": [
       "Atlas National Geograph: España - El Comercio"
     ],
-    "descripcion": "Atlas National Geograph: España. Autor o responsable consignado: El Comercio. Registro 219 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Atlas dedicado a España dentro de la serie National Geographic. Puede consultarse para situar el territorio español y sus referencias geográficas."
   },
   "INV-2026-220": {
     "numero": 220,
@@ -4193,7 +4193,7 @@
     "carpetas_drive": [
       "Atlas National Geograph: La Tierra el Universo - El Comercio"
     ],
-    "descripcion": "Atlas National Geograph: La Tierra el Universo. Autor o responsable consignado: El Comercio. Registro 220 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Volumen del Atlas National Geographic sobre la Tierra y el universo. Ofrece un contexto planetario y astronómico para la consulta de la colección."
   },
   "INV-2026-221": {
     "numero": 221,
@@ -4220,7 +4220,7 @@
     "carpetas_drive": [
       "Atlas National Geograph: Geográfica - El Comercio"
     ],
-    "descripcion": "Atlas National Geograph: Geográfica. Autor o responsable consignado: El Comercio. Registro 221 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Entrega Geographica del Atlas National Geographic, dedicada a la geografía general. Su enfoque temático complementa la consulta de los volúmenes organizados por continentes."
   },
   "INV-2026-222": {
     "numero": 222,
@@ -4247,7 +4247,7 @@
     "carpetas_drive": [
       "Atlas National Geograph: Índice de Topónimos - El Comercio"
     ],
-    "descripcion": "Atlas National Geograph: Índice de Topónimos. Autor o responsable consignado: El Comercio. Registro 222 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Índice de nombres geográficos del Atlas National Geographic. Sirve para localizar topónimos y orientar la búsqueda de lugares dentro de la colección."
   },
   "INV-2026-223": {
     "numero": 223,
@@ -4274,7 +4274,7 @@
     "carpetas_drive": [
       "Atlas del Perú: TUMBES PIURA - El Comercio"
     ],
-    "descripcion": "Atlas del Perú: TUMBES PIURA. Autor o responsable consignado: El Comercio. Registro 223 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Tomo del Atlas del Perú de El Comercio dedicado a Tumbes y Piura. Permite consultar juntos los dos departamentos del extremo noroccidental del país."
   },
   "INV-2026-224": {
     "numero": 224,
@@ -4301,7 +4301,7 @@
     "carpetas_drive": [
       "Atlas del Perú: LAMBAYEQUE LIBERTAD - El Comercio"
     ],
-    "descripcion": "Atlas del Perú: LAMBAYEQUE LIBERTAD. Autor o responsable consignado: El Comercio. Registro 224 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Atlas departamental de Lambayeque y La Libertad. Sirve para ubicar estos territorios vecinos de la costa norte y comparar su posición."
   },
   "INV-2026-225": {
     "numero": 225,
@@ -4328,7 +4328,7 @@
     "carpetas_drive": [
       "Atlas del Perú: CAJAMARCA AMAZONAS SAN MARTIN - El Comercio"
     ],
-    "descripcion": "Atlas del Perú: CAJAMARCA AMAZONAS SAN MARTIN. Autor o responsable consignado: El Comercio. Registro 225 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Volumen del Atlas del Perú dedicado a Cajamarca, Amazonas y San Martín. Reúne en una misma entrega referencias cartográficas de estos departamentos del norte peruano."
   },
   "INV-2026-226": {
     "numero": 226,
@@ -4355,7 +4355,7 @@
     "carpetas_drive": [
       "Atlas del Perú: ANCASH HUÁNUCO - El Comercio"
     ],
-    "descripcion": "Atlas del Perú: ANCASH HUÁNUCO. Autor o responsable consignado: El Comercio. Registro 226 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Atlas dedicado a Áncash y Huánuco. Permite comparar su ubicación a ambos lados de la cordillera en el centro del país."
   },
   "INV-2026-227": {
     "numero": 227,
@@ -4382,7 +4382,7 @@
     "carpetas_drive": [
       "Atlas del Perú: LIMA CALLAO - El Comercio"
     ],
-    "descripcion": "Atlas del Perú: LIMA CALLAO. Autor o responsable consignado: El Comercio. Registro 227 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Volumen del Atlas del Perú dedicado a Lima y el Callao. Es una referencia para ubicar la capital y la provincia constitucional del primer puerto."
   },
   "INV-2026-228": {
     "numero": 228,
@@ -4409,7 +4409,7 @@
     "carpetas_drive": [
       "Atlas del Perú: HUANCAVELICA ICA - El Comercio"
     ],
-    "descripcion": "Atlas del Perú: HUANCAVELICA ICA. Autor o responsable consignado: El Comercio. Registro 228 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Atlas de Huancavelica e Ica. Permite comparar un departamento de la sierra central con su vecino de la costa sur."
   },
   "INV-2026-229": {
     "numero": 229,
@@ -4436,7 +4436,7 @@
     "carpetas_drive": [
       "Atlas del Perú: AYACUCHO APURIMAC - El Comercio"
     ],
-    "descripcion": "Atlas del Perú: AYACUCHO APURIMAC. Autor o responsable consignado: El Comercio. Registro 229 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Tomo cartográfico sobre Ayacucho y Apurímac. Sirve para ubicar ambos departamentos en el sur andino y consultar sus territorios."
   },
   "INV-2026-230": {
     "numero": 230,
@@ -4463,7 +4463,7 @@
     "carpetas_drive": [
       "Atlas del Perú: PASCO JUNIN - El Comercio"
     ],
-    "descripcion": "Atlas del Perú: PASCO JUNIN. Autor o responsable consignado: El Comercio. Registro 230 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Volumen del Atlas del Perú dedicado a Pasco y Junín. Reúne referencias para estudiar su ubicación en la zona central del país."
   },
   "INV-2026-231": {
     "numero": 231,
@@ -4490,7 +4490,7 @@
     "carpetas_drive": [
       "Atlas del Perú: CUZCO MADRE DE DIOS - El Comercio"
     ],
-    "descripcion": "Atlas del Perú: CUZCO MADRE DE DIOS. Autor o responsable consignado: El Comercio. Registro 231 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Atlas de Cusco y Madre de Dios. Pone en relación cartográfica los espacios andinos del Cusco y la llanura amazónica de Madre de Dios."
   },
   "INV-2026-232": {
     "numero": 232,
@@ -4517,7 +4517,7 @@
     "carpetas_drive": [
       "Atlas del Perú: PUNO TACNA - El Comercio"
     ],
-    "descripcion": "Atlas del Perú: PUNO TACNA. Autor o responsable consignado: El Comercio. Registro 232 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Volumen del Atlas del Perú dedicado a Puno y Tacna. Permite situar el altiplano puneño y el departamento del extremo sur de la costa peruana."
   },
   "INV-2026-233": {
     "numero": 233,
@@ -4544,7 +4544,7 @@
     "carpetas_drive": [
       "Atlas del Perú: UCAYALI LORETO - El Comercio"
     ],
-    "descripcion": "Atlas del Perú: UCAYALI LORETO. Autor o responsable consignado: El Comercio. Registro 233 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Atlas de Ucayali y Loreto. Sirve para consultar la ubicación y la extensión de estos departamentos en la Amazonía peruana."
   },
   "INV-2026-234": {
     "numero": 234,
@@ -4571,7 +4571,7 @@
     "carpetas_drive": [
       "Atlas del Perú: AREQUIPA MOQUEGUA - El Comercio"
     ],
-    "descripcion": "Atlas del Perú: AREQUIPA MOQUEGUA. Autor o responsable consignado: El Comercio. Registro 234 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Atlas departamental de Arequipa y Moquegua. Permite consultar la posición de ambos territorios en el sur del país dentro de la colección de El Comercio."
   },
   "INV-2026-235": {
     "numero": 235,
@@ -4598,7 +4598,7 @@
     "carpetas_drive": [
       "Atlas del Perú: CIUDADES DEL PERÚ - El Comercio"
     ],
-    "descripcion": "Atlas del Perú: CIUDADES DEL PERÚ. Autor o responsable consignado: El Comercio. Registro 235 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Volumen del Atlas del Perú dedicado a las ciudades del país. Es una referencia para localizar los principales núcleos urbanos y comparar su distribución territorial."
   },
   "INV-2026-236": {
     "numero": 236,
@@ -4625,7 +4625,7 @@
     "carpetas_drive": [
       "Atlas del Perú: GLOBAL - El Comercio"
     ],
-    "descripcion": "Atlas del Perú: GLOBAL. Autor o responsable consignado: El Comercio. Registro 236 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Volumen de alcance nacional del Atlas del Perú de El Comercio. Reúne la visión general del país que complementa las entregas dedicadas a departamentos."
   },
   "INV-2026-238": {
     "numero": 238,
@@ -4652,7 +4652,7 @@
     "carpetas_drive": [
       "Diccionario de Bolsillo Inglés Pocket - Pearson"
     ],
-    "descripcion": "Diccionario de Bolsillo Inglés Pocket. Autor o responsable consignado: Pearson. Registro 238 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Diccionario de bolsillo para consultar vocabulario del inglés. Su formato permite resolver dudas de significado durante la lectura y el estudio del idioma."
   },
   "INV-2026-240": {
     "numero": 240,
@@ -4679,7 +4679,7 @@
     "carpetas_drive": [
       "Diccionario Panhispánico de Dudas - Laura Baca Olamendi"
     ],
-    "descripcion": "Diccionario Panhispánico de Dudas. Autor o responsable consignado: Laura Baca Olamendi. Registro 240 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Obra de consulta de las academias de la lengua española. Responde dudas de ortografía, pronunciación, gramática y vocabulario que surgen en el uso del español en distintos países."
   },
   "INV-2026-241": {
     "numero": 241,
@@ -4706,7 +4706,7 @@
     "carpetas_drive": [
       "Diccionario Sinónimo Antónimo - María Moliner"
     ],
-    "descripcion": "Diccionario Sinónimo Antónimo. Autor o responsable consignado: María Moliner. Registro 241 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Diccionario para buscar sinónimos y antónimos en español. Ayuda a distinguir palabras de sentido cercano, encontrar sus contrarios y elegir expresiones adecuadas al contexto."
   },
   "INV-2026-243": {
     "numero": 243,
@@ -4733,7 +4733,7 @@
     "carpetas_drive": [
       "24 Poetas Latinoamericanos - Cidcli"
     ],
-    "descripcion": "24 Poetas Latinoamericanos. Autor o responsable consignado: Cidcli. Registro 243 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Antología de poesía latinoamericana que reúne a veinticuatro autores. Permite leer en un mismo volumen voces y maneras de escribir de distintos lugares de la región."
   },
   "INV-2026-244": {
     "numero": 244,
@@ -4760,7 +4760,7 @@
     "carpetas_drive": [
       "9 Ideas Clave: Educar en Adolescencia - Jaume Funes Artiaga"
     ],
-    "descripcion": "9 Ideas Clave: Educar en Adolescencia. Autor o responsable consignado: Jaume Funes Artiaga. Registro 244 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Jaume Funes aborda la educación durante la adolescencia a partir de nueve ideas. Propone observar cómo viven esta etapa los jóvenes y repensar la manera en que los adultos los acompañan."
   },
   "INV-2026-245": {
     "numero": 245,
@@ -4801,7 +4801,7 @@
     "carpetas_drive": [
       "Agua los Escoleros Warma Kuyay - José María Arguedas"
     ],
-    "descripcion": "Agua los Escoleros Warma Kuyay. Autor o responsable consignado: José María Arguedas. Registro 245 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "El volumen reúne Agua, Los escoleros y Warma kuyay, tres relatos de José María Arguedas. Sus personajes viven en comunidades y haciendas andinas donde el afecto, la infancia y las jerarquías sociales se entrecruzan."
   },
   "INV-2026-247": {
     "numero": 247,
@@ -4828,7 +4828,7 @@
     "carpetas_drive": [
       "Atlas del Cielo - Ediciones Susaeta"
     ],
-    "descripcion": "Atlas del Cielo. Autor o responsable consignado: Ediciones Susaeta. Registro 247 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Atlas de divulgación dedicado al cielo. Ofrece una referencia visual para acercarse a los objetos y fenómenos que se estudian en astronomía."
   },
   "INV-2026-249": {
     "numero": 249,
@@ -4855,7 +4855,7 @@
     "carpetas_drive": [
       "Basic Grammar In Use - Raymond Murphy"
     ],
-    "descripcion": "Basic Grammar In Use. Autor o responsable consignado: Raymond Murphy. Registro 249 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Manual de gramática básica del inglés estadounidense de Raymond Murphy. Combina explicaciones de las estructuras más comunes con ejercicios para practicarlas de forma autónoma o en clase."
   },
   "INV-2026-250": {
     "numero": 250,
@@ -4889,7 +4889,7 @@
     "carpetas_drive": [
       "Cien Años de Soledad - Gabriel García Márquez"
     ],
-    "descripcion": "Cien Años de Soledad. Autor o responsable consignado: Gabriel García Márquez. Registro 250 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Novela que sigue varias generaciones de la familia Buendía en Macondo. En su historia, los sucesos extraordinarios forman parte de la vida diaria y acompañan los cambios del pueblo."
   },
   "INV-2026-251": {
     "numero": 251,
@@ -4916,7 +4916,7 @@
     "carpetas_drive": [
       "Ciencia: la Guía Visual - Adam Hart Davis"
     ],
-    "descripcion": "Ciencia: la Guía Visual. Autor o responsable consignado: Adam Hart Davis. Registro 251 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Guía ilustrada de divulgación científica. Su enfoque visual facilita la consulta de fenómenos, ideas y descubrimientos de distintas ramas de la ciencia."
   },
   "INV-2026-252": {
     "numero": 252,
@@ -4943,7 +4943,7 @@
     "carpetas_drive": [
       "Cuentos Reunidos - Abraham Valdelomar"
     ],
-    "descripcion": "Cuentos Reunidos. Autor o responsable consignado: Abraham Valdelomar. Registro 252 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Recopilación de cuentos de Abraham Valdelomar. Su narrativa breve recorre ambientes familiares y provincianos y permite conocer distintos registros del escritor peruano."
   },
   "INV-2026-253": {
     "numero": 253,
@@ -4970,7 +4970,7 @@
     "carpetas_drive": [
       "Cuentos de Matemática - J. C. Hervás"
     ],
-    "descripcion": "Cuentos de Matemática. Autor o responsable consignado: J. C. Hervás. Registro 253 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Colección de cuentos vinculados a la matemática. Utiliza situaciones narrativas para acercar al lector a preguntas y formas de razonamiento propias de la asignatura."
   },
   "INV-2026-254": {
     "numero": 254,
@@ -4997,7 +4997,7 @@
     "carpetas_drive": [
       "Cuentos de Te y otros Árboles - Mónica Rodríguez Suárez"
     ],
-    "descripcion": "Cuentos de Te y otros Árboles. Autor o responsable consignado: Mónica Rodríguez Suárez. Registro 254 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Ocho relatos de Mónica Rodríguez que llevan al lector a paisajes como el desierto, el bosque y los campos de té. Los árboles unen las historias, y cada cuento tiene un ilustrador distinto."
   },
   "INV-2026-255": {
     "numero": 255,
@@ -5024,7 +5024,7 @@
     "carpetas_drive": [
       "Cuentos Inolvidables - Julio Cortázar"
     ],
-    "descripcion": "Cuentos Inolvidables. Autor o responsable consignado: Julio Cortázar. Registro 255 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Selección de cuentos de Julio Cortázar. La antología permite explorar cómo sus relatos introducen lo insólito en situaciones y escenarios cotidianos."
   },
   "INV-2026-257": {
     "numero": 257,
@@ -5051,7 +5051,7 @@
     "carpetas_drive": [
       "Matemáticas: para el Cálculo 6 - James Stewart - Lothar Re"
     ],
-    "descripcion": "Matemáticas: para el Cálculo 6. Autor o responsable consignado: James Stewart - Lothar Re. Registro 257 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Manual de matemáticas que prepara al lector para el cálculo. Sirve para repasar el razonamiento y las herramientas algebraicas y funcionales que se usan en esa materia."
   },
   "INV-2026-258": {
     "numero": 258,
@@ -5085,7 +5085,7 @@
     "carpetas_drive": [
       "Trabajo a Nuestro Días - Ricardo González Vigil"
     ],
-    "descripcion": "Trabajo a Nuestro Días. Autor o responsable consignado: Ricardo González Vigil. Registro 258 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Tomo de la antología general de poesía peruana preparada por Ricardo González Vigil. La entrega se titula De Vallejo a nuestros días y recorre un tramo de la poesía peruana posterior a Vallejo."
   },
   "INV-2026-261": {
     "numero": 261,
@@ -5112,7 +5112,7 @@
     "carpetas_drive": [
       "Drácula - Bram Stoker"
     ],
-    "descripcion": "Drácula. Autor o responsable consignado: Bram Stoker. Registro 261 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Adaptación gráfica de la historia de Drácula. Jonathan Harker viaja a Transilvania y descubre la verdadera naturaleza de su anfitrión. La amenaza se extiende hasta Inglaterra, donde se organiza un grupo para enfrentar al conde."
   },
   "INV-2026-262": {
     "numero": 262,
@@ -5139,7 +5139,7 @@
     "carpetas_drive": [
       "Economía para Principiantes - Alejandro Garvie"
     ],
-    "descripcion": "Economía para Principiantes. Autor o responsable consignado: Alejandro Garvie. Registro 262 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Introducción a la economía pensada para lectores que se acercan por primera vez a la disciplina. Explica ideas económicas básicas y ayuda a reconocerlas en asuntos de la vida social."
   },
   "INV-2026-267": {
     "numero": 267,
@@ -5173,7 +5173,7 @@
     "carpetas_drive": [
       "Educación Convivencia y Agresión Escolar - Enrique Chaux"
     ],
-    "descripcion": "Educación Convivencia y Agresión Escolar. Autor o responsable consignado: Enrique Chaux. Registro 267 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Obra de Enrique Chaux sobre la agresión y la convivencia en el entorno escolar. Examina el acoso, sus consecuencias y formas de prevención e intervención desde la educación."
   },
   "INV-2026-269": {
     "numero": 269,
@@ -5207,7 +5207,7 @@
     "carpetas_drive": [
       "El Cultivo del Discernimiento - Carlos Eduardo Zavaleta"
     ],
-    "descripcion": "El Cultivo del Discernimiento. Autor o responsable consignado: Carlos Eduardo Zavaleta. Registro 269 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Colección de ensayos sobre ética, ciudadanía y educación, editada por Susana Frisancho y Gonzalo Gamio. Sus autores reflexionan sobre cómo se forma el juicio para tomar decisiones y participar en la vida pública."
   },
   "INV-2026-270": {
     "numero": 270,
@@ -5234,7 +5234,7 @@
     "carpetas_drive": [
       "El Guardián Sobre el Centeno - J. D. Salinger"
     ],
-    "descripcion": "El Guardián Sobre el Centeno. Autor o responsable consignado: J. D. Salinger. Registro 270 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Holden Caulfield deambula por Nueva York tras salir de su colegio. Su relato en primera persona muestra su dificultad para encontrar un lugar en el mundo adulto y su apego a la infancia."
   },
   "INV-2026-272": {
     "numero": 272,
@@ -5261,7 +5261,7 @@
     "carpetas_drive": [
       "Príncipe que todo lo Aprendió en los Libros - Jacinto Benavente"
     ],
-    "descripcion": "Príncipe que todo lo Aprendió en los Libros. Autor o responsable consignado: Jacinto Benavente. Registro 272 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Obra teatral de Jacinto Benavente en la que un príncipe interpreta el mundo a partir de lo que ha leído. Sus aventuras ponen a prueba la relación entre las historias de los libros y lo que encuentra fuera de ellos."
   },
   "INV-2026-273": {
     "numero": 273,
@@ -5302,7 +5302,7 @@
     "carpetas_drive": [
       "Principito - Antoine de Saint-Exupéry"
     ],
-    "descripcion": "Principito. Autor o responsable consignado: Antoine de Saint-Exupéry. Registro 273 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Un aviador que cae en el desierto conoce a un pequeño viajero procedente de otro planeta. Sus conversaciones y los encuentros del principito invitan a pensar en la amistad, el cuidado y la responsabilidad."
   },
   "INV-2026-274": {
     "numero": 274,
@@ -5336,7 +5336,7 @@
     "carpetas_drive": [
       "Quijote - Miguel de Cervantes"
     ],
-    "descripcion": "Quijote. Autor o responsable consignado: Miguel de Cervantes. Registro 274 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Alonso Quijano se convierte en don Quijote e inicia aventuras acompañado por Sancho Panza. Cervantes juega con las convenciones de los libros de caballerías y con la distancia entre la imaginación del personaje y su entorno."
   },
   "INV-2026-275": {
     "numero": 275,
@@ -5370,7 +5370,7 @@
     "carpetas_drive": [
       "Señor de las Moscas - William Golding"
     ],
-    "descripcion": "Señor de las Moscas. Autor o responsable consignado: William Golding. Registro 275 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Un grupo de escolares queda aislado en una isla e intenta organizarse para sobrevivir. La disputa por el poder y el avance de la violencia ponen a prueba las reglas que habían establecido."
   },
   "INV-2026-276": {
     "numero": 276,
@@ -5404,7 +5404,7 @@
     "carpetas_drive": [
       "Túnel - Ernesto Sábato"
     ],
-    "descripcion": "Túnel. Autor o responsable consignado: Ernesto Sábato. Registro 276 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "El pintor Juan Pablo Castel cuenta cómo conoció a María Iribarne y acabó asesinándola. Su relato deja ver la soledad, los celos y la obsesión que determinan su visión de los hechos."
   },
   "INV-2026-277": {
     "numero": 277,
@@ -5431,7 +5431,7 @@
     "carpetas_drive": [
       "El Viejo Saurio se Retira - Miguel Gutiérrez"
     ],
-    "descripcion": "El Viejo Saurio se Retira. Autor o responsable consignado: Miguel Gutiérrez. Registro 277 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Primera novela de Miguel Gutiérrez. A través de la vida de jóvenes en la Piura de mediados del siglo XX, retrata la presión del entorno provinciano y cuestiona la autoridad de sus instituciones."
   },
   "INV-2026-282": {
     "numero": 282,
@@ -5465,7 +5465,7 @@
     "carpetas_drive": [
       "Ética para Amador - Ernesto Sábato"
     ],
-    "descripcion": "Ética para Amador. Autor o responsable consignado: Fernando Savater. Registro 282 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Fernando Savater propone al lector joven reflexionar sobre la libertad, la responsabilidad y la forma de convivir. El libro presenta la ética a partir de las decisiones que tomamos."
   },
   "INV-2026-285": {
     "numero": 285,
@@ -5499,7 +5499,7 @@
     "carpetas_drive": [
       "Gestionando tu Propia Empresa 1 Y 2 - Macro"
     ],
-    "descripcion": "Gestionando tu Propia Empresa 1 Y 2. Autor o responsable consignado: Macro. Registro 285 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Material que reúne los niveles 1 y 2 de Gestionando tu propia empresa. Orienta el aprendizaje sobre la puesta en marcha y la administración de un negocio."
   },
   "INV-2026-286": {
     "numero": 286,
@@ -5547,7 +5547,7 @@
     "carpetas_drive": [
       "Historia de la Literatura Hispanoamericana 1,2,3,4 - José Miguel Oviedo"
     ],
-    "descripcion": "Historia de la Literatura Hispanoamericana 1,2,3,4. Autor o responsable consignado: José Miguel Oviedo. Registro 286 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Historia de la literatura hispanoamericana de José Miguel Oviedo. Los cuatro tomos recorren su desarrollo desde las primeras expresiones literarias hasta las corrientes del siglo XX."
   },
   "INV-2026-287": {
     "numero": 287,
@@ -5630,7 +5630,7 @@
     "carpetas_drive": [
       "Historia de Iberoamérica desde los Niños 1,2,3,4 - Juan Acevedo"
     ],
-    "descripcion": "Historia de Iberoamérica desde los Niños 1,2,3,4. Autor o responsable consignado: Juan Acevedo. Registro 287 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Serie de Juan Acevedo que recorre la historia de Iberoamérica desde la perspectiva de los niños. Utiliza la historieta para acercar a los lectores a procesos históricos del continente."
   },
   "INV-2026-289": {
     "numero": 289,
@@ -5657,7 +5657,7 @@
     "carpetas_drive": [
       "Historia del Perú Contemporáneo - Carlos Contreras"
     ],
-    "descripcion": "Historia del Perú Contemporáneo. Autor o responsable consignado: Carlos Contreras. Registro 289 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Carlos Contreras y Marcos Cueto recorren la historia peruana desde las luchas por la independencia. Analizan cómo los cambios políticos, económicos y sociales dieron forma al Perú contemporáneo."
   },
   "INV-2026-290": {
     "numero": 290,
@@ -5698,7 +5698,7 @@
     "carpetas_drive": [
       "Historia Universal - Océano"
     ],
-    "descripcion": "Historia Universal. Autor o responsable consignado: Océano. Registro 290 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Obra de referencia de Océano dedicada a la historia universal. Sirve para situar hechos y periodos de distintas sociedades dentro de un panorama histórico amplio."
   },
   "INV-2026-291": {
     "numero": 291,
@@ -5725,7 +5725,7 @@
     "carpetas_drive": [
       "Investigación de Mercado - Emilio García Vega"
     ],
-    "descripcion": "Investigación de Mercado. Autor o responsable consignado: Emilio García Vega. Registro 291 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Manual de investigación de mercados. Explica cómo reunir y analizar información sobre consumidores y mercados para orientar las decisiones de una organización."
   },
   "INV-2026-292": {
     "numero": 292,
@@ -5759,7 +5759,7 @@
     "carpetas_drive": [
       "Biblia América - SM S.A.C"
     ],
-    "descripcion": "Biblia América. Autor o responsable consignado: SM S.A.C. Registro 292 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Edición de la Biblia publicada por SM con el título Biblia de América. Reúne los textos del Antiguo y del Nuevo Testamento para su lectura y consulta."
   },
   "INV-2026-294": {
     "numero": 294,
@@ -5786,7 +5786,7 @@
     "carpetas_drive": [
       "La Casa de Cartón - Martín Adán"
     ],
-    "descripcion": "La Casa de Cartón. Autor o responsable consignado: Martín Adán. Registro 294 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Martín Adán retrata el Barranco limeño mediante escenas breves, recuerdos e impresiones de juventud. La mirada del narrador transforma el paisaje urbano en una experiencia literaria."
   },
   "INV-2026-295": {
     "numero": 295,
@@ -5841,7 +5841,7 @@
     "carpetas_drive": [
       "La Ciudad y los Perros - Mario Vargas Llosa"
     ],
-    "descripcion": "La Ciudad y los Perros. Autor o responsable consignado: Mario Vargas Llosa. Registro 295 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "En el Colegio Militar Leoncio Prado, un grupo de cadetes convive bajo reglas de disciplina y violencia. El robo de un examen desencadena hechos que exponen las lealtades, los abusos y el silencio dentro del colegio."
   },
   "INV-2026-296": {
     "numero": 296,
@@ -5868,7 +5868,7 @@
     "carpetas_drive": [
       "La Cocina de la Escritura - Daniel Cassany"
     ],
-    "descripcion": "La Cocina de la Escritura. Autor o responsable consignado: Daniel Cassany. Registro 296 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Manual de redacción de Daniel Cassany. Presenta estrategias para generar y ordenar ideas, redactar borradores y revisar un texto antes de darlo por terminado."
   },
   "INV-2026-297": {
     "numero": 297,
@@ -5895,7 +5895,7 @@
     "carpetas_drive": [
       "Historia de las Cosas - Annie Leonard"
     ],
-    "descripcion": "Historia de las Cosas. Autor o responsable consignado: Annie Leonard. Registro 297 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Annie Leonard sigue el recorrido de los bienes de consumo desde la extracción de materias primas hasta su descarte. Explica las consecuencias ambientales y sociales de ese ciclo."
   },
   "INV-2026-298": {
     "numero": 298,
@@ -5922,7 +5922,7 @@
     "carpetas_drive": [
       "Leyenda del CID Clásicos Adaptados - Agustín Sánchez Aguilar"
     ],
-    "descripcion": "Leyenda del CID Clásicos Adaptados. Autor o responsable consignado: Agustín Sánchez Aguilar. Registro 298 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Adaptación de la leyenda de Rodrigo Díaz de Vivar, el Cid Campeador. Presenta a un personaje desterrado que busca recuperar su honor a través de sus acciones."
   },
   "INV-2026-299": {
     "numero": 299,
@@ -5949,7 +5949,7 @@
     "carpetas_drive": [
       "Llamada de lo Salvaje - Jack London"
     ],
-    "descripcion": "Llamada de lo Salvaje. Autor o responsable consignado: Jack London. Registro 299 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Buck, un perro doméstico, es llevado al norte durante la fiebre del oro y obligado a tirar de un trineo. Su adaptación al frío y al trabajo lo acerca cada vez más a la vida salvaje."
   },
   "INV-2026-300": {
     "numero": 300,
@@ -5976,7 +5976,7 @@
     "carpetas_drive": [
       "Nueva era del Sueño - Nacho Fernández"
     ],
-    "descripcion": "Nueva era del Sueño. Autor o responsable consignado: Nacho Fernández. Registro 300 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Historieta escolar que incluye la historia de Manuel, hijo de una familia peruana que emigró. Cuando intenta ayudar a sus padres, encuentra una propuesta que le permite aprender y aprovechar su tiempo de otra manera."
   },
   "INV-2026-301": {
     "numero": 301,
@@ -6003,7 +6003,7 @@
     "carpetas_drive": [
       "La Odisea - Homero"
     ],
-    "descripcion": "La Odisea. Autor o responsable consignado: Homero. Registro 301 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Adaptación gráfica del poema épico atribuido a Homero. Odiseo intenta regresar a Ítaca tras la guerra de Troya, mientras Penélope afronta la presión de los pretendientes."
   },
   "INV-2026-302": {
     "numero": 302,
@@ -6044,7 +6044,7 @@
     "carpetas_drive": [
       "La Vuelta al Mundo en Ochenta Días - Julio Verne"
     ],
-    "descripcion": "La Vuelta al Mundo en Ochenta Días. Autor o responsable consignado: Julio Verne. Registro 302 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Adaptación en historieta de la novela de Julio Verne. Phileas Fogg apuesta que puede dar la vuelta al mundo en ochenta días y emprende el viaje con su ayudante, pendiente de cada conexión y cada retraso."
   },
   "INV-2026-304": {
     "numero": 304,
@@ -6071,7 +6071,7 @@
     "carpetas_drive": [
       "Los 7 Hábitos de los Adolescentes - Franklin Corey Company"
     ],
-    "descripcion": "Los 7 Hábitos de los Adolescentes. Autor o responsable consignado: Sean Covey. Registro 304 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Sean Covey adapta siete hábitos de organización personal y convivencia a la vida adolescente. Cada hábito propone formas de fijar metas, tomar decisiones y relacionarse con los demás."
   },
   "INV-2026-305": {
     "numero": 305,
@@ -6098,7 +6098,7 @@
     "carpetas_drive": [
       "Los Inocentes - Oswaldo Reynoso"
     ],
-    "descripcion": "Los Inocentes. Autor o responsable consignado: Oswaldo Reynoso. Registro 305 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "En cinco relatos, Oswaldo Reynoso retrata a jóvenes de una pandilla limeña. La voz de los personajes y sus recorridos por la ciudad revelan sus aspiraciones, rivalidades y la necesidad de pertenecer al grupo."
   },
   "INV-2026-306": {
     "numero": 306,
@@ -6132,7 +6132,7 @@
     "carpetas_drive": [
       "Los Jefes los Cachorros - Mario Vargas Llosa"
     ],
-    "descripcion": "Los Jefes los Cachorros. Autor o responsable consignado: Mario Vargas Llosa. Registro 306 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Volumen que reúne Los jefes y Los cachorros, dos obras de Mario Vargas Llosa. En ambas, los grupos juveniles y sus códigos de pertenencia influyen en el comportamiento de los protagonistas."
   },
   "INV-2026-307": {
     "numero": 307,
@@ -6194,7 +6194,7 @@
     "carpetas_drive": [
       "Los Perros Hambrientos - Ciro Alegría"
     ],
-    "descripcion": "Los Perros Hambrientos. Autor o responsable consignado: Ciro Alegría. Registro 307 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Una sequía amenaza la subsistencia de una comunidad andina. Ciro Alegría cuenta el hambre y sus consecuencias a través de la vida de los pastores, sus familias y los perros que los acompañan."
   },
   "INV-2026-308": {
     "numero": 308,
@@ -6221,7 +6221,7 @@
     "carpetas_drive": [
       "Marketing para Micro y Pequeña Empresa - María Becerra Marsano"
     ],
-    "descripcion": "Marketing para Micro y Pequeña Empresa. Autor o responsable consignado: María Becerra Marsano. Registro 308 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Guía de marketing dirigida a micro y pequeñas empresas. Presenta el enfoque comercial desde la identificación de clientes y la manera de ofrecerles productos o servicios."
   },
   "INV-2026-309": {
     "numero": 309,
@@ -6248,7 +6248,7 @@
     "carpetas_drive": [
       "Maus la Historia del Sobreviviente - Art Spiegelman"
     ],
-    "descripcion": "Maus la Historia del Sobreviviente. Autor o responsable consignado: Art Spiegelman. Registro 309 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Novela gráfica en la que Art Spiegelman reconstruye el testimonio de su padre, un sobreviviente del Holocausto. La narración alterna sus recuerdos de la persecución nazi con la relación entre padre e hijo."
   },
   "INV-2026-310": {
     "numero": 310,
@@ -6275,7 +6275,7 @@
     "carpetas_drive": [
       "Mitos, Leyendas y Cuentos Peruanos - José María Arguedas"
     ],
-    "descripcion": "Mitos, Leyendas y Cuentos Peruanos. Autor o responsable consignado: José María Arguedas. Registro 310 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Recopilación de tradición oral peruana editada por José María Arguedas y Francisco Izquierdo Ríos. Reúne mitos, leyendas y cuentos de la costa, la sierra y la selva recogidos con la colaboración de maestros del país."
   },
   "INV-2026-311": {
     "numero": 311,
@@ -6302,7 +6302,7 @@
     "carpetas_drive": [
       "Navajas en el Palomar - Jorge Eslava"
     ],
-    "descripcion": "Navajas en el Palomar. Autor o responsable consignado: Jorge Eslava. Registro 311 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Jorge Eslava retrata a jóvenes que viven en las calles del centro de Lima. Sus relatos y monólogos muestran la violencia y la exclusión que afrontan, y conservan la forma de hablar de sus protagonistas."
   },
   "INV-2026-312": {
     "numero": 312,
@@ -6336,7 +6336,7 @@
     "carpetas_drive": [
       "Nelson Mandela - Nelson Mandela"
     ],
-    "descripcion": "Nelson Mandela. Autor o responsable consignado: Nelson Mandela. Registro 312 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Biografía en cómic de Nelson Mandela. Recorre su lucha contra el apartheid, el encarcelamiento y su papel en la transición política sudafricana."
   },
   "INV-2026-313": {
     "numero": 313,
@@ -6363,7 +6363,7 @@
     "carpetas_drive": [
       "Atlas Cuerpo Humano - Jordi Vigué"
     ],
-    "descripcion": "Atlas Cuerpo Humano. Autor o responsable consignado: Jordi Vigué. Registro 313 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Atlas ilustrado del cuerpo humano. Permite consultar la forma y la ubicación de órganos y estructuras, así como su relación con los sistemas que integran."
   },
   "INV-2026-314": {
     "numero": 314,
@@ -6390,7 +6390,7 @@
     "carpetas_drive": [
       "Obra Poética - César Vallejo"
     ],
-    "descripcion": "Obra Poética. Autor o responsable consignado: César Vallejo. Registro 314 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Recopilación de la poesía de César Vallejo. Permite leer en un mismo volumen distintas etapas de su escritura y observar la evolución de su lenguaje poético."
   },
   "INV-2026-315": {
     "numero": 315,
@@ -6424,7 +6424,7 @@
     "carpetas_drive": [
       "País de Jauja - Edgardo Rivera Martínez"
     ],
-    "descripcion": "País de Jauja. Autor o responsable consignado: Edgardo Rivera Martínez. Registro 315 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "En Jauja, el joven Claudio descubre su vocación y se forma entre la música, la lectura y su entorno familiar. La novela relaciona el mundo andino con tradiciones culturales europeas."
   },
   "INV-2026-316": {
     "numero": 316,
@@ -6458,7 +6458,7 @@
     "carpetas_drive": [
       "Constitución de 1993 - Marcial Rubio Correa"
     ],
-    "descripcion": "Constitución de 1993. Autor o responsable consignado: Marcial Rubio Correa. Registro 316 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Estudio de Marcial Rubio Correa dedicado a la Constitución peruana de 1993. Proporciona una referencia para comprender el texto constitucional y el marco jurídico que establece."
   },
   "INV-2026-317": {
     "numero": 317,
@@ -6492,7 +6492,7 @@
     "carpetas_drive": [
       "Pedro Páramo - Juan Rulfo"
     ],
-    "descripcion": "Pedro Páramo. Autor o responsable consignado: Juan Rulfo. Registro 317 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Juan Preciado llega a Comala en busca de su padre, Pedro Páramo. Las voces de sus habitantes reconstruyen la historia de un pueblo dominado por el poder del cacique y por la memoria de sus muertos."
   },
   "INV-2026-318": {
     "numero": 318,
@@ -6519,7 +6519,7 @@
     "carpetas_drive": [
       "Planificación para Micro y Pequeñas Empresas - Ana M. Becerra Marsano"
     ],
-    "descripcion": "Planificación para Micro y Pequeñas Empresas. Autor o responsable consignado: Ana M. Becerra Marsano. Registro 318 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Material sobre la planificación de micro y pequeñas empresas. Su tema es la organización de objetivos, decisiones y recursos para orientar el funcionamiento de un negocio."
   },
   "INV-2026-319": {
     "numero": 319,
@@ -6553,7 +6553,7 @@
     "carpetas_drive": [
       "PNL para Profesores - Albert Serrat"
     ],
-    "descripcion": "PNL para Profesores. Autor o responsable consignado: Albert Serrat. Registro 319 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Obra sobre el uso de la programación neurolingüística en la enseñanza. Presenta las propuestas de ese enfoque para la comunicación y la práctica docente."
   },
   "INV-2026-320": {
     "numero": 320,
@@ -6580,7 +6580,7 @@
     "carpetas_drive": [
       "Poesías Completas - José María Eguren"
     ],
-    "descripcion": "Poesías Completas. Autor o responsable consignado: José María Eguren. Registro 320 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Reunión de la obra poética de José María Eguren. Permite explorar las imágenes, los personajes y la atmósfera simbólica de su poesía."
   },
   "INV-2026-321": {
     "numero": 321,
@@ -6607,7 +6607,7 @@
     "carpetas_drive": [
       "Poetas Peruanos de Antología - Ricardo González Vigil"
     ],
-    "descripcion": "Poetas Peruanos de Antología. Autor o responsable consignado: Ricardo González Vigil. Registro 321 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Antología de poetas peruanos seleccionados por Ricardo González Vigil. Ofrece un recorrido por distintas voces de la poesía nacional."
   },
   "INV-2026-322": {
     "numero": 322,
@@ -6641,7 +6641,7 @@
     "carpetas_drive": [
       "Procedimientos en Historia - Didáctico - Crifol. Trepat"
     ],
-    "descripcion": "Procedimientos en Historia - Didáctico. Autor o responsable consignado: Crifol. Trepat. Registro 322 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Manual de didáctica de la historia. Se centra en los procedimientos que el alumnado puede practicar para buscar, organizar e interpretar información histórica."
   },
   "INV-2026-323": {
     "numero": 323,
@@ -6668,7 +6668,7 @@
     "carpetas_drive": [
       "Cuentos Antología Selección - Julio R. Ribeyro"
     ],
-    "descripcion": "Cuentos Antología Selección. Autor o responsable consignado: Julio R. Ribeyro. Registro 323 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Antología de cuentos de Julio Ramón Ribeyro. Reúne una selección de su narrativa breve, donde pequeñas experiencias cotidianas revelan los deseos y los fracasos de sus personajes."
   },
   "INV-2026-324": {
     "numero": 324,
@@ -6695,7 +6695,7 @@
     "carpetas_drive": [
       "Sistematización de Práctica Docente - Carlos A. Audirac Camari"
     ],
-    "descripcion": "Sistematización de Práctica Docente. Autor o responsable consignado: Carlos A. Audirac Camari. Registro 324 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Texto sobre la sistematización de la práctica docente. Propone organizar y analizar la experiencia en el aula para generar aprendizajes que sirvan a otros educadores."
   },
   "INV-2026-327": {
     "numero": 327,
@@ -6729,7 +6729,7 @@
     "carpetas_drive": [
       "The Heinle Picture Dictionary - Heinle Cengage Learning"
     ],
-    "descripcion": "The Heinle Picture Dictionary. Autor o responsable consignado: Heinle Cengage Learning. Registro 327 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Diccionario ilustrado de inglés que organiza el vocabulario por temas. Sus imágenes ayudan a asociar las palabras con objetos, personas y situaciones."
   },
   "INV-2026-328": {
     "numero": 328,
@@ -6784,7 +6784,7 @@
     "carpetas_drive": [
       "Tradiciones Peruanas - Ricardo Palma"
     ],
-    "descripcion": "Tradiciones Peruanas. Autor o responsable consignado: Ricardo Palma. Registro 328 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Relatos de Ricardo Palma que recrean episodios, personajes y costumbres del pasado peruano. Combina anécdotas, referencias históricas y humor para contar sus tradiciones."
   },
   "INV-2026-329": {
     "numero": 329,
@@ -6811,7 +6811,7 @@
     "carpetas_drive": [
       "Tragedias Completas - William Shakespeare"
     ],
-    "descripcion": "Tragedias Completas. Autor o responsable consignado: William Shakespeare. Registro 329 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Colección de tragedias de William Shakespeare. Reúne obras teatrales en las que los conflictos de poder, los afectos y las decisiones de los personajes conducen a desenlaces trágicos."
   },
   "INV-2026-330": {
     "numero": 330,
@@ -6845,7 +6845,7 @@
     "carpetas_drive": [
       "Un Mundo para Julius - Alfredo Bryce Echenique"
     ],
-    "descripcion": "Un Mundo para Julius. Autor o responsable consignado: Alfredo Bryce Echenique. Registro 330 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "La infancia de Julius transcurre en un hogar privilegiado de Lima. Su relación con quienes lo cuidan permite mirar de cerca las jerarquías y las desigualdades que estructuran ese ambiente."
   },
   "INV-2026-331": {
     "numero": 331,
@@ -6879,7 +6879,7 @@
     "carpetas_drive": [
       "Érase una vez el Hombre Gromagnon - Alexandra Muñoz"
     ],
-    "descripcion": "Érase una vez el Hombre Gromagnon. Autor o responsable consignado: Alexandra Muñoz. Registro 331 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Entrega ilustrada de Érase una vez el hombre centrada en los primeros humanos modernos conocidos como cromañones. Acerca al lector a la vida humana durante el Paleolítico."
   },
   "INV-2026-332": {
     "numero": 332,
@@ -6913,7 +6913,7 @@
     "carpetas_drive": [
       "Érase una vez el Hombre la Pax Romana - Alexandra Muñoz"
     ],
-    "descripcion": "Érase una vez el Hombre la Pax Romana. Autor o responsable consignado: Alexandra Muñoz. Registro 332 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Episodio ilustrado sobre la Pax Romana. Presenta la etapa de relativa estabilidad que siguió al establecimiento del Imperio romano."
   },
   "INV-2026-333": {
     "numero": 333,
@@ -6954,7 +6954,7 @@
     "carpetas_drive": [
       "Érase una vez el Hombre los Constructores Catedrales - Alexandra Muñoz"
     ],
-    "descripcion": "Érase una vez el Hombre los Constructores Catedrales. Autor o responsable consignado: Alexandra Muñoz. Registro 333 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Volumen ilustrado sobre los constructores de catedrales y las cruzadas. Reúne dos temas que permiten explorar el papel de la religión en la Europa medieval."
   },
   "INV-2026-334": {
     "numero": 334,
@@ -6988,7 +6988,7 @@
     "carpetas_drive": [
       "Érase una vez el Hombre el siglo de Oro - Alexandra Muñoz"
     ],
-    "descripcion": "Érase una vez el Hombre el siglo de Oro. Autor o responsable consignado: Alexandra Muñoz. Registro 334 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Entrega dedicada al Siglo de Oro español. Sitúa el desarrollo artístico y cultural español en el contexto de la monarquía de aquella época."
   },
   "INV-2026-335": {
     "numero": 335,
@@ -7022,7 +7022,7 @@
     "carpetas_drive": [
       "Érase una vez el Hombre la Primavera de los Pueblos - Alexandra Muñoz"
     ],
-    "descripcion": "Érase una vez el Hombre la Primavera de los Pueblos. Autor o responsable consignado: Alexandra Muñoz. Registro 335 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Volumen ilustrado sobre la Primavera de los Pueblos. Su tema son los movimientos revolucionarios que se extendieron por Europa en 1848."
   },
   "INV-2026-336": {
     "numero": 336,
@@ -7063,7 +7063,7 @@
     "carpetas_drive": [
       "Érase una vez el Hombre Pedro el Grande Rusia - Alexandra Muñoz"
     ],
-    "descripcion": "Érase una vez el Hombre Pedro el Grande Rusia. Autor o responsable consignado: Alexandra Muñoz. Registro 336 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Relato histórico ilustrado sobre Pedro el Grande. Presenta la Rusia de su reinado y los cambios que se asocian con su gobierno."
   },
   "INV-2026-337": {
     "numero": 337,
@@ -7104,7 +7104,7 @@
     "carpetas_drive": [
       "Érase una vez el Hombre los Valles Fértiles - Alexandra Muñoz"
     ],
-    "descripcion": "Érase una vez el Hombre los Valles Fértiles. Autor o responsable consignado: Alexandra Muñoz. Registro 337 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Entrega sobre las civilizaciones de los valles fértiles de Mesopotamia y Egipto. Acerca al lector al papel que tuvieron los grandes ríos en el desarrollo de esas sociedades."
   },
   "INV-2026-338": {
     "numero": 338,
@@ -7145,7 +7145,7 @@
     "carpetas_drive": [
       "Érase una vez el Hombre los mil y un Orientes - Alexandra Muñoz"
     ],
-    "descripcion": "Érase una vez el Hombre los mil y un Orientes. Autor o responsable consignado: Alexandra Muñoz. Registro 338 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Volumen ilustrado que reúne Los mil y un Orientes y Las conquistas del islam. Presenta dos episodios vinculados al mundo oriental y a la expansión del islam."
   },
   "INV-2026-339": {
     "numero": 339,
@@ -7186,7 +7186,7 @@
     "carpetas_drive": [
       "Érase una vez el Hombre los Viajes de Marco Polo - Alexandra Muñoz"
     ],
-    "descripcion": "Érase una vez el Hombre los Viajes de Marco Polo. Autor o responsable consignado: Alexandra Muñoz. Registro 339 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Relato ilustrado de los viajes de Marco Polo. Acerca al lector a las rutas y los encuentros que vinculaban Europa con distintas regiones de Asia."
   },
   "INV-2026-340": {
     "numero": 340,
@@ -7227,7 +7227,7 @@
     "carpetas_drive": [
       "Érase una vez el Hombre Isabel el Gran Siglo - Alexandra Muñoz"
     ],
-    "descripcion": "Érase una vez el Hombre Isabel el Gran Siglo. Autor o responsable consignado: Alexandra Muñoz. Registro 340 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Entrega ilustrada sobre Isabel I y el gran siglo inglés. Presenta la Inglaterra isabelina dentro del escenario europeo de la Edad Moderna."
   },
   "INV-2026-341": {
     "numero": 341,
@@ -7275,7 +7275,7 @@
     "carpetas_drive": [
       "Érase una vez el Hombre al Siglo de las Luces - Alexandra Muñoz"
     ],
-    "descripcion": "Érase una vez el Hombre al Siglo de las Luces. Autor o responsable consignado: Alexandra Muñoz. Registro 341 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Volumen sobre el Siglo de las Luces. Introduce la Ilustración y el papel de la razón y del debate de ideas en la Europa del siglo XVIII."
   },
   "INV-2026-342": {
     "numero": 342,
@@ -7316,7 +7316,7 @@
     "carpetas_drive": [
       "Érase una vez el Hombre la Belle Époque - Alexandra Muñoz"
     ],
-    "descripcion": "Érase una vez el Hombre la Belle Époque. Autor o responsable consignado: Alexandra Muñoz. Registro 342 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Entrega que reúne la Belle Époque y la Primera Guerra Mundial. Presenta la transición entre el periodo europeo anterior a 1914 y el conflicto que lo interrumpió."
   },
   "INV-2026-343": {
     "numero": 343,
@@ -7371,7 +7371,7 @@
     "carpetas_drive": [
       "Érase una vez el Hombre el Hombre de Neanderthal - Alexandra Muñoz"
     ],
-    "descripcion": "Érase una vez el Hombre el Hombre de Neanderthal. Autor o responsable consignado: Alexandra Muñoz. Registro 343 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Volumen ilustrado sobre los neandertales. Presenta a este grupo humano de la prehistoria y su adaptación a las condiciones de su entorno."
   },
   "INV-2026-344": {
     "numero": 344,
@@ -7419,7 +7419,7 @@
     "carpetas_drive": [
       "Érase una vez el Hombre el Siglo de Pericles - Alexandra Muñoz"
     ],
-    "descripcion": "Érase una vez el Hombre el Siglo de Pericles. Autor o responsable consignado: Alexandra Muñoz. Registro 344 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Entrega sobre la Grecia antigua que recorre el periodo de Pericles a Alejandro Magno. Relaciona el mundo de la Atenas clásica con la posterior expansión macedonia."
   },
   "INV-2026-345": {
     "numero": 345,
@@ -7453,7 +7453,7 @@
     "carpetas_drive": [
       "Érase una vez el Hombre los Vikingos - Alexandra Muñoz"
     ],
-    "descripcion": "Érase una vez el Hombre los Vikingos. Autor o responsable consignado: Alexandra Muñoz. Registro 345 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Volumen ilustrado sobre los vikingos. Acerca al lector a los pueblos nórdicos y al papel que tuvieron la navegación y las expediciones en su historia."
   },
   "INV-2026-346": {
     "numero": 346,
@@ -7494,7 +7494,7 @@
     "carpetas_drive": [
       "Érase una vez el Hombre del Renacimiento - Alexandra Muñoz"
     ],
-    "descripcion": "Érase una vez el Hombre del Renacimiento. Autor o responsable consignado: Alexandra Muñoz. Registro 346 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Entrega sobre el Renacimiento europeo y el lugar del ser humano en su cultura. Introduce una época de cambios en el arte, el conocimiento y la mirada sobre el mundo."
   },
   "INV-2026-347": {
     "numero": 347,
@@ -7528,7 +7528,7 @@
     "carpetas_drive": [
       "Érase una vez el Hombre el Gran Siglo de Luis XIV - Alexandra Muñoz"
     ],
-    "descripcion": "Érase una vez el Hombre el Gran Siglo de Luis XIV. Autor o responsable consignado: Alexandra Muñoz. Registro 347 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Volumen ilustrado sobre el reinado de Luis XIV en Francia. Permite situar la corte y la concentración del poder monárquico en el siglo XVII."
   },
   "INV-2026-348": {
     "numero": 348,
@@ -7569,7 +7569,7 @@
     "carpetas_drive": [
       "Érase una vez el Hombre la Revolución Francesa - Alexandra Muñoz"
     ],
-    "descripcion": "Érase una vez el Hombre la Revolución Francesa. Autor o responsable consignado: Alexandra Muñoz. Registro 348 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Entrega ilustrada que reúne la Revolución francesa y el periodo de Napoleón. Presenta dos etapas relacionadas de la transformación política de Francia."
   },
   "INV-2026-349": {
     "numero": 349,
@@ -7617,7 +7617,7 @@
     "carpetas_drive": [
       "Érase una vez el Hombre érase una vez la Tierra - Alexandra Muñoz"
     ],
-    "descripcion": "Érase una vez el Hombre érase una vez la Tierra. Autor o responsable consignado: Alexandra Muñoz. Registro 349 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Volumen Érase una vez la Tierra de la serie Érase una vez el hombre. Dedica su relato ilustrado a los orígenes de nuestro planeta."
   },
   "INV-2026-350": {
     "numero": 350,
@@ -7658,7 +7658,7 @@
     "carpetas_drive": [
       "Érase una vez el Hombre Nace la Tierra - Alexandra Muñoz"
     ],
-    "descripcion": "Érase una vez el Hombre Nace la Tierra. Autor o responsable consignado: Alexandra Muñoz. Registro 350 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Entrega que reúne el nacimiento de la Tierra y los antepasados humanos. Acerca al lector a dos momentos distintos de la historia natural mediante ilustraciones."
   },
   "INV-2026-351": {
     "numero": 351,
@@ -7706,7 +7706,7 @@
     "carpetas_drive": [
       "Érase una vez el Hombre los Primeros Imperios - Alexandra Muñoz"
     ],
-    "descripcion": "Érase una vez el Hombre los Primeros Imperios. Autor o responsable consignado: Alexandra Muñoz. Registro 351 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Volumen ilustrado dedicado a los primeros imperios. Introduce el surgimiento de organizaciones políticas extensas en el mundo antiguo."
   },
   "INV-2026-352": {
     "numero": 352,
@@ -7733,7 +7733,7 @@
     "carpetas_drive": [
       "Érase una vez el Hombre los Bárbaros a Carlomagno - Alexandra Muñoz"
     ],
-    "descripcion": "Érase una vez el Hombre los Bárbaros a Carlomagno. Autor o responsable consignado: Alexandra Muñoz. Registro 352 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Entrega que reúne el periodo de los pueblos llamados bárbaros, Carlomagno y los carolingios. Sitúa estos procesos en la formación de la Europa medieval."
   },
   "INV-2026-353": {
     "numero": 353,
@@ -7767,7 +7767,7 @@
     "carpetas_drive": [
       "Érase una vez el Hombre las Ciudades Comunales - Alexandra Muñoz"
     ],
-    "descripcion": "Érase una vez el Hombre las Ciudades Comunales. Autor o responsable consignado: Alexandra Muñoz. Registro 353 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Volumen sobre las ciudades comunales y la guerra de los Cien Años. Combina la historia de la vida urbana medieval con el conflicto entre las monarquías de Francia e Inglaterra."
   },
   "INV-2026-354": {
     "numero": 354,
@@ -7815,7 +7815,7 @@
     "carpetas_drive": [
       "Érase una vez el Hombre el Esplendor de las Provincias - Alexandra Muñoz"
     ],
-    "descripcion": "Érase una vez el Hombre el Esplendor de las Provincias. Autor o responsable consignado: Alexandra Muñoz. Registro 354 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Entrega ilustrada sobre el auge de las Provincias Unidas. Presenta el contexto histórico de la república que se formó en los Países Bajos septentrionales."
   },
   "INV-2026-355": {
     "numero": 355,
@@ -7856,7 +7856,7 @@
     "carpetas_drive": [
       "Érase una vez el Hombre América del Norte - Alexandra Muñoz"
     ],
-    "descripcion": "Érase una vez el Hombre América del Norte. Autor o responsable consignado: Alexandra Muñoz. Registro 355 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Volumen ilustrado dedicado a América del Norte. Forma parte del recorrido de la colección por la historia de distintas regiones del mundo."
   },
   "INV-2026-356": {
     "numero": 356,
@@ -7897,7 +7897,7 @@
     "carpetas_drive": [
       "Érase una vez el Hombre los Años de la Locura - Alexandra Muñoz"
     ],
-    "descripcion": "Érase una vez el Hombre los Años de la Locura. Autor o responsable consignado: Alexandra Muñoz. Registro 356 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Entrega titulada Los años de la locura, con referencias visuales a la primera mitad del siglo XX. Sitúa al lector en una etapa de crisis y conflictividad internacional."
   },
   "INV-2026-357": {
     "numero": 357,
@@ -7931,7 +7931,7 @@
     "carpetas_drive": [
       "Historia de la Republicana del Perú (1822-1933) 1 - Raúl Palacios Rodríguez"
     ],
-    "descripcion": "Historia de la Republicana del Perú (1822-1933) 1. Autor o responsable consignado: Raúl Palacios Rodríguez. Registro 357 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Primer tomo de la historia republicana de Jorge Basadre. Abre el estudio de la etapa fundacional, desde 1822, con la formación del Estado peruano tras la independencia."
   },
   "INV-2026-358": {
     "numero": 358,
@@ -7965,7 +7965,7 @@
     "carpetas_drive": [
       "Historia de la Republicana del Perú (1822-1933) 2 - Raúl Palacios Rodríguez"
     ],
-    "descripcion": "Historia de la Republicana del Perú (1822-1933) 2. Autor o responsable consignado: Raúl Palacios Rodríguez. Registro 358 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Segundo tomo de Jorge Basadre sobre la formación de la República entre 1822 y 1842. Continúa el análisis de los primeros gobiernos y los conflictos de la etapa fundacional."
   },
   "INV-2026-359": {
     "numero": 359,
@@ -7999,7 +7999,7 @@
     "carpetas_drive": [
       "Historia de la Republicana del Perú (1822-1933) 3 - Raúl Palacios Rodríguez"
     ],
-    "descripcion": "Historia de la Republicana del Perú (1822-1933) 3. Autor o responsable consignado: Raúl Palacios Rodríguez. Registro 359 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Tercer tomo de Jorge Basadre. Enlaza el cierre de la etapa fundacional con el inicio de la era del guano, que transformó las finanzas de la República."
   },
   "INV-2026-360": {
     "numero": 360,
@@ -8033,7 +8033,7 @@
     "carpetas_drive": [
       "Historia de la Republicana del Perú (1822-1933) 4 - Raúl Palacios Rodríguez"
     ],
-    "descripcion": "Historia de la Republicana del Perú (1822-1933) 4. Autor o responsable consignado: Raúl Palacios Rodríguez. Registro 360 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Cuarto tomo de Jorge Basadre, dedicado a la prosperidad del guano entre 1842 y 1866. Pone en contexto el efecto de esas rentas en el Estado peruano."
   },
   "INV-2026-361": {
     "numero": 361,
@@ -8067,7 +8067,7 @@
     "carpetas_drive": [
       "Historia de la Republicana del Perú (1822-1933) 5 - Raúl Palacios Rodríguez"
     ],
-    "descripcion": "Historia de la Republicana del Perú (1822-1933) 5. Autor o responsable consignado: Raúl Palacios Rodríguez. Registro 361 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Quinto tomo de Jorge Basadre. Continúa el examen de la época del guano y de las tensiones que acompañaron la expansión de sus ingresos."
   },
   "INV-2026-362": {
     "numero": 362,
@@ -8101,7 +8101,7 @@
     "carpetas_drive": [
       "Historia de la Republicana del Perú (1822-1933) 6 - Raúl Palacios Rodríguez"
     ],
-    "descripcion": "Historia de la Republicana del Perú (1822-1933) 6. Autor o responsable consignado: Raúl Palacios Rodríguez. Registro 362 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Sexto tomo de Jorge Basadre. Relaciona el cierre de la prosperidad guanera con el comienzo de la crisis económica y fiscal anterior a la guerra del Pacífico."
   },
   "INV-2026-363": {
     "numero": 363,
@@ -8135,7 +8135,7 @@
     "carpetas_drive": [
       "Historia de la Republicana del Perú (1822-1933) 7 - Raúl Palacios Rodríguez"
     ],
-    "descripcion": "Historia de la Republicana del Perú (1822-1933) 7. Autor o responsable consignado: Raúl Palacios Rodríguez. Registro 363 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Séptimo tomo de Jorge Basadre, centrado en la crisis económica y hacendaria anterior a 1879. Permite seguir el deterioro de las finanzas públicas en los años previos a la guerra."
   },
   "INV-2026-364": {
     "numero": 364,
@@ -8169,7 +8169,7 @@
     "carpetas_drive": [
       "Historia de la Republicana del Perú (1822-1933) 8 - Raúl Palacios Rodríguez"
     ],
-    "descripcion": "Historia de la Republicana del Perú (1822-1933) 8. Autor o responsable consignado: Raúl Palacios Rodríguez. Registro 364 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Octavo tomo de Jorge Basadre. Enlaza la crisis fiscal previa a 1879 con el comienzo de la guerra del Pacífico."
   },
   "INV-2026-365": {
     "numero": 365,
@@ -8203,7 +8203,7 @@
     "carpetas_drive": [
       "Historia de la Republicana del Perú (1822-1933) 9 - Raúl Palacios Rodríguez"
     ],
-    "descripcion": "Historia de la Republicana del Perú (1822-1933) 9. Autor o responsable consignado: Raúl Palacios Rodríguez. Registro 365 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Noveno tomo de Jorge Basadre, dedicado a la guerra del Pacífico. Continúa el estudio del conflicto que se desarrolló entre 1879 y 1883."
   },
   "INV-2026-366": {
     "numero": 366,
@@ -8237,7 +8237,7 @@
     "carpetas_drive": [
       "Historia de la Republicana del Perú (1822-1933) 10 - Raúl Palacios Rodríguez"
     ],
-    "descripcion": "Historia de la Republicana del Perú (1822-1933) 10. Autor o responsable consignado: Raúl Palacios Rodríguez. Registro 366 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Décimo tomo de Jorge Basadre. Estudia el comienzo de la reconstrucción del Perú entre 1884 y 1895, después de la guerra del Pacífico."
   },
   "INV-2026-367": {
     "numero": 367,
@@ -8271,7 +8271,7 @@
     "carpetas_drive": [
       "Historia de la Republicana del Perú (1822-1933) 11 - Raúl Palacios Rodríguez"
     ],
-    "descripcion": "Historia de la Republicana del Perú (1822-1933) 11. Autor o responsable consignado: Raúl Palacios Rodríguez. Registro 367 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Undécimo tomo de Jorge Basadre. Enlaza el final de la reconstrucción con los primeros años de la República Aristocrática."
   },
   "INV-2026-368": {
     "numero": 368,
@@ -8305,7 +8305,7 @@
     "carpetas_drive": [
       "Historia de la Republicana del Perú (1822-1933) 12 - Raúl Palacios Rodríguez"
     ],
-    "descripcion": "Historia de la Republicana del Perú (1822-1933) 12. Autor o responsable consignado: Raúl Palacios Rodríguez. Registro 368 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Duodécimo tomo de Jorge Basadre, centrado en la República Aristocrática. Continúa el recorrido por la vida política y social del periodo iniciado en 1895."
   },
   "INV-2026-369": {
     "numero": 369,
@@ -8339,7 +8339,7 @@
     "carpetas_drive": [
       "Historia de la Republicana del Perú (1822-1933) 13 - Raúl Palacios Rodríguez"
     ],
-    "descripcion": "Historia de la Republicana del Perú (1822-1933) 13. Autor o responsable consignado: Raúl Palacios Rodríguez. Registro 369 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Decimotercer tomo de Jorge Basadre. Cierra el estudio de la República Aristocrática en la edición de El Comercio."
   },
   "INV-2026-370": {
     "numero": 370,
@@ -8373,7 +8373,7 @@
     "carpetas_drive": [
       "Historia de la Republicana del Perú (1822-1933) 14 - Raúl Palacios Rodríguez"
     ],
-    "descripcion": "Historia de la Republicana del Perú (1822-1933) 14. Autor o responsable consignado: Raúl Palacios Rodríguez. Registro 370 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Decimocuarto tomo de Jorge Basadre, dedicado al Oncenio de Augusto B. Leguía. Examina la etapa republicana comprendida entre 1919 y 1930."
   },
   "INV-2026-371": {
     "numero": 371,
@@ -8407,7 +8407,7 @@
     "carpetas_drive": [
       "Historia de la Republicana del Perú (1822-1933) 15 - Raúl Palacios Rodríguez"
     ],
-    "descripcion": "Historia de la Republicana del Perú (1822-1933) 15. Autor o responsable consignado: Raúl Palacios Rodríguez. Registro 371 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Decimoquinto tomo de Jorge Basadre. Estudia el comienzo de la movilización política organizada entre 1930 y 1933 y su papel en la transformación de la República."
   },
   "INV-2026-372": {
     "numero": 372,
@@ -8441,7 +8441,7 @@
     "carpetas_drive": [
       "Historia de la Republicana del Perú (1822-1933) 16 - Raúl Palacios Rodríguez"
     ],
-    "descripcion": "Historia de la Republicana del Perú (1822-1933) 16. Autor o responsable consignado: Raúl Palacios Rodríguez. Registro 372 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Decimosexto tomo de Jorge Basadre. Continúa el estudio del periodo de 1930 a 1933 e incorpora apuntes sobre educación, ciencia y cultura."
   },
   "INV-2026-373": {
     "numero": 373,
@@ -8475,7 +8475,7 @@
     "carpetas_drive": [
       "Historia de la Republicana del Perú (1822-1933) 17 - Raúl Palacios Rodríguez"
     ],
-    "descripcion": "Historia de la Republicana del Perú (1822-1933) 17. Autor o responsable consignado: Raúl Palacios Rodríguez. Registro 373 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Decimoséptimo tomo de Jorge Basadre. Incluye apuntes sobre educación, ciencia y cultura entre 1895 y 1933 y un balance de la experiencia republicana peruana."
   },
   "INV-2026-374": {
     "numero": 374,
@@ -8509,7 +8509,7 @@
     "carpetas_drive": [
       "Historia de la Republicana del Perú (1822-1933) 18 - Raúl Palacios Rodríguez"
     ],
-    "descripcion": "Historia de la Republicana del Perú (1822-1933) 18. Autor o responsable consignado: Raúl Palacios Rodríguez. Registro 374 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Volumen complementario de Raúl Palacios Rodríguez. Continúa la historia republicana de 1933 a 2000, desde los gobiernos de entreguerras hasta los cambios políticos de fines del siglo XX."
   },
   "INV-2026-375": {
     "numero": 375,
@@ -8536,7 +8536,7 @@
     "carpetas_drive": [
       "Verdad Incómoda - Gedisa"
     ],
-    "descripcion": "Verdad Incómoda. Autor o responsable consignado: Gedisa. Registro 375 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "Al Gore presenta el calentamiento global y sus efectos con apoyo de imágenes y datos. El libro aborda las consecuencias de la crisis climática y la posibilidad de tomar medidas para afrontarla."
   },
   "INV-2026-376": {
     "numero": 376,
@@ -8577,7 +8577,7 @@
     "carpetas_drive": [
       "Yawar Fiesta - José María Arguedas"
     ],
-    "descripcion": "Yawar Fiesta. Autor o responsable consignado: José María Arguedas. Registro 376 del inventario patrimonial de la I.E. San Juan (2026). Fotografías del ejemplar de biblioteca."
+    "descripcion": "En Puquio, las autoridades intentan modificar la corrida que las comunidades celebran según su tradición. La novela de José María Arguedas muestra el conflicto en torno a esa fiesta y al derecho de sus participantes a organizarla."
   },
   "INV-2026-377": {
     "numero": 377,
@@ -8604,7 +8604,7 @@
     "carpetas_drive": [
       "Mapas en la Escuela - Pecosa 00982"
     ],
-    "descripcion": "Mapas en la Escuela. Autor o responsable consignado: Pecosa 00982. Registro 377 del inventario patrimonial de la I.E. San Juan (2026)."
+    "descripcion": "Guía del Ministerio de Educación para el trabajo escolar con mapas. Está orientada al uso pedagógico de la cartografía y sirve de apoyo a docentes que enseñan a interpretar el espacio geográfico."
   },
   "INV-2026-388": {
     "numero": 388,
@@ -8632,7 +8632,7 @@
       "Canto villano: poesía reunida - Blanca Varela"
     ],
     "cantidad_pendiente": true,
-    "descripcion": "Poesía reunida de Blanca Varela en una edición de la colección Populares de la Casa de la Literatura Peruana. Registro 388 del inventario patrimonial de la I.E. San Juan (2026). Cantidad de ejemplares y estado físico pendientes de verificación."
+    "descripcion": "Reúne la poesía de Blanca Varela, una de las voces de la Generación del 50 en el Perú. Sus poemas exploran la experiencia personal con un lenguaje concentrado en las imágenes, la identidad y la relación con lo cotidiano."
   },
   "INV-2026-389": {
     "numero": 389,
@@ -8660,7 +8660,7 @@
       "Los ríos profundos - José María Arguedas"
     ],
     "cantidad_pendiente": true,
-    "descripcion": "Novela de José María Arguedas. El ejemplar fotografiado lleva el sello de Editorial Horizonte. Registro 389 del inventario patrimonial de la I.E. San Juan (2026). Cantidad de ejemplares y estado físico pendientes de verificación."
+    "descripcion": "Ernesto, un adolescente, llega a un internado en Abancay. A través de lo que observa y recuerda, la novela de José María Arguedas muestra su relación con la cultura quechua y las tensiones sociales del mundo andino."
   },
   "INV-2026-390": {
     "numero": 390,
@@ -8688,7 +8688,7 @@
       "Invitación a la ecología: la economía de la naturaleza - Robert E. Ricklefs"
     ],
     "cantidad_pendiente": true,
-    "descripcion": "Obra de Robert E. Ricklefs sobre ecología, publicada por Editorial Médica Panamericana. Registro 390 del inventario patrimonial de la I.E. San Juan (2026). Cantidad de ejemplares y estado físico pendientes de verificación."
+    "descripcion": "Robert E. Ricklefs introduce la ecología a partir de las relaciones entre los seres vivos y su ambiente. El libro permite estudiar cómo se organizan las poblaciones, las comunidades y los ecosistemas."
   },
   "INV-2026-391": {
     "numero": 391,
@@ -8716,6 +8716,6 @@
       "Cáceres - Comisión Permanente de Historia del Ejército del Perú"
     ],
     "cantidad_pendiente": true,
-    "descripcion": "Publicación sobre Andrés Avelino Cáceres. La portada acredita a la Comisión Permanente de Historia del Ejército del Perú. Registro 391 del inventario patrimonial de la I.E. San Juan (2026). Cantidad de ejemplares y estado físico pendientes de verificación."
+    "descripcion": "Publicación ilustrada sobre Andrés Avelino Cáceres, militar peruano que dirigió la resistencia en la campaña de la Breña durante la guerra del Pacífico. La edición fotografiada acredita a la Comisión Permanente de Historia del Ejército del Perú."
   }
 }
