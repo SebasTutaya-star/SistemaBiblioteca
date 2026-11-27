@@ -24,20 +24,23 @@ function pagina_inicio(string $titulo, string $actual = ''): void
 </script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#1e3a8a">
+<meta name="color-scheme" content="light">
+<style>html{background:#f8f9ff}</style>
 <meta name="application-name" content="Biblioteca San Juan">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Biblioteca San Juan">
 <title><?= e($titulo) ?> · <?= e($app) ?></title>
 <link rel="icon" href="assets/img/insignia-san-juan.png?v=institucion-1">
-<link rel="apple-touch-icon" href="assets/img/pwa/icon-192.png">
-<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/img/pwa/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest?v=2">
+<?php if (!$u) require __DIR__ . '/arranque_pwa.php'; ?>
 <link rel="preload" href="assets/fonts/stitch-font-7.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/fuentes.css?v=stitch-8">
 <link rel="stylesheet" href="assets/css/estilos.css?v=stitch-9">
 <link rel="stylesheet" href="assets/css/movimiento.css?v=stitch-8">
 <link rel="stylesheet" href="assets/css/catalogo-fotografico.css?v=3">
-<link rel="stylesheet" href="assets/css/bienvenida.css?v=stitch-9">
+<link rel="stylesheet" href="assets/css/bienvenida.css?v=stitch-10">
 <link rel="stylesheet" href="assets/css/pwa.css?v=1">
 <link rel="preload" href="assets/img/insignia-san-juan.png?v=institucion-1" as="image">
 </head><body class="<?= $u ? ($lector ? 'sesion lector' : 'sesion personal') : 'sin-sesion' ?>" data-pagina="<?= e(g('p', 'inicio')) ?>">
