@@ -30,3 +30,15 @@
 /* Iconos SVG: tamaño estable desde el primer render, sin texto de ligaduras. */
 svg.material-symbols-outlined{width:1em;height:1em;min-width:1em;flex-shrink:0;display:inline-block;vertical-align:middle;overflow:visible}
 html{scrollbar-gutter:stable}.lateral{scrollbar-gutter:stable}
+.zona-archivo.arrastrando {
+  background: var(--primario-claro);
+  border-color: var(--primario);
+  outline: 2px solid var(--primario);
+  outline-offset: -2px;
+}
+.zona-archivo-error:not(:empty) {
+  display: block;
+  margin-top: 10px;
+  color: #9b211e;
+  font-weight: 600;
+}

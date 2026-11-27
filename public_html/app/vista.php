@@ -34,7 +34,7 @@ function pagina_inicio(string $titulo, string $actual = ''): void
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preload" href="assets/fonts/stitch-font-7.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/fuentes.css?v=stitch-8">
-<link rel="stylesheet" href="assets/css/estilos.css?v=stitch-8">
+<link rel="stylesheet" href="assets/css/estilos.css?v=stitch-9">
 <link rel="stylesheet" href="assets/css/movimiento.css?v=stitch-8">
 <link rel="stylesheet" href="assets/css/catalogo-fotografico.css?v=3">
 <link rel="stylesheet" href="assets/css/bienvenida.css?v=stitch-9">
@@ -106,7 +106,7 @@ function pagina_fin(): void
 <?php ui_visor_imagen(); ?>
 <button type="button" class="pwa-instalar" hidden data-pwa-instalar aria-label="Instalar Biblioteca San Juan en este dispositivo"><?= icono('download') ?><span>Instalar aplicación</span></button>
 <script src="assets/js/movimiento.js?v=stitch-8" defer></script>
-<script src="assets/js/app.js?v=stitch-13" defer></script>
+<script src="assets/js/app.js?v=stitch-14" defer></script>
 <script src="assets/js/interfaz.js?v=stitch-8" defer></script>
 <script src="assets/js/bienvenida.js?v=stitch-8" defer></script>
 </body></html><?php

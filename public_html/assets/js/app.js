@@ -39,6 +39,59 @@
     if (b && !window.confirm(b.getAttribute('data-confirmar'))) ev.preventDefault();
   });
 
+  var zonaPadron = document.querySelector('[data-padron-archivo]');
+  if (zonaPadron) {
+    var archivoPadron = zonaPadron.querySelector('input[type="file"]');
+    var errorPadron = zonaPadron.querySelector('[role="status"]');
+    var entradasArrastre = 0;
+
+    function arrastraArchivo(evento) {
+      return evento.dataTransfer && Array.from(evento.dataTransfer.types).includes('Files');
+    }
+
+    function errorArchivo(archivos) {
+      if (archivos.length !== 1) return 'Selecciona un solo archivo.';
+      if (!/\.(xlsx|csv)$/i.test(archivos[0].name)) return 'Selecciona un archivo Excel (.xlsx) o CSV.';
+      if (archivos[0].size > 5 * 1024 * 1024) return 'El archivo supera el máximo de 5 MB.';
+      return '';
+    }
+
+    zonaPadron.addEventListener('dragenter', function (evento) {
+      if (!arrastraArchivo(evento)) return;
+      evento.preventDefault();
+      entradasArrastre++;
+      zonaPadron.classList.add('arrastrando');
+    });
+    zonaPadron.addEventListener('dragover', function (evento) {
+      if (!arrastraArchivo(evento)) return;
+      evento.preventDefault();
+      evento.dataTransfer.dropEffect = 'copy';
+    });
+    zonaPadron.addEventListener('dragleave', function () {
+      entradasArrastre = Math.max(0, entradasArrastre - 1);
+      if (entradasArrastre === 0) zonaPadron.classList.remove('arrastrando');
+    });
+    zonaPadron.addEventListener('drop', function (evento) {
+      if (!arrastraArchivo(evento)) return;
+      evento.preventDefault();
+      entradasArrastre = 0;
+      zonaPadron.classList.remove('arrastrando');
+      var archivos = evento.dataTransfer.files;
+      var error = errorArchivo(archivos);
+      if (error) {
+        errorPadron.textContent = error;
+        return;
+      }
+      archivoPadron.files = archivos;
+      archivoPadron.dispatchEvent(new Event('change', { bubbles: true }));
+    });
+    archivoPadron.addEventListener('change', function () {
+      var error = archivoPadron.files.length ? errorArchivo(archivoPadron.files) : '';
+      errorPadron.textContent = error;
+      if (error) archivoPadron.value = '';
+    });
+  }
+
   // ---- Selectores con búsqueda (lector / material) en el préstamo ----
   document.querySelectorAll('.selector').forEach(function (caja) {
     var tipo = caja.dataset.tipo;

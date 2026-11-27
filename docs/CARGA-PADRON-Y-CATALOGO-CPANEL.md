@@ -25,7 +25,7 @@ El padrón se importa desde el módulo **Padrón anual** de la biblioteca public
 ### Cargar y verificar los lotes
 
 1. Inicia sesión como administrador en la biblioteca de tu dominio y abre **Padrón anual**.
-2. Escribe **2026** en **Periodo académico** y selecciona el primer archivo.
+2. Escribe **2026** en **Periodo académico** y arrastra el primer archivo al recuadro de carga, o selecciónalo desde el botón del recuadro.
 3. Deja desmarcada la casilla **Desactivar a los lectores que no figuren en este padrón** en cada lote.
 4. Pulsa **Validar archivo**. Comprueba que la suma de **Cuentas nuevas** y **Se actualizarán** coincida con el tamaño del lote y que **Filas con errores** sea cero. Corrige cualquier fila rechazada antes de confirmar ese lote.
 5. Pulsa **Aplicar padrón**. Espera el mensaje de confirmación y repite el proceso con el siguiente archivo. En total, las cuentas nuevas y actualizadas deben sumar **910**.

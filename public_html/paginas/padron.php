@@ -103,7 +103,13 @@ if (!$resumen): ?>
   <form method="post" enctype="multipart/form-data" class="tarjeta" action="<?= e(url('padron')) ?>">
     <?= csrf_campo() ?><input type="hidden" name="accion" value="validar">
     <label>Periodo académico<input name="periodo" value="<?= e($periodo) ?>" required maxlength="10"></label>
-    <label class="zona-archivo"><?= icono('upload') ?><strong>Selecciona tu archivo Excel o CSV</strong><small>Máximo 5 MB · Revisarás los datos antes de confirmar.</small><input type="file" name="archivo" accept=".xlsx,.csv" required></label>
+    <label class="zona-archivo" data-padron-archivo>
+      <?= icono('upload') ?>
+      <strong id="padron-archivo-titulo">Arrastra tu Excel o CSV aquí, o selecciónalo</strong>
+      <small id="padron-archivo-ayuda">Máximo 5 MB · Revisarás los datos antes de confirmar.</small>
+      <input type="file" name="archivo" accept=".xlsx,.csv" required aria-labelledby="padron-archivo-titulo" aria-describedby="padron-archivo-ayuda padron-archivo-error">
+      <span class="zona-archivo-error" id="padron-archivo-error" role="status"></span>
+    </label>
     <label class="check"><input type="checkbox" name="desactivar" value="1"> Desactivar a los lectores que no figuren en este padrón (egresados, retirados). Su historial se conserva.</label>
     <button class="btn btn-primario">Validar archivo</button>
   </form>
