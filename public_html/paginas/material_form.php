@@ -26,22 +26,28 @@ if (es_post()) {
     }
     if (!ctype_digit((string)$d['cantidad_total']) || (int)$d['cantidad_total'] < 1) {
         $errores['cantidad_total'] = 'La cantidad debe ser un número entero mayor o igual a 1.';
-    } elseif ($m) {
-        $minimo = (int)$m['cantidad_deteriorada'] + (int)$m['cantidad_perdida'] + (int)$m['prestados'];
-        if ((int)$d['cantidad_total'] < $minimo) {
-            $errores['cantidad_total'] = "No puede ser menor que $minimo (ejemplares prestados, deteriorados y perdidos). Para dar de baja copias use «Estados y cantidades».";
-        }
     }
     $tipo = $d['tipo_material_id'] !== '' ? (int)$d['tipo_material_id'] : null;
     if ($tipo && !valor('SELECT id FROM tipos_material WHERE id = ?', [$tipo])) $errores['tipo_material_id'] = 'Tipo no válido.';
     if (mb_strlen($d['titulo']) > 255) $errores['titulo'] = 'El título es demasiado largo.';
 
+    if (!$errores && $m) {
+        $pdo = db();
+        $pdo->beginTransaction();
+        q('SELECT id FROM materiales WHERE id = ? FOR UPDATE', [$id]);
+        $m = material_por_id($id);
+        $minimo = (int)$m['cantidad_deteriorada'] + (int)$m['cantidad_perdida'] + (int)$m['prestados'];
+        if ((int)$d['cantidad_total'] < $minimo) {
+            $pdo->rollBack();
+            $errores['cantidad_total'] = "No puede ser menor que $minimo (ejemplares prestados, deteriorados y perdidos). Para dar de baja copias use «Estados y cantidades».";
+        }
+    }
     if (!$errores) {
         $vals = [$d['codigo'], $d['titulo'], $d['autor'] ?: null, $d['editorial'] ?: null, $d['anio'] !== '' ? (int)$d['anio'] : null,
                  $d['area'] ?: null, $d['nivel'] ?: null, $d['tema'] ?: null, $d['descripcion'] ?: null, $tipo,
                  (int)$d['cantidad_total'], $d['ubicacion'] ?: null];
         $pdo = db();
-        $pdo->beginTransaction();
+        if (!$m) $pdo->beginTransaction();
         if ($m) {
             q('UPDATE materiales SET codigo=?, titulo=?, autor=?, editorial=?, anio=?, area=?, nivel=?, tema=?, descripcion=?,
                tipo_material_id=?, cantidad_total=?, ubicacion=?, activo=? WHERE id=?', array_merge($vals, [$d['activo'], $id]));

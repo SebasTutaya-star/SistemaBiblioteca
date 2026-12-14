@@ -6,6 +6,9 @@ if (!$pr || $pr['estado'] !== 'perdido') {
     flash('error', 'El préstamo no está registrado como perdido.');
     redirigir('prestamos', ['filtro' => 'perdidos']);
 }
+$anual = $pr['anio_anual'] !== null && puede('prestamos.anuales');
+$volver = $anual ? 'prestamos_anuales' : 'prestamos';
+$filtrosVolver = $anual ? ['anio' => $pr['anio_anual'], 'q' => $pr['dni']] : ['filtro' => 'perdidos'];
 if (es_post()) {
     csrf_verificar();
     $obs = mb_substr(p('observacion'), 0, 200);
@@ -19,10 +22,10 @@ if (es_post()) {
     }
     $pdo->commit();
     flash('ok', 'Reposición registrada. El ejemplar vuelve a estar disponible y el lector queda al día.');
-    redirigir('prestamos', ['filtro' => 'perdidos']);
+    redirigir($volver, $filtrosVolver);
 }
-pagina_inicio('Registrar reposición', 'prestamos');
-encabezado('Registrar reposición', $pr['codigo'] . ' · ' . $pr['titulo'], '<a class="btn" href="' . e(url('prestamos', ['filtro' => 'perdidos'])) . '">‹ Volver</a>');
+pagina_inicio('Registrar reposición', $volver);
+encabezado('Registrar reposición', $pr['codigo'] . ' · ' . $pr['titulo'], '<a class="btn" href="' . e(url($volver, $filtrosVolver)) . '">‹ Volver</a>');
 ?>
 <form method="post" class="tarjeta angosta" action="<?= e(url('reposicion')) ?>">
   <?= csrf_campo() ?><input type="hidden" name="id" value="<?= $id ?>">

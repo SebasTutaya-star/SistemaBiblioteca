@@ -3,6 +3,7 @@
 $u = usuario();
 $accesos = [
     ['prestamo_nuevo', 'Registrar préstamo',  'prestamos.gestionar', 'swap',   'Prestar un material a un lector.'],
+    ['prestamos_anuales', 'Préstamos anuales', 'prestamos.anuales', 'book', 'Entrega y seguimiento de textos escolares.'],
     ['prestamos',      'Registrar devolución','prestamos.gestionar', 'list',   'Ver préstamos activos y recibir libros.'],
     ['catalogo',       'Buscar en el catálogo','catalogo.consultar', 'book',   'Buscar por título, autor, tema, área, nivel o código.'],
     ['material_form',  'Registrar material',  'catalogo.gestionar',  'upload', 'Agregar un libro nuevo al catálogo.'],

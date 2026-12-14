@@ -6,7 +6,7 @@ $claves = [
     'bloquear_con_vencidos'    => ['No prestar a lectores con préstamos vencidos', 'bool'],
     'bloquear_con_perdidos'    => ['No prestar a lectores con libros perdidos sin reponer', 'bool'],
     'dias_alerta_proximo'      => ['Días de anticipación para alertas de vencimiento', 'number'],
-    'fin_periodo_academico'    => ['Fecha de cierre para textos escolares', 'date'],
+    'fin_periodo_academico'    => ['Fecha límite general de devolución anual', 'date'],
     'patron_codigo'            => ['Esquema obligatorio de códigos (expresión regular, opcional)', 'text'],
 ];
 
@@ -25,8 +25,21 @@ if (es_post()) {
         }
         if ($error) flash('error', $error);
         else {
+            $pdo = db();
+            $pdo->beginTransaction();
             foreach ($vals as $k => $v) q('UPDATE configuracion SET valor = ? WHERE clave = ?', [$v, $k]);
-            flash('ok', 'Reglas actualizadas.');
+            $cierre = $vals['fin_periodo_academico'];
+            $anio = (int)substr($cierre, 0, 4);
+            q("UPDATE asignaciones_anuales x
+               LEFT JOIN prestamos_anuales a ON a.lector_id = x.lector_id AND a.anio = x.anio AND a.asignatura = x.asignatura
+               LEFT JOIN prestamos p ON p.id = a.prestamo_id
+               SET x.fecha_limite = ?
+               WHERE x.anio = ? AND (p.id IS NULL OR p.estado = 'activo')", [$cierre, $anio]);
+            q("UPDATE prestamos p JOIN prestamos_anuales a ON a.prestamo_id = p.id
+               SET p.fecha_vencimiento = ?
+               WHERE a.anio = ? AND p.estado = 'activo'", [$cierre, $anio]);
+            $pdo->commit();
+            flash('ok', 'Reglas guardadas. La fecha límite anual se aplicó a los libros pendientes y activos de ' . $anio . '.');
         }
     } elseif ($accion === 'tipo') {
         $id = (int)p('id');
@@ -49,7 +62,7 @@ pagina_inicio('Reglas de préstamo', 'reglas');
 encabezado('Reglas de préstamo', 'Condiciones que el sistema verifica al registrar cada préstamo.');
 ?>
 <div class="rejilla-2">
-  <form method="post" class="tarjeta" action="<?= e(url('reglas')) ?>">
+  <form method="post" class="tarjeta" id="condiciones-generales" action="<?= e(url('reglas')) ?>">
     <?= csrf_campo() ?><input type="hidden" name="accion" value="config">
     <h2>Condiciones generales</h2>
     <?php foreach ($claves as $k => [$etq, $tipo]): $v = (string)conf($k, ''); ?>
@@ -59,6 +72,7 @@ encabezado('Reglas de préstamo', 'Condiciones que el sistema verifica al regist
         <label><?= e($etq) ?><input type="<?= $tipo ?>" name="<?= $k ?>" value="<?= e($v) ?>" <?= $tipo === 'number' ? 'min="0" max="365"' : '' ?> <?= $k === 'patron_codigo' ? 'placeholder="Ej.: ^[A-Z]{3}-[A-Z]{3}-\d{4}$  (vacío = libre)"' : '' ?>></label>
       <?php endif; ?>
     <?php endforeach; ?>
+    <p class="nota">La fecha límite general se aplica a las asignaciones pendientes, los préstamos anuales activos y las nuevas asignaciones del año indicado.</p>
     <button class="btn btn-primario">Guardar condiciones</button>
   </form>
   <section class="tarjeta">

@@ -140,7 +140,7 @@ function estado_prestamo_html(array $p): string
         case 'repuesto': return '<span class="estado est-gris">Perdido · repuesto</span>';
     }
     $dias = dias_entre(hoy(), $p['fecha_vencimiento']);
-    if ($dias < 0) return '<span class="estado est-rojo">Vencido hace ' . abs($dias) . ' d</span>';
+    if ($dias < 0) return '<span class="estado est-rojo">Plazo vencido · ' . abs($dias) . ' d</span>';
     if ($dias <= (int)conf('dias_alerta_proximo', 2)) return '<span class="estado est-ambar">' . ($dias === 0 ? 'Vence hoy' : "Vence en $dias d") . '</span>';
     return '<span class="estado est-verde">Vigente</span>';
 }

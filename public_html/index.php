@@ -19,6 +19,12 @@ $rutas = [
     // Préstamos (RF-11 a RF-18)
     'prestamos'         => ['prestamos.php', 'prestamos.gestionar'],
     'prestamo_nuevo'    => ['prestamo_nuevo.php', 'prestamos.gestionar'],
+    'prestamos_anuales' => ['prestamos_anuales.php', 'prestamos.anuales'],
+    'prestamo_anual'   => ['prestamo_anual.php', 'prestamos.anuales'],
+    'entrega_anual'    => ['entrega_anual.php', 'prestamos.anuales'],
+    'fecha_anual'      => ['fecha_anual.php', 'prestamos.anuales'],
+    'textos_anuales'   => ['textos_anuales.php', 'prestamos.anuales'],
+    'asignaturas_anuales' => ['asignaturas_anuales.php', 'prestamos.anuales'],
     'devolucion'        => ['devolucion.php', 'prestamos.gestionar'],
     'renovacion'        => ['renovacion.php', 'prestamos.renovar'],
     'reposicion'        => ['reposicion.php', 'prestamos.gestionar'],

@@ -5,13 +5,20 @@ $texto = g('q');
 if (mb_strlen($texto) < 2) json_respuesta([]);
 $like = '%' . $texto . '%';
 
-if ($tipo === 'lector') {
+if ($tipo === 'lector' || $tipo === 'estudiante') {
+    if ($tipo === 'estudiante') exigir('prestamos.anuales');
+    $estudiantes = $tipo === 'estudiante' ? "AND tipo_lector = 'estudiante'" : '';
     $rs = filas("SELECT id, dni, nombres, apellidos, tipo_lector, grado, seccion FROM usuarios
-                 WHERE rol = 'lector' AND activo = 1
+                 WHERE rol = 'lector' AND activo = 1 $estudiantes
                    AND (dni LIKE ? OR correo LIKE ? OR CONCAT(nombres, ' ', apellidos) LIKE ? OR CONCAT(apellidos, ' ', nombres) LIKE ?)
                  ORDER BY apellidos LIMIT 10", [$like, $like, $like, $like]);
     $out = [];
     foreach ($rs as $r) {
+        if ($tipo === 'estudiante') {
+            $out[] = ['id' => $r['id'], 'texto' => nombre_completo($r) . ' · DNI ' . $r['dni'],
+                      'info' => trim($r['grado'] . ' ' . $r['seccion'])];
+            continue;
+        }
         $s = situacion_lector((int)$r['id']);
         $max = limite_lector($r);
         $info = ucfirst((string)$r['tipo_lector']) . ($r['grado'] ? ' · ' . $r['grado'] . ' ' . $r['seccion'] : '')

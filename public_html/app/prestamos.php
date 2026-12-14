@@ -20,10 +20,11 @@ function vencimiento_sugerido(array $material): string
 /** Situación del Lector: préstamos activos, vencidos y perdidos sin reponer. */
 function situacion_lector(int $lectorId): array
 {
-    $r = fila("SELECT SUM(estado = 'activo') AS activos,
+    $r = fila("SELECT SUM(estado = 'activo' AND a.prestamo_id IS NULL) AS activos,
                       SUM(estado = 'activo' AND fecha_vencimiento < CURDATE()) AS vencidos,
                       SUM(estado = 'perdido') AS perdidos
-               FROM prestamos WHERE lector_id = ?", [$lectorId]);
+               FROM prestamos p LEFT JOIN prestamos_anuales a ON a.prestamo_id = p.id
+               WHERE p.lector_id = ?", [$lectorId]);
     return ['activos' => (int)$r['activos'], 'vencidos' => (int)$r['vencidos'], 'perdidos' => (int)$r['perdidos']];
 }
 
@@ -79,7 +80,8 @@ function validar_prestamo(?array $lector, ?array $material, string $vence): arra
 
 function prestamo_detalle(int $id): ?array
 {
-    return fila("SELECT p.*, m.codigo, m.titulo, m.autor, u.nombres, u.apellidos, u.dni, u.tipo_lector, u.grado, u.seccion
+    return fila("SELECT p.*, a.anio AS anio_anual, m.codigo, m.titulo, m.autor, u.nombres, u.apellidos, u.dni, u.tipo_lector, u.grado, u.seccion
                  FROM prestamos p JOIN materiales m ON m.id = p.material_id JOIN usuarios u ON u.id = p.lector_id
+                 LEFT JOIN prestamos_anuales a ON a.prestamo_id = p.id
                  WHERE p.id = ?", [$id]);
 }
