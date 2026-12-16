@@ -23,8 +23,6 @@
 <button type="button" class="abrir-menu" aria-label="Más opciones" aria-controls="menu-lateral" aria-expanded="false"><?= $v->icono('more_horiz') ?><span>Más</span></button>
 </nav>
 <footer class="pie-app"><span>Biblioteca Escolar · I.E. San Juan</span><span><?= date('Y') ?> · San Juan Bautista, Ayacucho</span></footer>
-<?php else: ?>
-<footer class="auth-footer"><span>I.E. San Juan · <?= date('Y') ?> · Sistema de gestión bibliotecaria</span><span>San Juan Bautista · Ayacucho</span></footer>
 <?php endif; ?>
 <dialog class="visor-imagen" aria-label="Imagen ampliada"><form method="dialog"><button class="visor-cerrar" aria-label="Cerrar imagen ampliada"><?= $v->icono('close') ?></button></form><img src="" alt=""></dialog>
 <button type="button" class="pwa-instalar" hidden data-pwa-instalar aria-label="Instalar Biblioteca San Juan en este dispositivo"><?= $v->icono('download') ?><span>Instalar aplicación</span></button>

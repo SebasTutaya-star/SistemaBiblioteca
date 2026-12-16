@@ -9,10 +9,6 @@
     <label class="check recordar-correo"><input type="checkbox" id="recordar-correo"> Recordar mi correo en este equipo</label>
     <div class="login-nota"><?= $v->icono('info') ?><div><strong>Primer ingreso</strong><p>Usa el correo registrado en la biblioteca. Si tu cuenta se creó desde el padrón escolar, usa tu DNI como contraseña inicial y cámbiala al entrar.</p></div></div>
     <button class="btn btn-primario btn-bloque">Ingresar al Sistema <?= $v->icono('arrow') ?></button>
-    <p class="login-ayuda"><a href="#ayuda-acceso">¿Problemas con tu cuenta? Consulta la orientación al lector</a></p>
+    <p class="login-ayuda"><a href="<?= $v->e($v->url('recuperar')) ?>#ayuda-acceso">¿Problemas con tu cuenta? Consulta la orientación al lector</a></p>
   </form>
-  <aside class="login-aside">
-    <section class="reglamento"><span class="sobrelinea"><?= $v->icono('school') ?> Comunidad sanjuanista · <?= date('Y') ?></span><h2>Excelencia, Estudio y Disciplina</h2><p>Explora los recursos de aprendizaje de tu biblioteca y acompaña tu formación con nuevas lecturas.</p><ul><li><?= $v->icono('book') ?><div><strong>Catálogo bibliográfico escolar</strong><small>Consulta títulos, autores y disponibilidad de materiales.</small></div></li><li><?= $v->icono('calendar') ?><div><strong>Préstamos y devoluciones</strong><small>Revisa las fechas de entrega y mantén tus lecturas al día.</small></div></li><li><?= $v->icono('school') ?><div><strong>Lectura para toda la comunidad</strong><small>Un espacio para estudiantes, docentes y personal de biblioteca.</small></div></li></ul></section>
-    <section class="tarjeta" id="ayuda-acceso"><div class="grupo-form-titulo"><?= $v->icono('info') ?> Mesa de ayuda escolar</div><p class="nota">Si no recuerda su correo o tiene dificultades con su cuenta, acérquese al personal de biblioteca con su DNI. Para recuperar una contraseña, utilice el correo registrado.</p><a class="enlace-sec" href="<?= $v->e($v->url('recuperar')) ?>">Recuperar acceso <?= $v->icono('arrow') ?></a></section>
-  </aside>
 </div>

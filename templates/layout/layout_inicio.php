@@ -40,7 +40,7 @@ if ($usuario !== null) {
 <?php if (!$usuario) require $templatesDir . '/layout/arranque_pwa.php'; ?>
 <link rel="preload" href="assets/fonts/stitch-font-7.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/fuentes.css?v=stitch-8">
-<link rel="stylesheet" href="assets/css/estilos.css?v=stitch-9">
+<link rel="stylesheet" href="assets/css/estilos.css?v=stitch-10">
 <link rel="stylesheet" href="assets/css/movimiento.css?v=stitch-8">
 <link rel="stylesheet" href="assets/css/catalogo-fotografico.css?v=3">
 <link rel="stylesheet" href="assets/css/bienvenida.css?v=stitch-10">
@@ -89,7 +89,6 @@ if ($usuario !== null) {
 <main class="contenido" id="contenido">
 <div class="ruta-contexto"><span><?= $v->icono('home') ?> I.E. San Juan</span><span>/</span><span><?= $v->e($titulo) ?></span><time datetime="<?= $v->hoy() ?>"><?= $v->fechaEs($v->hoy()) ?></time></div>
 <?php else: ?>
-<header class="auth-header"><a class="auth-marca" href="<?= $v->e($v->url('login')) ?>"><img src="assets/img/insignia-san-juan.png?v=institucion-1" alt="Insignia de la I.E. San Juan"><span><strong>I.E. San Juan</strong><small>Biblioteca escolar institucional</small></span></a><nav aria-label="Acceso"><a href="<?= $v->e($v->url('login')) ?>">Ingreso</a><a href="<?= $v->e($v->url('recuperar')) ?>">Recuperar acceso</a><a href="#ayuda-acceso">Mesa de ayuda</a></nav></header>
 <main class="contenido-solo" id="contenido">
 <?php endif; ?>
 <?php foreach ($flashes as $f): ?><div class="aviso aviso-<?= $v->e($f['tipo']) ?>" role="status"><?= $v->e($f['msg']) ?></div><?php endforeach; ?>

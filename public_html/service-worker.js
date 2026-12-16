@@ -1,11 +1,11 @@
 /* Biblioteca Escolar I.E. San Juan: shell offline sin almacenar contenido privado. */
-const CACHE = 'biblioteca-san-juan-shell-v4';
+const CACHE = 'biblioteca-san-juan-shell-v5';
 const SHELL = [
   './',
   './index.php?p=login',
   './manifest.webmanifest?v=2',
   './assets/css/fuentes.css?v=stitch-8',
-  './assets/css/estilos.css?v=stitch-9',
+  './assets/css/estilos.css?v=stitch-10',
   './assets/css/movimiento.css?v=stitch-8',
   './assets/css/catalogo-fotografico.css?v=3',
   './assets/css/bienvenida.css?v=stitch-10',
