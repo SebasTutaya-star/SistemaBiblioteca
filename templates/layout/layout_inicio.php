@@ -36,7 +36,7 @@ if ($usuario !== null) {
 <title><?= $v->e($titulo) ?> · <?= $v->e($v->appNombre()) ?></title>
 <link rel="icon" href="assets/img/insignia-san-juan.png?v=institucion-1">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/img/pwa/apple-touch-icon.png">
-<link rel="manifest" href="manifest.webmanifest?v=2">
+<link rel="manifest" href="manifest.webmanifest?v=3">
 <?php if (!$usuario) require $templatesDir . '/layout/arranque_pwa.php'; ?>
 <link rel="preload" href="assets/fonts/stitch-font-7.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/fuentes.css?v=stitch-8">

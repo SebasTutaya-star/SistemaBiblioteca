@@ -16,7 +16,7 @@
     <strong>Biblioteca Escolar I.E.P. San Juan — Documentación OpenAPI 3.0 (Swagger UI)</strong>
     <div>
       <a href="<?= $v->e($specUrl) ?>" target="_blank" rel="noopener">Descargar openapi.json</a> ·
-      <a href="index.php?p=inicio">Volver al sistema</a>
+      <a href="/inicio">Volver al sistema</a>
     </div>
   </header>
   <div id="swagger-ui"></div>

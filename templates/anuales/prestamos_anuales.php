@@ -2,8 +2,7 @@
     '<a class="btn" href="' . $v->e($v->url('textos_anuales')) . '">Gestionar textos</a> '
     . '<a class="btn" href="' . $v->e($v->url('reglas') . '#condiciones-generales') . '">Fecha límite general</a> '
     . '<a class="btn btn-primario" href="' . $v->e($v->url('prestamo_anual')) . '">+ Asignar libros</a>') ?>
-<form method="get" class="tarjeta formulario" action="index.php">
-  <input type="hidden" name="p" value="prestamos_anuales">
+<form method="get" class="tarjeta formulario" action="<?= $v->e($v->url('prestamos_anuales')) ?>">
   <div class="rejilla-form">
     <label>Año<input type="number" name="anio" min="1000" max="9999" value="<?= (int)$anio ?>" required></label>
     <label>DNI, apellidos o código<input type="search" name="q" value="<?= $v->e($texto) ?>"></label>

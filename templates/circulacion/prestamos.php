@@ -1,7 +1,6 @@
 <?= $v->encabezado('Control de Préstamos', 'Gestión de circulación · ' . $total . ' registro(s)', '<a class="btn btn-primario" href="' . $v->e($v->url('prestamo_nuevo')) . '">+ Nuevo préstamo</a>') ?>
 <nav class="tabs" aria-label="Filtrar préstamos"><?php foreach ($filtros as $k => $etq): ?><a class="<?= $filtro === $k ? 'activo' : '' ?>" href="<?= $v->e($v->url('prestamos', array_filter(['filtro' => $k, 'q' => $texto]))) ?>" <?= $filtro === $k ? 'aria-current="page"' : '' ?>><?= $v->e($etq) ?></a><?php endforeach; ?></nav>
-<form method="get" class="buscador tarjeta" action="index.php">
-  <input type="hidden" name="p" value="prestamos">
+<form method="get" class="buscador tarjeta" action="<?= $v->e($v->url('prestamos')) ?>">
   <div class="fila-busqueda">
     <input type="search" name="q" value="<?= $v->e($texto) ?>" placeholder="Lector (DNI o nombre), código o título…">
     <select name="filtro"><?php foreach ($filtros as $k => $etq): ?><option value="<?= $v->e($k) ?>" <?= $k === $filtro ? 'selected' : '' ?>><?= $v->e($etq) ?></option><?php endforeach; ?></select>

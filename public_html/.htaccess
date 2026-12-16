@@ -5,6 +5,28 @@ Options -Indexes
     Header always set X-Content-Type-Options "nosniff"
     Header always set X-Frame-Options "SAMEORIGIN"
     Header always set Referrer-Policy "strict-origin-when-cross-origin"
+    Header always unset X-Powered-By
+    Header unset X-Powered-By
+</IfModule>
+
+# URLs limpias (oculta index.php y api.php manteniendo compatibilidad con ?p=...)
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Normalizar barra final en rutas virtuales (/login/ -> /login) para preservar rutas relativas de assets
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^([a-z_]+)/$ /$1 [R=301,L]
+
+    # Servir archivos y carpetas físicas existentes sin reescribir
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [L]
+
+    # API REST limpia (/api/v1/health, /api/docs, etc.)
+    RewriteRule ^api(/.*)?$ api.php?r=$1 [QSA,L]
+
+    # Rutas Web limpias (/login, /catalogo, /prestamos, etc.)
+    RewriteRule ^([a-z_]+)$ index.php?p=$1 [QSA,L]
 </IfModule>
 
 # Bloquear acceso directo a archivos ocultos o de configuración

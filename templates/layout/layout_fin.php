@@ -26,8 +26,8 @@
 <?php endif; ?>
 <dialog class="visor-imagen" aria-label="Imagen ampliada"><form method="dialog"><button class="visor-cerrar" aria-label="Cerrar imagen ampliada"><?= $v->icono('close') ?></button></form><img src="" alt=""></dialog>
 <button type="button" class="pwa-instalar" hidden data-pwa-instalar aria-label="Instalar Biblioteca San Juan en este dispositivo"><?= $v->icono('download') ?><span>Instalar aplicación</span></button>
-<script src="assets/js/movimiento.js?v=stitch-8" defer></script>
-<script src="assets/js/app.js?v=stitch-14" defer></script>
-<script src="assets/js/interfaz.js?v=stitch-8" defer></script>
+<script src="assets/js/movimiento.js?v=stitch-9" defer></script>
+<script src="assets/js/app.js?v=stitch-15" defer></script>
+<script src="assets/js/interfaz.js?v=stitch-9" defer></script>
 <script src="assets/js/bienvenida.js?v=stitch-8" defer></script>
 </body></html>

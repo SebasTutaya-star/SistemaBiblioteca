@@ -1,6 +1,5 @@
 <?= $v->encabezado('Historial de préstamos y devoluciones', $total . ' registro(s)') ?>
-<form method="get" class="buscador tarjeta" action="index.php">
-  <input type="hidden" name="p" value="historial">
+<form method="get" class="buscador tarjeta" action="<?= $v->e($v->url('historial')) ?>">
   <div class="fila-busqueda">
     <input type="search" name="q" value="<?= $v->e($texto) ?>" placeholder="Lector (DNI o nombre), código o título…">
     <select name="estado"><?php foreach ($estados as $k => $etq): ?><option value="<?= $v->e($k) ?>" <?= $k === $estado ? 'selected' : '' ?>><?= $v->e($etq) ?></option><?php endforeach; ?></select>

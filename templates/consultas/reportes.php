@@ -1,6 +1,5 @@
 <?= $v->encabezado('Reportes de la biblioteca', 'Elija el reporte y el periodo; luego descárguelo en Excel o PDF.') ?>
-<form method="get" class="tarjeta formulario" action="index.php" id="form-reporte">
-  <input type="hidden" name="p" value="reportes">
+<form method="get" class="tarjeta formulario" action="<?= $v->e($v->url('reportes')) ?>" id="form-reporte">
   <div class="grupo-form-titulo"><?= $v->icono('chart') ?> Generar reporte de biblioteca</div>
   <div class="rejilla-form">
     <label>Reporte

@@ -51,7 +51,7 @@ final class SolicitarRecuperacionClave
         $this->tokens->invalidarActivosDeUsuario((int)$usuario->id());
         $this->tokens->crear((int)$usuario->id(), $tokenHash, $expiraEn);
 
-        $enlace = rtrim($this->urlBase, '/') . '/index.php?p=restablecer&token=' . $tokenPlano;
+        $enlace = rtrim($this->urlBase, '/') . '/restablecer?token=' . $tokenPlano;
         $cuerpo = "Hola {$usuario->nombres()}:\n\n"
             . "Recibimos una solicitud para restablecer su contraseña de la Biblioteca I.E.P. San Juan.\n"
             . "Abra este enlace (válido por 1 hora):\n\n$enlace\n\n"

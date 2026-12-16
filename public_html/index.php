@@ -6,6 +6,7 @@ declare(strict_types=1);
  * Toda la lógica reside en src/ (Domain, Application, Infrastructure, Presentation).
  */
 $raizProyecto = dirname(__DIR__);
+header_remove('X-Powered-By');
 require $raizProyecto . '/bootstrap/autoload.php';
 require $raizProyecto . '/bootstrap/container.php';
 

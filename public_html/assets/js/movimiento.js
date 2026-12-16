@@ -55,7 +55,7 @@
     var a=event.target.closest('a[href]');
     if (!a || event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey || a.target || a.hasAttribute('download')) return;
     var url=new URL(a.href,location.href);
-    if (url.origin !== location.origin || url.searchParams.get('p') === 'plantilla' || url.searchParams.has('formato')) return;
+    if (url.origin !== location.origin || url.searchParams.get('p') === 'plantilla' || url.pathname.endsWith('/plantilla') || url.searchParams.has('formato')) return;
     if (url.pathname===location.pathname && url.search===location.search) {
       if (url.hash) { var target=document.getElementById(decodeURIComponent(url.hash.slice(1))); if(target && !target.matches('[role=tabpanel]')) reveal(target); }
       return;
@@ -65,7 +65,8 @@
   document.addEventListener('submit',function (event) {
     if (event.defaultPrevented || (event.submitter && event.submitter.name === 'formato')) return;
     var form=event.target;
-    if (new URL(form.action,location.href).searchParams.get('p') === 'login') {
+    var actionUrl=new URL(form.action,location.href);
+    if (actionUrl.searchParams.get('p') === 'login' || actionUrl.pathname.endsWith('/login')) {
       try { sessionStorage.setItem('biblioteca-welcome',JSON.stringify({time:Date.now()})); } catch (_) {}
     }
     if (form.classList.contains('enviando')) { event.preventDefault(); return; }

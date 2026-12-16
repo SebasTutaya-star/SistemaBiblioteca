@@ -144,7 +144,7 @@
       if (q.length < 2) { cerrar(); return; }
       temporizador = setTimeout(function () {
         var solicitud = version; controller = new AbortController();
-        fetch('index.php?p=api_buscar&tipo=' + tipo + '&q=' + encodeURIComponent(q), { credentials: 'same-origin', signal: controller.signal })
+        fetch('api_buscar?tipo=' + tipo + '&q=' + encodeURIComponent(q), { credentials: 'same-origin', signal: controller.signal })
           .then(function (r) { return r.json(); })
           .then(function (d) { if (solicitud !== version) return; datos = d; marcado = d.length ? 0 : -1; pintar(); })
           .catch(function (error) { if (error.name !== 'AbortError' && solicitud === version) cerrar(); });
@@ -167,7 +167,7 @@
     var validar = function () {
       var v = cod.value.trim();
       if (!v) return;
-      fetch('index.php?p=api_codigo&codigo=' + encodeURIComponent(v) + '&id=' + (cod.dataset.id || 0), { credentials: 'same-origin' })
+      fetch('api_codigo?codigo=' + encodeURIComponent(v) + '&id=' + (cod.dataset.id || 0), { credentials: 'same-origin' })
         .then(function (r) { return r.json(); })
         .then(function (d) {
           cod.value = d.codigo;
@@ -180,7 +180,7 @@
       var area = document.getElementById('f-area').value, titulo = document.getElementById('f-titulo').value,
           anio = document.getElementById('f-anio').value;
       if (!titulo) { estado.textContent = 'Escriba primero el título (y de preferencia área y año).'; estado.className = 'ayuda mal'; return; }
-      fetch('index.php?p=api_codigo&accion=sugerir&area=' + encodeURIComponent(area) + '&titulo=' + encodeURIComponent(titulo) + '&anio=' + encodeURIComponent(anio), { credentials: 'same-origin' })
+      fetch('api_codigo?accion=sugerir&area=' + encodeURIComponent(area) + '&titulo=' + encodeURIComponent(titulo) + '&anio=' + encodeURIComponent(anio), { credentials: 'same-origin' })
         .then(function (r) { return r.json(); })
         .then(function (d) { cod.value = d.codigo; validar(); });
     });

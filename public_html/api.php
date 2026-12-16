@@ -6,6 +6,7 @@ declare(strict_types=1);
  * Reutiliza los mismos Casos de Uso de Application (Clean Architecture).
  */
 $raizProyecto = dirname(__DIR__);
+header_remove('X-Powered-By');
 require $raizProyecto . '/bootstrap/autoload.php';
 require $raizProyecto . '/bootstrap/container.php';
 

@@ -120,7 +120,7 @@
     detail.querySelector('button').addEventListener('click', function () { motion.closeDialog(detail); });
     detail.addEventListener('cancel', function (event) { event.preventDefault(); motion.closeDialog(detail); });
     detail.addEventListener('click', function (event) { if (event.target === detail) { var rect = detail.getBoundingClientRect(); if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) motion.closeDialog(detail); } });
-    document.querySelectorAll('.contenido a[href*="p=material_ver"]').forEach(function (link) {
+    document.querySelectorAll('.contenido a[href*="material_ver"]').forEach(function (link) {
       link.addEventListener('click', function (ev) {
         if (ev.ctrlKey || ev.metaKey || ev.shiftKey || ev.altKey) return;
         ev.preventDefault();

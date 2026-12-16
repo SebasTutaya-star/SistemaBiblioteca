@@ -18,8 +18,7 @@
 <?php else: ?>
 <div class="ayuda-panel" style="margin-bottom:20px"><h3><?= $v->icono('book') ?> Tu próxima lectura empieza aquí</h3><p>Busca por título, autor o tema. Consulta la disponibilidad y presenta la ficha del material en el mostrador para solicitar tu préstamo.</p></div>
 <?php endif; ?>
-<form method="get" class="buscador tarjeta" action="index.php">
-  <input type="hidden" name="p" value="catalogo">
+<form method="get" class="buscador tarjeta" action="<?= $v->e($v->url('catalogo')) ?>">
   <div class="fila-busqueda">
     <input type="search" name="q" value="<?= $v->e($texto) ?>" placeholder="Buscar por título, autor, tema o código del libro…" aria-label="Texto a buscar">
     <select name="campo" aria-label="Buscar en">

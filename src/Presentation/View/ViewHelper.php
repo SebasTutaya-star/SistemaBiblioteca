@@ -63,8 +63,8 @@ final class ViewHelper
     /** @param array<string, mixed> $params */
     public function url(string $pagina = '', array $params = []): string
     {
-        $q = $pagina !== '' ? ['p' => $pagina] + $params : $params;
-        return 'index.php' . ($q !== [] ? '?' . http_build_query($q) : '');
+        $ruta = $pagina !== '' ? $pagina : 'inicio';
+        return $ruta . ($params !== [] ? '?' . http_build_query($params) : '');
     }
 
     public function csrfCampo(): string

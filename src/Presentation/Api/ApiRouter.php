@@ -96,8 +96,9 @@ final class ApiRouter
             }
 
             if ($metodo === 'GET' && ($ruta === '/v1/docs' || $ruta === '/docs' || $ruta === '/')) {
+                $specUrl = $request->query('r') !== '' ? '/api/v1/openapi.json' : '/api.php/v1/openapi.json';
                 return $this->view->renderizarCrudo('api/swagger', [
-                    'specUrl' => 'api.php/v1/openapi.json',
+                    'specUrl' => $specUrl,
                 ]);
             }
 

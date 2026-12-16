@@ -62,7 +62,7 @@ final class AuthController
             $this->csrf->verificar($request);
             $this->cerrarSesion->ejecutar(fn() => $this->session->destruir());
         }
-        return Response::redirect('index.php?p=login');
+        return Response::redirect($this->v->url('login'));
     }
 
     public function recuperar(Request $request): Response

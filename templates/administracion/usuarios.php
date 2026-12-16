@@ -1,6 +1,5 @@
 <?= $v->encabezado('Usuarios', $total . ' cuenta(s)', '<a class="btn" href="' . $v->e($v->url('padron')) . '">Importar padrón</a> <a class="btn btn-primario" href="' . $v->e($v->url('usuario_form')) . '">+ Nuevo usuario</a>') ?>
-<form method="get" class="buscador tarjeta" action="index.php">
-  <input type="hidden" name="p" value="usuarios">
+<form method="get" class="buscador tarjeta" action="<?= $v->e($v->url('usuarios')) ?>">
   <div class="fila-busqueda">
     <input type="search" name="q" value="<?= $v->e($texto) ?>" placeholder="DNI, nombre o correo…">
     <select name="rol"><option value="">Todos los roles</option><?php foreach ($roles as $k => $etq): ?><option value="<?= $v->e($k) ?>" <?= $k === $rol ? 'selected' : '' ?>><?= $v->e($etq) ?></option><?php endforeach; ?></select>

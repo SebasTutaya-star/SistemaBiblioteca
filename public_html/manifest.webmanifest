@@ -4,7 +4,7 @@
   "short_name": "Biblioteca San Juan",
   "description": "Sistema de biblioteca de la Institución Educativa San Juan.",
   "lang": "es-PE",
-  "start_url": "./index.php?p=login",
+  "start_url": "./login",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f8f9ff",
