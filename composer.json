@@ -1,0 +1,38 @@
+{
+    "name": "iesanjuan/sistema-biblioteca",
+    "description": "Sistema de Gestión Bibliotecaria I.E.P. San Juan (Ayacucho) — Clean Architecture + SDD (Spec Kit)",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": ">=8.1",
+        "ext-pdo": "*",
+        "ext-pdo_mysql": "*",
+        "ext-mbstring": "*"
+    },
+    "suggest": {
+        "ext-zip": "Requerida para lectura/escritura nativa de archivos Excel .xlsx (con respaldo CSV)"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Biblioteca\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Biblioteca\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "test:unit": "phpunit --testsuite Unit",
+        "test:integration": "phpunit --testsuite Integration",
+        "test:arch": "phpunit --testsuite Architecture"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="https://schema.phpunit.de/11.5/phpunit.xsd"
+         bootstrap="tests/bootstrap.php"
+         colors="true"
+         failOnWarning="false"
+         failOnRisky="true"
+         cacheDirectory="tools/.runtime/.phpunit.cache">
+    <testsuites>
+        <testsuite name="Unit">
+            <directory>tests/Unit</directory>
+        </testsuite>
+        <testsuite name="Architecture">
+            <directory>tests/Architecture</directory>
+        </testsuite>
+        <testsuite name="Integration">
+            <directory>tests/Integration</directory>
+        </testsuite>
+    </testsuites>
+
+    <extensions>
+        <bootstrap class="Biblioteca\Tests\PhpdbgCoverageExtension"/>
+    </extensions>
+
+    <source>
+        <include>
+            <directory suffix=".php">src/Domain</directory>
+            <directory suffix=".php">src/Application</directory>
+            <directory suffix=".php">src/Infrastructure</directory>
+            <directory suffix=".php">src/Presentation</directory>
+        </include>
+    </source>
+
+    <coverage>
+        <report>
+            <text outputFile="php://stdout" showUncoveredFiles="false"/>
+            <clover outputFile="artifacts/coverage/clover.xml"/>
+            <html outputDirectory="artifacts/coverage/html"/>
+        </report>
+    </coverage>
+</phpunit>

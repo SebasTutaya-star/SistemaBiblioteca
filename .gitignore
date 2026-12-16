@@ -1,5 +1,9 @@
 public_html/config/config.php
+config/config.php
+vendor/
 tools/.runtime/
 tools/.preview/
 artifacts/qa/
+artifacts/coverage/
+artifacts/k6/
 *.log
