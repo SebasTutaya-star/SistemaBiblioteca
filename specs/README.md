@@ -1,0 +1,27 @@
+# Especificaciones Funcionales (Spec Kit) — Sistema de Gestión Bibliotecaria
+
+Este directorio contiene el ciclo completo de especificaciones **GitHub Spec Kit** (`spec.md`, `plan.md`, `tasks.md`) por contexto delimitado del **Sistema de Gestión Bibliotecaria — I.E.P. San Juan (Ayacucho)**, redactadas conforme a las plantillas de [`.specify/templates/`](file:///c:/Users/tranp_3bhil36/.codex/worktrees/biblioteca-stitch-ui/SistemaBiblioteca/.specify/templates/) y gobernadas por la [Constitución del Proyecto](file:///c:/Users/tranp_3bhil36/.codex/worktrees/biblioteca-stitch-ui/SistemaBiblioteca/.specify/memory/constitution.md).
+
+## Catálogo de Especificaciones
+
+| ID | Especificación (`spec.md`) | Plan (`plan.md`) | Tareas (`tasks.md`) | Módulo | RF Oficiales cubiertos | Casos de uso | Estado |
+|---|---|---|---|---|---|---|---|
+| `001` | [Cuentas y acceso](file:///c:/Users/tranp_3bhil36/.codex/worktrees/biblioteca-stitch-ui/SistemaBiblioteca/specs/001-cuentas-acceso/spec.md) | [plan.md](file:///c:/Users/tranp_3bhil36/.codex/worktrees/biblioteca-stitch-ui/SistemaBiblioteca/specs/001-cuentas-acceso/plan.md) | [tasks.md](file:///c:/Users/tranp_3bhil36/.codex/worktrees/biblioteca-stitch-ui/SistemaBiblioteca/specs/001-cuentas-acceso/tasks.md) | `Cuentas` | RF-01..06, RF-10, RF-43, RF-45 | CU-01..CU-06 | Completa (Sprint 2) |
+| `002` | [Administración de usuarios y padrón](file:///c:/Users/tranp_3bhil36/.codex/worktrees/biblioteca-stitch-ui/SistemaBiblioteca/specs/002-administracion-usuarios/spec.md) | [plan.md](file:///c:/Users/tranp_3bhil36/.codex/worktrees/biblioteca-stitch-ui/SistemaBiblioteca/specs/002-administracion-usuarios/plan.md) | [tasks.md](file:///c:/Users/tranp_3bhil36/.codex/worktrees/biblioteca-stitch-ui/SistemaBiblioteca/specs/002-administracion-usuarios/tasks.md) | `Administracion` | RF-02, RF-03, RF-07..09, RF-43, RF-44, RF-46 | CU-07..CU-11 | Completa (Sprint 2) |
+| `003` | [Catálogo e inventario](file:///c:/Users/tranp_3bhil36/.codex/worktrees/biblioteca-stitch-ui/SistemaBiblioteca/specs/003-catalogo-inventario/spec.md) | [plan.md](file:///c:/Users/tranp_3bhil36/.codex/worktrees/biblioteca-stitch-ui/SistemaBiblioteca/specs/003-catalogo-inventario/plan.md) | [tasks.md](file:///c:/Users/tranp_3bhil36/.codex/worktrees/biblioteca-stitch-ui/SistemaBiblioteca/specs/003-catalogo-inventario/tasks.md) | `Catalogo` | RF-12..14, RF-20, RF-24..26, RF-47..52 | CU-12..CU-17 | Completa (Sprint 2) |
+| `004` | [Circulación bibliográfica](file:///c:/Users/tranp_3bhil36/.codex/worktrees/biblioteca-stitch-ui/SistemaBiblioteca/specs/004-circulacion/spec.md) | [plan.md](file:///c:/Users/tranp_3bhil36/.codex/worktrees/biblioteca-stitch-ui/SistemaBiblioteca/specs/004-circulacion/plan.md) | [tasks.md](file:///c:/Users/tranp_3bhil36/.codex/worktrees/biblioteca-stitch-ui/SistemaBiblioteca/specs/004-circulacion/tasks.md) | `Circulacion` | RF-14..16, RF-18, RF-21..25, RF-27..40, RF-54, RF-55 | CU-18..CU-22 | Completa (Sprint 2) |
+| `005` | [Consultas, alertas, panel y reportes](file:///c:/Users/tranp_3bhil36/.codex/worktrees/biblioteca-stitch-ui/SistemaBiblioteca/specs/005-consultas-reportes/spec.md) | [plan.md](file:///c:/Users/tranp_3bhil36/.codex/worktrees/biblioteca-stitch-ui/SistemaBiblioteca/specs/005-consultas-reportes/plan.md) | [tasks.md](file:///c:/Users/tranp_3bhil36/.codex/worktrees/biblioteca-stitch-ui/SistemaBiblioteca/specs/005-consultas-reportes/tasks.md) | `Consultas` | RF-02, RF-10, RF-11, RF-17..20, RF-39, RF-41, RF-56, RF-57 | CU-23..CU-27 | Completa (Sprint 2) |
+| `006` | [Reglas de préstamo y tipos de material](file:///c:/Users/tranp_3bhil36/.codex/worktrees/biblioteca-stitch-ui/SistemaBiblioteca/specs/006-reglas-prestamo/spec.md) | [plan.md](file:///c:/Users/tranp_3bhil36/.codex/worktrees/biblioteca-stitch-ui/SistemaBiblioteca/specs/006-reglas-prestamo/plan.md) | [tasks.md](file:///c:/Users/tranp_3bhil36/.codex/worktrees/biblioteca-stitch-ui/SistemaBiblioteca/specs/006-reglas-prestamo/tasks.md) | `Configuracion` | RF-29..32, RF-53 | CU-28 | Completa (Sprint 2) |
+| `007` | [Aplicación web instalable (PWA)](./007-pwa/spec.md) | [plan.md](./007-pwa/plan.md) | [tasks.md](./007-pwa/tasks.md) | `Presentacion` | RF-67 | CU-29 | Completa (Sprint 2) |
+| `008` | [Préstamos anuales de textos escolares](./008-prestamos-anuales/spec.md) | [plan.md](./008-prestamos-anuales/plan.md) | [tasks.md](./008-prestamos-anuales/tasks.md) | `Anuales` | RF-58..66 | CU-30..CU-35 | Completa (v2.0) |
+
+## Requisitos en Backlog (Fuera de esta versión)
+
+- **`RF-42` (Bitácora general de operaciones del Administrador):** sin tabla ni interfaz en la versión actual; pendiente de definición de eventos y retención.
+
+## Referencias
+
+- [Índice maestro de documentación (`docs/README.md`)](file:///c:/Users/tranp_3bhil36/.codex/worktrees/biblioteca-stitch-ui/SistemaBiblioteca/docs/README.md)
+- [Catálogo de requisitos (`docs/sprint-1/02-requisitos.md`)](file:///c:/Users/tranp_3bhil36/.codex/worktrees/biblioteca-stitch-ui/SistemaBiblioteca/docs/sprint-1/02-requisitos.md)
+- [Matriz de trazabilidad (`docs/sprint-1/05-trazabilidad.md`)](file:///c:/Users/tranp_3bhil36/.codex/worktrees/biblioteca-stitch-ui/SistemaBiblioteca/docs/sprint-1/05-trazabilidad.md)
+- [Documentación SDD con Spec Kit (`docs/sprint-2/04-sdd-spec-kit.md`)](file:///c:/Users/tranp_3bhil36/.codex/worktrees/biblioteca-stitch-ui/SistemaBiblioteca/docs/sprint-2/04-sdd-spec-kit.md)
